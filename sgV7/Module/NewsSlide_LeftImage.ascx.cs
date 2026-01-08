@@ -1,0 +1,69 @@
+﻿using Portal;
+using System;
+using System.Data;
+using System.Web.UI.WebControls;
+
+public partial class NewsSlide_LeftImage : System.Web.UI.UserControl
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        Int16 PlId = 0;
+        DataTable dt = null;
+        if (BoxId == null)
+            dt = News.SelectAllClient(null, Top, Start, ",Summary", CategoryId);
+        else
+        {
+          
+            dt = BoxSettings.SelectAllTableClient(BoxId, Start, ref PlId);
+        }
+
+        RpNews.DataSource = dt;
+        RpNews.DataBind();
+
+        RpNewsImage.DataSource = dt;
+        RpNewsImage.DataBind();
+    }
+    protected void RpNews_ItemCreated(object sender, RepeaterItemEventArgs e)
+    {
+        if ((e.Item.ItemType == ListItemType.Item || e.Item.ItemType == ListItemType.AlternatingItem) && e.Item.DataItem != null)
+        {
+            HyperLink hf = (HyperLink)e.Item.FindControl("Url");
+            hf.NavigateUrl = (GetRouteUrl("News", new { Title = Encrypt.EncodeText(((System.Data.DataRowView)(e.Item.DataItem)).Row["Title"].ToString()), Id = ((System.Data.DataRowView)(e.Item.DataItem)).Row["Id"] }));
+
+        }
+    }
+
+    public int? Top { get; set; }
+    public int? Start { get; set; }
+
+    public int? BoxId { get; set; }
+    public string Param { get; set; }
+    public int? CategoryId { get; set; }
+
+    private Int16 columcount = 1;
+    public Int16 ColumCount
+    {
+        get
+        {
+            return columcount;
+        }
+        set
+        {
+            columcount = value;
+        }
+    }
+
+    private Int16 columcss = 12;
+    public Int16 ColumCss
+    {
+        get
+        {
+            return columcss;
+        }
+        set
+        {
+            columcss = value;
+        }
+    }
+
+}

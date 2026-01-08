@@ -1,0 +1,202 @@
+﻿
+@font-face{
+    font-family:'BKoodakBold' ;
+    src: url('/Themes/Public/Fonts/BKoodakBold.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BKoodakBold.woff')format('woff'),
+        url('/Themes/Public/Fonts/BKoodakBold.ttf')format('truetype');
+}
+@font-face{
+    font-family:'BYekan' ;
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BYekan.woff')format('woff'),
+        url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+body {
+    height:100%;
+    width:100%;
+    font-family: BKoodakBold ;
+    font-size: 16px;
+}
+.noPad{
+    padding:0px;
+}
+.fix-h{
+    min-height:610px;
+}
+a{
+    cursor: pointer;
+}
+#slider a{
+    cursor:default !important;
+}
+header{
+    min-height: 100px;
+    padding: 15px;
+    border-bottom: 1px solid #e3e3e3;
+}
+.rmm.style ul{
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.15) !important;
+}
+.rmm ul{
+    background:#fff !important;
+}
+.rmm.style ul li a{
+    color:#7f7f7f !important;
+}
+.rmm.style ul li:hover{
+    background:none !important;
+    border-bottom:1px solid #7f7f7f;
+}
+.rmm.style{
+    float:left;
+}
+#nav.affix {
+    position: fixed;
+    margin-top: -1px;
+    width: 100%;
+    left: 0px;
+    background: #fff;
+    z-index: 10000;
+    border-bottom: 1px solid #e3e3e3;
+    min-height: 100px;
+    padding: 15px;
+    top: 0px;
+    animation: ease-in fadeIn .3s;
+}
+.theme-default .nivo-controlNav{
+    display:none;
+}
+/*.slider-home #slider,.slider-home #slider img{
+    height:695px !important;
+}*/
+.EmailDiv .form-horizontal .form-group .col-sm-6{
+    width:100%;
+}
+footer{
+    width:100%;
+    float:right;
+    color: #7f7f7f;
+    min-height:130px;
+    border-top: 1px solid #e3e3e3;
+}
+footer a{
+    color: #7f7f7f;
+    text-decoration:none;
+}
+footer .container .col-md-4 h3 a{
+    cursor:default;
+    text-decoration:none;
+}
+footer .container .col-md-4 h3 a:hover{
+    color:#7f7f7f;
+}
+
+footer a:hover{
+    text-decoration:none;
+}
+.LiteralDivBotoom{
+    display:none;
+}
+.list-product-page{
+    background: #fff !important;
+    padding: 0px !important;
+    border: 0px solid #fff !important;
+    border-radius: 0px !important;
+}
+
+/*این قسمت برای نمایش لیست محصولات به صورت hover می باشد*/
+#ListPro .listitems .product-hide{
+    position: absolute;
+    top: 37%;
+    display:none;
+    background: rgba(255,255,255,0.9);
+}
+#ListPro .listitems .product a:hover .product-hide{
+    display:block !important;
+    animation: ease-in fadeIn .2s;
+}
+.listitems .product_titlepr{
+    background:none !important;
+    text-align:center !important;
+    font-size: 20px !important;
+    color: #000;
+    line-height: 1.5;
+}
+.listitems .product .details{
+    background:none !important;
+    text-align:center !important;
+    font-weight: 700;
+    color: #f39c12;
+}
+.listitems .product .details .product_details{
+    font-weight: 700;
+    color: #f39c12;
+}
+.listitems .product .details .addicon{
+    display: none !important;
+}
+@media(max-width:768px){
+    #ListPro .listitems .product-hide{
+        position:relative;
+        top:0px;
+        background:#eee;
+        display: block;
+    }
+}
+@media(min-width:1028px){
+    #ListPro .listitems .innerlistitemss .product.col-md-3{
+        width:50%;
+        /*height: 260px;*/
+    }
+    #ListPro .listitems .innerlistitemss .product img{
+        height:260px;
+        width:100%;
+    }
+}
+/*این قسمت برای نمایش لیست محصولات به صورت hover می باشد*/
+
+.zoominner img,.zoomContainer{
+    height:270px !important;
+    width:400px !important;
+}
+.zoomWindowContainer{
+    width:100%;
+}
+.sp2,.sp2:before, .sp2:after{
+    width: 30px !important;
+    height: 30px !important;
+}
+.spicial {
+    font-size: 17px !important;
+    top: 3px !important;
+}
+.rmm-toggled-button{
+    background:#7f7f7f;
+}
+.rmm.style .rmm-mobile li {
+    background: #bbd5de !important;
+}
+.my_header_links{
+    padding-right:0px;
+    margin-bottom: 4px
+}
+#header_top ul li a{
+    font-size:14px;
+}
+.info-footer{
+    text-align: center;
+    background: #717171;
+    color: #fff;
+    padding: 5px;
+}
+.EmailDiv .form-horizontal .form-group .col-sm-6 span{
+	width: 20%;
+    display: inline-block;
+}
+.EmailDiv .form-horizontal .form-group .col-sm-6 .form-control{
+	display: inline-block;
+    width: 78%;
+}
+
+
+

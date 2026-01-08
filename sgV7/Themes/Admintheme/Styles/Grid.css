@@ -1,0 +1,176 @@
+﻿@font-face {
+    font-family: "Yekan";
+    src: url(../fonts/BYekan.eot);
+    src: url(../fonts/BYekan.eot?#iefix) format("embedded-opentype"), url(../fonts/BYekan.woff) format("woff"), url(../fonts/BYekan.ttf) format("truetype"), url(../fonts/BYekan.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+
+select {
+      font: 13px "Yekan",lucida,helvetica,arial,sans-serif !important;
+}
+body {
+font-family:'B Yekan', Yekan ;
+font-size:13px ;
+}
+.table
+{
+    width:600px;
+}
+
+.table tr td
+{
+    width:100px;
+}
+
+.divRight
+{
+float:right;
+width:350px;    
+direction:rtl;
+}
+
+.Clear
+{
+clear:both;
+overflow:hidden
+    
+}
+/*.Submit
+{
+    font-size: 11pt;
+    font-family: Tahoma;
+    background: #0078AE url('../Module/images/ui-bg_glass_45_0078ae_1x400.png') repeat-x scroll 50% 50%;
+    border: 1px solid #77D5F7;
+    color: #FFFFFF;
+    font-weight: normal;
+    cursor: pointer;
+    margin: 0.5em 0.4em 0.5em 0;
+    width:100px
+}*/
+
+.Submit {
+  background: #0078ae url("../Module/images/ui-bg_glass_45_0078ae_1x400.png") repeat-x scroll 50% 50%;
+  border: 1px solid #77d5f7;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: yekan;
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 1.9;
+  margin: 0.5em 0.4em 0.5em 0;
+  padding: 1px 10px;
+  width: 100px;
+}
+
+
+.Add
+{
+   background-color: transparent;
+    background-image: url("../Image/Search.png");
+    background-repeat: no-repeat;
+    border-width: 0;
+    cursor: pointer;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    width: 32px !important;
+    /*float:right;*/
+}
+
+.DivFieldsContainerSection
+{
+    direction:rtl;
+    overflow:hidden;
+    height:auto;
+}
+
+.Label
+{
+ float: right;
+    font-family:'B Yekan' ;
+    font-size:13px;
+    width: 100px;  
+    direction:rtl;
+}
+
+.FooterGrid
+{
+    background: none repeat scroll 0 0 #EFF7FC;
+      border-color: #AEC5D1 #FFFFFF #FFFFFF;
+    border-image: none;
+    border-style: solid;
+    border-width: 1px 0 1px 1px;
+    color:Black;
+}
+
+
+.raTransp {
+    opacity: 0.6 !important;
+      background-color: #FFFFFF !important;
+     
+    color: #FFFFFF !important;
+      background-image: none !important;
+    left: 0 !important;
+    position: fixed !important;
+    top: 0 !important;
+    z-index: 1 !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+}
+
+.raDiv
+{
+    background-color: transparent !important;
+    background-repeat: no-repeat !important;
+    position: fixed !important;
+    z-index: 2 !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    background-image: url('../Image/ajax-loader.gif') !important;
+    background-size:70px 70px !important;
+    bottom: 186px;
+}
+
+.HeadGrid th a
+{
+   text-decoration:none;
+   color:#00156E; 
+   font-weight:normal;
+}
+
+.HeadGrid th
+{
+    font:13px B Yekan,tahoma,arial,sans-serif;
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: #7DA5E0 url('../Image/Grid/WebResource.axd.gif') repeat-x scroll 0 -2300px;
+    border-color: -moz-use-text-color -moz-use-text-color #5D8CC9 #89AEE5;
+    border-image: none;
+    border-style: none none solid solid;
+    border-width: 0 0 1px 1px;
+     empty-cells: show;
+}
+
+.Search tr td 
+{
+    padding-right:20px;
+    font-family:'B Yekan' ;
+    font-size:13px;
+    
+}
+.combodevex, .combodevex td, .combodevex  input  {
+color:black;
+
+}
+.view-concert td{
+    display:block;
+}

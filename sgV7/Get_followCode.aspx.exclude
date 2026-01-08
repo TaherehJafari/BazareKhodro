@@ -1,0 +1,104 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Get_followCode.aspx.cs" Inherits="Get_followCode" %>
+<%@ Register Src="~/Admin/Pager.ascx" TagPrefix="custom" TagName="Pager" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <script src="Themes/Admin/Js/Grid.js"></script>
+     <link href="Themes/Admin/Styles/Grid.css" rel="stylesheet" />
+    <script type="text/javascript">
+        
+
+        function OpenOrder(Id) {
+
+            $("#Add").empty();
+
+            $("#Add").append('<iframe id="I1"   onload = "setIframeHeight( this.id )"  style="border: 1px dotted #000000; background-color: White;width:750px;min-height:300px; name="I1" src=OrderDetail.aspx?Id=' + Id + '></iframe>');
+            $("#Add").dialog('open');
+        }
+
+
+        function OpenCustomer(Id) {
+
+            $("#Add").empty();
+
+            $("#Add").append('<iframe id="I1"   onload = "setIframeHeight( this.id )"  style="border: 1px dotted #000000; background-color: White;width:750px;min-height:300px; name="I1" src=Customer.aspx?Id=' + Id + '></iframe>');
+            $("#Add").dialog('open');
+        }
+
+    </script>
+</asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+
+ <div id="GetFollow">
+
+  <div class="CodeRegist">
+
+    <div class="CodeFollow">   
+            <div class="Code">
+                <asp:Label ID="Label2" runat="server" Font-Size="9pt"  style=" width:100px"
+                    Text="کد پیگیری خود را وارد نمایید:"></asp:Label>
+            </div>
+            <div class="Code">
+                <asp:TextBox ID="txtCode" runat="server" CssClass="txtCodeFollow"></asp:TextBox>
+            </div>
+    </div>
+    <br />
+
+
+    <asp:Button CssClass="btnSend" ID="btnSubmit" runat="server" Font-Names="Tahoma" Font-Size="8pt"  style="margin:0 305px 0"
+        Text="نمایش سفارش" Height="25px" onclick="btnSubmit_Click" Width="80px" />
+
+
+</div>
+<div style="width:100%;float:right;margin:10px 0;">
+  <asp:Panel ID="Panel2" GroupingText=" " Style="direction: rtl" runat="server" Visible="false">
+    <asp:FormView ID="FormView1" runat="server">
+        <ItemTemplate>
+      <span class="FieldSpan">نام :</span>  <asp:Label ID="lblUser" runat="server" CssClass="Fields"  Text='<%# Eval("Name")%>'></asp:Label> 
+       <span class="FieldSpan">تاریخ سفارش : </span><asp:Label ID="lblSendDate" runat="server" CssClass="Fields"  Text='<%# Eval("SendDate")%>'></asp:Label> 
+       <span class="FieldSpan">تاریخ ثبت :</span><asp:Label ID="Label1" runat="server" CssClass="Fields"  Text='<%# Eval("CreatDate")%>'></asp:Label> 
+       <span class="FieldSpan">وضعیت پرداخت : </span><asp:Label ID="Label3" runat="server" CssClass="Fields"  Text='<%# Eval("PaymentStatuse")%>'></asp:Label>
+
+</ItemTemplate>
+
+        <EmptyDataTemplate>
+            رکوردی با این شماره تراکنش یافت نشد
+        </EmptyDataTemplate>
+    </asp:FormView>
+        </asp:Panel>
+    </div>
+     <asp:PlaceHolder ID="plcMainHead" runat="server" Visible="false">
+   <div id="main_suggest_head" style="direction:rtl">
+      لیست سفارشات
+   </div>
+      </asp:PlaceHolder>
+     <div style="width:100%;float:right;margin:10px 0;">
+      <asp:GridView ID="grdOrderDetail" CssClass="ListOrder" runat="server" PagerStyle-CssClass="FooterGrid" AllowPaging="true"
+                        PagerSettings-Visible="false" Width="95%"  style="direction:rtl" HeaderStyle-CssClass="HeadGrid" AutoGenerateColumns="False"
+                       Font-Bold="False" Font-Names="Tahoma" Font-Size="9pt" DataKeyNames="Id" >
+                        <Columns>
+               
+<asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber" />
+<asp:BoundField DataField="ProductTitle" HeaderText="محصول" />
+<asp:BoundField DataField="Quantity" HeaderText="تعداد" />
+<asp:BoundField DataField="SumPrice" HeaderText="قیمت" />
+                       
+                        </Columns>
+                        <EmptyDataTemplate>
+                            تاکنون هیچ اطلاعاتی ثبت نشده است
+                        </EmptyDataTemplate>
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+
+                            <HeaderStyle Font-Bold="False" Font-Size="8pt" CssClass="CodeFolloeTitle" />   
+                            <RowStyle CssClass="CodeFolloeDesc" />  
+                        
+                    </asp:GridView>
+         </div>
+</div>
+
+
+    
+
+    </asp:Content>
+

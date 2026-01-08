@@ -1,0 +1,161 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="LoanPaymentsOnlineAdd.aspx.cs" Inherits="LoanPaymentsOnlineAdd" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+
+         <script src='<%= ResolveUrl("~/Themes/Public/shop/js/Custom.js")%>' type="text/javascript"></script>
+  <%--  <link href='<%= ResolveUrl("~/Themes/Public/shop/css/Detail.css")%>' rel="stylesheet" />--%>
+      <link href='<%=ResolveUrl("Themes/Public/Paging/css/CSS.css") %>' rel="stylesheet" />
+    <%-- ----------------------------------------------%>
+      <link href='<%= ResolveUrl("~/Themes/Public/shop/css/grd.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Themes/Admin/Module/jquery-ui-1.9.1.custom.css")%>' rel="stylesheet" />
+
+
+    <script src='<%=ResolveUrl("~/Themes/Admin/Js/jquery.js")%>' type="text/javascript"></script>   
+     <script src='<%=ResolveUrl("~/Themes/Admin/Module/jquery-ui-1.8.24.custom.min.js")%>' type="text/javascript"></script>
+    <script src='<%=ResolveUrl("~/Themes/Admin/Js/Grid.js")%>' type="text/javascript"></script>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+
+    <script  type="text/javascript">
+        function postRefId(refIdValue) {
+            var form = document.createElement("form");
+            form.setAttribute("method", "POST");
+            form.setAttribute("action", "https://bpm.shaparak.ir/pgwchannel/startpay.mellat");
+            form.setAttribute("target", "_self");
+            var hiddenField = document.createElement("input");
+            hiddenField.setAttribute("name", "RefId");
+            hiddenField.setAttribute("value", refIdValue);
+            form.appendChild(hiddenField);
+            document.body.appendChild(form);
+            form.submit();
+            document.body.removeChild(form);
+        }
+
+        function postTejId(ordValue, paiceValue, merchantId, revertVale) {
+            var form = document.createElement("form");
+            form.setAttribute("method", "POST");
+            form.setAttribute("action", "https://pg.tejaratbank.net/paymentGateway/page");
+            form.setAttribute("target", "_self");
+            var hiddenField = document.createElement("input");
+            hiddenField.setAttribute("name", "amount");
+            hiddenField.setAttribute("value", ordValue);
+
+            var hiddenFieldUrl = document.createElement("input");
+            hiddenFieldUrl.setAttribute("name", "paymentId");
+            hiddenFieldUrl.setAttribute("value", paiceValue);
+
+            var hiddenFieldUrl = document.createElement("input");
+            hiddenFieldUrl.setAttribute("name", "merchantId");
+            hiddenFieldUrl.setAttribute("value", merchantId);
+
+            var hiddenFieldUrl = document.createElement("input");
+            hiddenFieldUrl.setAttribute("name", "revertURL");
+            hiddenFieldUrl.setAttribute("value", revertVale);
+
+            form.appendChild(hiddenField);
+            form.appendChild(hiddenFieldUrl);
+            document.body.appendChild(form);
+            form.submit();
+            document.body.removeChild(form);
+        }
+    </script>
+     <asp:ScriptManager ID="ScriptManager1" runat="server" >
+                                    </asp:ScriptManager>
+      <div id="register">
+          <div class="product_title_top">پرداخت آنلاین</div>
+
+         
+          <div class="register">
+             <div class="registerField">نام:</div>
+             <div class="registerValue">
+               <asp:TextBox ID="txtName" runat="server" Font-Names="Tahoma" Width="150px"></asp:TextBox>
+               <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" 
+                                ControlToValidate="txtName" Display="Dynamic" ErrorMessage="*" 
+                                ForeColor="Red" ValidationGroup="Save1"></asp:RequiredFieldValidator>
+              </div>
+            </div>
+
+        <div class="register">
+          <div class="registerField">نام خانوادگی:</div>
+          <div class="registerValue">
+            <asp:TextBox ID="txtFamily" runat="server" Font-Names="Tahoma" Width="150px"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="RequiredFieldValidator5" runat="server" 
+                                ControlToValidate="txtFamily" Display="Dynamic" ErrorMessage="*" 
+                                ForeColor="Red" ValidationGroup="Save1"></asp:RequiredFieldValidator>
+            
+          </div>
+       </div>
+
+           
+           <div class="register">
+          <div class="registerField">موبایل:</div>
+          <div class="registerValue">
+              <asp:TextBox ID="txtMobile" runat="server" Font-Names="Tahoma" 
+                                Width="150px"></asp:TextBox>
+                           <%-- <asp:CompareValidator ID="CompareValidator6" runat="server" 
+                                ControlToValidate="txtMobile" Display="Dynamic" 
+                                ErrorMessage="*لطفا عدد وارد نمایید" Font-Size="9pt" ForeColor="Red" 
+                                Operator="DataTypeCheck" Type="Integer" ValidationGroup="Save1"></asp:CompareValidator>--%>
+              <asp:RequiredFieldValidator ID="RequiredFieldValidator9" runat="server" 
+                                ControlToValidate="txtMobile" Display="Dynamic" ErrorMessage="*" 
+                                Font-Names="Tahoma" ForeColor="Red" ValidationGroup="Save1"></asp:RequiredFieldValidator>
+                            
+          </div>
+       </div>
+           <div class="register">
+          <div class="registerField">آدرس:</div>
+          <div class="registerValue">
+              <asp:TextBox ID="txtAddress" runat="server" Font-Names="Tahoma" 
+                                Width="150px" textMode="MultiLine"></asp:TextBox>
+                        
+              
+                            
+          </div>
+       </div>
+
+           <div class="register">
+          <div class="registerField">ایمیل:</div>
+          <div class="registerValue">
+              <asp:TextBox ID="txtEmail" runat="server" Font-Names="Tahoma" 
+                                Width="150px"></asp:TextBox>
+            
+                            
+          </div>
+       </div>
+           <div class="register">
+          <div class="registerField">
+              <asp:Label ID="lblAccountNumber" runat="server"></asp:Label>
+          </div>
+          <div class="registerValue">
+            <asp:TextBox ID="txtAccountnumber" runat="server" Font-Names="Tahoma" Width="150px"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" 
+                                ControlToValidate="txtAccountnumber" Display="Dynamic" ErrorMessage="*" 
+                                ForeColor="Red" ValidationGroup="Save1"></asp:RequiredFieldValidator>
+            
+          </div>
+       </div>
+   
+
+          
+           <div class="register">
+          <div class="registerField">نام بانک:</div>
+          <div class="registerValue">
+          <asp:DropDownList ID="drpPayment" runat="server" DataTextField="Text" 
+                                            DataValueField="bankId" Font-Names="Tahoma" Font-Size="8pt">
+                                        </asp:DropDownList>
+              </div>
+               </div>
+
+
+            <div class="register">
+          <div class="registerField"></div>
+          <div class="registerValue">
+                <asp:Button ID="btnSubmit" runat="server" Font-Names="Tahoma" Text="تایید" 
+                                ValidationGroup="Save1"  CssClass="but1" OnClick="btnSubmit_Click"/>
+                <asp:Label id="aa" runat="server"></asp:Label>
+              <asp:Label ID="lblMassage" runat="server" Visible="false"></asp:Label>
+          </div>
+       </div>
+
+     </div>
+</asp:Content>

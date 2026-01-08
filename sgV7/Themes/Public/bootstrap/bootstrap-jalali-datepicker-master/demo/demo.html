@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>jQuery UI Datepicker with Twitter Bootstrap Theme</title>
+
+        <link href="../../css/bootstrap.rtl.min.css" rel="stylesheet" />
+        <link href="../bootstrap-datepicker.css" rel="stylesheet" />
+
+        <style>body{margin:2em}</style>
+    </head>
+    <body>
+
+        <form>
+            <div class="control-group">
+                <label class="control-label">Datepicker</label>
+                <div class="controls">
+                    <input id="datepicker0" class="form-control" type="text">
+                </div>
+            </div>
+           
+        </form>
+        <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+        <script src="../bootstrap-datepicker.min.js"></script>
+        <script src="../bootstrap-datepicker.fa.min.js"></script>
+        <script>
+            $(document).ready(function() {
+                $("#datepicker0").datepicker();
+            
+            });
+        </script>
+    </body>
+</html>

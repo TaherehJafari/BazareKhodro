@@ -1,0 +1,252 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp110Master_en.master.cs" Inherits="Temp110Master_en" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Box.ascx" TagPrefix="Box" TagName="Box" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%@ Register Src="~/Module/FavoriteList.ascx" TagPrefix="FavoriteList" TagName="FavoriteList" %>
+
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/ContactUs.ascx" TagPrefix="Box" TagName="ContactUs" %>
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <style>
+        h3 a span {
+            color: #267876;
+        }
+
+        .panel-heading h3 {
+            color: #d5ad18;
+        }
+
+        @media(min-width:900px) {
+            .enfooter .col-md-4 {
+                width: 24.333% !important;
+            }
+        }
+
+        footer .Title-info {
+            color: #fff;
+            text-align: center;
+            font-size: 22px;
+            padding: 10px 0;
+        }
+
+        .enfooter > .col-md-4 {
+            padding-top: 10px;
+        }
+    </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href="Themes/Public/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+    <link href="Themes/Temp110en/css/style.css" rel="stylesheet" />
+    
+    <script src='<%# ResolveUrl("/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("/Themes/Public/bootstrap/scripts/bootstrap.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("/Themes/Temp110en/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("/Themes/Temp110en/scripts/date.js")%>' type="text/javascript"></script>
+<script src="Themes/Admintheme/Js/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function () { $(".product-link").responsiveEqualHeightGrid() });
+    </script>
+
+
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="index">
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="home">
+            <%-- shop start--%>
+            <div id="header_top" runat="server" class="container-fluid" style="background: #fff;">
+                <ul class="my_header_links">
+                    <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                        <li id="lblName1">
+                            <asp:HyperLink ID="lblNa" runat="server">
+                                <asp:Image runat="server" ID="gg" ImageUrl="Themes/Public/Paging/images/user.gif" Style="margin: 2px 0 0 0; float: left;" Height="15" />
+
+                            </asp:HyperLink>
+                            <asp:Label ID="lblName" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt"></asp:Label>
+                            <asp:Label ID="Label2" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt" Text=" خوش آمدید."></asp:Label>
+                        </li>
+                        <li>
+                            <asp:Image ID="Image2" Height="15" Style="margin: 2px 0 0 0; float: left;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="سبد خرید" runat="server" />
+                            <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+
+                                <span>
+                                    <label style="font-weight: bold;">
+                                        <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                    </label>
+                                    سبـدخریـد
+                                </span>
+                            </asp:HyperLink>
+                        </li>
+                        <%-- <li>
+                        <asp:Image ID="Image3" ImageUrl="~/Themes/Public/shop/Images/Bar_Code_Reader-128.png" runat="server" />
+                        <asp:LinkButton runat="server" ID="lblFollowCode" Text="پیگیری سفارش خرید" OnClick="lblFollowCode_Click">                                  
+                        </asp:LinkButton>
+                    </li>--%>
+                    </div>
+                    <div id="divRegister" runat="server" visible="false" style="display: inline-block;">
+                        <li class="loginic">
+                            <span class="piclog"></span>
+                            <asp:HyperLink ID="lblReg" Text="عضویت" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                            </asp:HyperLink>
+                        </li>
+                        <li class="last registeric">
+                            <span class="picreg"></span>
+                            <asp:HyperLink ID="lbllogin" Text="ورود" NavigateUrl="login.aspx" runat="server">                          
+                            </asp:HyperLink>
+                        </li>
+                    </div>
+                    <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                        <li>
+                            <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="ویرایش پروفایل" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="تغییر رمز عبور" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblShop" Text="لیست خرید" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="HyperLink1" Text="ارسال تیکت" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                            <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfCreateLink" Text="ایجاد لینک" NavigateUrl="CreateLink.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfMyCredit" Text="حساب کاربری من" NavigateUrl="MyCredit.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+
+                        </li>
+                        <li>
+                            <asp:LinkButton runat="server" ID="lbExit" Text="خروج" OnClick="lbExit_Click"></asp:LinkButton><br />
+                        </li>
+                    </div>
+                </ul>
+
+            </div>
+            <%-- shop end--%>
+            <div class="container-fluid noPad">
+                <header>
+                    <div class="container-fluid">
+                        <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+
+                        <div class="col-md-6 col-xs-6">
+                            <div class="col-md-1 noPad">
+                                <a href="http://tirdaykala.com/" style="position: absolute; left: -15px; z-index: 10; top: -6px;">
+                                    <img src="/Themes/Temp110en/images/persian-navid.png" class="img-responsive">
+                                </a>
+                            </div>
+                            <div class="col-md-11 col-md-offset-1">
+                                <menu:MenuMultiResponsive runat="server" ID="MenuMultiResponsive" PublicId="2" />
+                            </div>
+                        </div>
+
+
+                        <div class="row col-md-4 col-xs-6" style="top: -17px; left: 181px;">
+                            <div class="col-md-6 col-xs-6 logo" style="left: 52px; top: 11px;">
+                                 <Image:Image runat="server" ID="Image" PublicId="5" />
+                                <%--<img src="http://test.tirdaykala.com/Upload/Image/Large/637542518242257527.png" class="img-responsive">--%>
+                            </div>
+                            <div class="col-md-6 noPad">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <div class="col-md-12 noPad">
+                    <div id="Master" runat="server">
+                        <div id="Wrraper">
+                            <div class="container-fluid noPad fix-h">
+
+                                <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                                </asp:ContentPlaceHolder>
+
+                                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                </asp:ContentPlaceHolder>
+
+                                <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                                </asp:ContentPlaceHolder>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <style>
+                    .h {
+                        display: block;
+                        margin: auto;
+                    }
+
+                    .carousel-inner {
+                        box-shadow: unset !important;
+                    }
+
+                    .Blog1 .carousel {
+                        margin-bottom: 0;
+                        padding: 0 40px 0px 40px;
+                    }
+
+                    .Blog1 .carousel-control {
+                        top: 106%;
+                        width: 4%;
+                        font-size: 35px;
+                        color: #333;
+                        height: 0;
+                    }
+
+                    .item {
+                        border-bottom: unset !important
+                    }
+                </style>
+
+                <footer>
+                    <div class="container noPad enfooter">
+                        <div class="col-md-4">
+                            <Box:ContactUs runat="server" ID="ContactUs" />
+                        </div>
+                        <div class="col-md-4">
+                            <Info:Info runat="server" ID="Info3" PublicId="17" />
+                        </div>
+                        <div class="col-md-4">
+                            <Info:Info runat="server" ID="Info1" PublicId="18" />
+                        </div>
+                        <div class="col-md-4">
+                            <Info:Info runat="server" ID="Info2" PublicId="19" />
+                        </div>
+                        <%--<Info:Info runat="server" ID="Info2" PublicId="11" />--%>
+                        <%--  <Box:Box runat="server" ID="Box" PlaceId="4" />--%>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </form>
+    <script>
+    //$("#ctl00_Box_ctl03_txtEmailModule").attr("placeholder", "تلفن همراه");
+    //$('#Main').parent().removeClass('col-md-12 col-sm-12 col-xs-12 info-box');
+    //$('#Main').parent().addClass('col-md-4');
+    ////$('#ctl00_Box_15612').parent().removeClass('col-md-4');
+    //$('#ctl00_Box_15612').parent().addClass('col-md-2');
+
+    </script>
+     <%--<script src="Themes/Admintheme/Js/jquery.min.js"></script>--%>
+</body>
+</html>

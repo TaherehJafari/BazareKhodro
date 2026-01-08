@@ -1,0 +1,699 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="ProductDetailTab.aspx.cs" Inherits="ProductDetailTab" %>
+
+<%@ Register Src="~/Module/Info.ascx" TagName="Info" TagPrefix="Info" %>
+<%--<%@ Register Src="~/Module/ProductDetail.ascx" TagName="ProDetail" TagPrefix="NN" %>--%>
+<%@ Register Src="~/Module/ProductComment.ascx" TagName="com" TagPrefix="com" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="Server">
+
+    <style>
+        .comment2_txt .userN > span {
+            color: #4d4b4c;
+            font-size: 13px !important;
+        }
+
+        .comment2_txt_top {
+            padding: 10px 5px;
+        }
+
+        .commentimage {
+            margin-left: 5px;
+        }
+
+        .lbloff {
+            color: #46a349 !important;
+            font-size: 18px !important;
+            margin-top: -2px !important;
+        }
+
+        .Sitemap {
+            direction: rtl;
+            float: right;
+            font-size: 13px;
+            float: right !important;
+        }
+
+            .Sitemap h2, h1 {
+                line-height: normal !important;
+                direction: rtl;
+                float: right;
+                font-size: 13px;
+                float: right !important;
+                clear: none !important;
+                font-family: "B Yekan";
+                margin: 0;
+            }
+    </style>
+    <link href='<%= ResolveUrl("~/Themes/Public/shop/css/domttab.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Themes/scr/css/StylSheet.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Themes/scr/css/jqueryfancybox.css")%>' rel="stylesheet" />
+    <link href='<%# ResolveUrl("~/Themes/Public/shop/css/lightsllider.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Themes/zoom/css/alsdemo.css")%>' rel="stylesheet" />
+</asp:Content>
+
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" runat="Server">
+
+    <div class="menuouter">
+        <div class="menuinner">
+
+            <div class="product-detaitp">
+                <div class="sp" runat="server" id="dvSepecial" visible="false">
+                    <span class="spicial">ویژه</span>
+                </div>
+
+                <div id="product_page" class="product_page">
+
+                    <div class="sp1" runat="server" id="dvCommingSoon" visible="false">
+                        <span class="spicial infu"></span>
+                    </div>
+                   
+
+
+
+                    <div id="Progress" style="opacity: 0.05">
+                    </div>
+
+
+                   
+
+                    <article id="contentnav">
+                    </article>
+
+                  
+
+                    <div class="domtab">
+                        <ul class="domtabs">
+                            <li class="tab1 active" id="LiDet"><a href="#Detail">مشخصات</a></li>
+                            <li class="tab4" runat="server" id="LiUpload" visible="false"><a href="#upload">آپلود فیلم</a></li>
+                            <li class="tab3" runat="server" id="Licom" visible="false"><a href="#command">جزئیات کالا</a></li>
+                            
+                            <li class="tab2"><a href="#what">درخواست خرید</a></li>
+                        </ul>
+
+                        <div style="display: block;" class="domtabDesc">
+                            <a id="what" name="what"></a>
+                            
+                            <div class="product_title">
+
+
+                                   <div class="product-lefttop">
+                            <div class="product_price">
+                                <div id="divPrice" runat="server" class="PanelPrice">
+
+                                </div>
+
+
+                                <span style="font-size: 11pt; font-family: tahoma;"></span>
+                              
+                          
+
+                                <div id="divImpactBuy">
+
+                                        <asp:Repeater ID="rpPImpactBuy" runat="server" OnItemDataBound="rpPImpactBuy_ItemDataBound">
+                                            <ItemTemplate>
+
+                                                <div class="title-color-tb">
+                                                    <asp:Label ID="Label1" runat="server" Style="color: #43778f; font-size: 13px;"
+                                                        Text='<%# Eval("Title")%>'></asp:Label>
+                                                </div>
+
+
+                                                <div class="color-tb">
+                                                    <asp:RadioButtonList ID="rpValue" onclick="rb0101(this.id);" DataTextField="ValueName" RepeatLayout="Table" RepeatDirection="Horizontal" DataValueField="Id" runat="server"></asp:RadioButtonList>
+                                                </div>
+
+                                            </ItemTemplate>
+                                            <FooterTemplate>
+                                            </FooterTemplate>
+                                        </asp:Repeater>
+
+
+
+                                        <asp:PlaceHolder ID="PlcPrice" runat="server">
+
+
+
+                                            <span id="LabelPrice">
+
+
+                                                <div class="off-price" style="display:none;">
+                                                    <span class="lblprice">قیمت برای شما</span>
+                                                    <asp:Label ID="lblprice" ClientIDMode="Static" runat="server" ></asp:Label>
+                                                    <asp:Label ID="lblPriceUnit" runat="server"></asp:Label>
+                                                </div>
+
+
+                                                <div id="divoff" style="display: none" runat="server" class="left-off">
+
+                                                    <span class="offtag">تخفیف </span>
+
+                                                    <asp:Label ID="lblOff" runat="server" ClientIDMode="Static" Text="" CssClass="lbloff"></asp:Label>
+                                                    <asp:Label ID="lblPriceUnitOff" runat="server"></asp:Label>
+
+                                                </div>
+
+
+                                                <div id="PanelBuy" runat="server">
+
+
+                                                    <span style="font-size: 8pt; font-family: tahoma;">
+                                                        <span>
+
+                                                            <input type="image" runat="server" src="~/Themes/Public/shop/images/plus-red.png" id="OnlineShop_imbUp">
+                                                            <span style="color: Red; display: none;" id="OnlineShop_RequiredFieldValidator1">*</span>
+
+                                                            <asp:TextBox runat="server" class="txtQuantity" ID="txtQuantity" ClientIDMode="Static" MaxLength="2" value="1"></asp:TextBox>
+
+                                                            <%--<asp:Label class="txtQuantity"  ID="txtQuantity"  ClientIDMode="Static" EnableViewState="true"   MaxLength="2" Text="1" runat="server" ></asp:Label>
+                                                            --%>
+                                                            <input type="image" style="height: 17px;" runat="server" src="~/Themes/Public/shop/images/104.png" id="OnlineShop_imbDown">
+                                                        </span>&nbsp;
+               
+               <span>
+
+                   <asp:Button ID="OnlineShop_btnAdd" runat="server" class="content_btn" ClientIDMode="Static" Text="خرید کالا" OnClick="OnlineShop_btnAdd_Click" Visible="true" />
+                   <br/>
+                   <asp:Label runat="server" ID="lblMinOrder" CssClass="lblMinOrder" style="display: none;" ></asp:Label>
+                    <asp:Label runat="server" ID="lblMinOrdermsg" CssClass="lblMinOrdermsg" style="display: none;color:green" ></asp:Label>
+                       
+                    <div class="dvOrder" runat="server" id="dvOrder" style="display: none;">
+                       <asp:Label runat="server" ID="lblAlarm" class="lblAlarm" Text="کالا موجود نیست در صورتیکه مایلید سفارش دهید"></asp:Label>
+                       <br></br>
+                       <asp:Label runat="server" ID="lblPriceOrder" CssClass="lblPriceOrder"></asp:Label>
+                       <br></br>
+                       <asp:HiddenField runat="server" ID="hfOrderType" ClientIDMode="Static" Value="1" />
+                   </div>
+
+                   <div runat="server" id="DivAlarm" class="DivAlarm" style="display: none; direction: rtl;">
+                       <input type="button" id="btnGetAlarmProduct" class="btnGetAlarmProduct" onclick="Info0101();" />
+                       <span>در صورتیکه کالا موجود شد اطلاع دهید</span>
+                   </div>
+
+               </span>
+                                                    </span>
+
+                                                </div>
+
+
+                                            </span>
+
+
+                                        </asp:PlaceHolder>
+
+                                        <%--<div  id=""  class="error"><span>error</span></div>--%>
+
+                                        <asp:Label ID="lblError" CssClass="error" runat="server" Text="" Visible="false"></asp:Label>
+
+                                    </div>
+
+
+                                  </div>
+                        </div>
+
+                            </div>
+                        </div>
+
+                        <div class="domtabDesc" id="TabDet">
+                            <a id="Detail" name="Detail"></a>
+                            
+                            <asp:HyperLink ID="hfProduct" runat="server"></asp:HyperLink>
+                            <div class="product_content">
+
+                                 <div class="product-left">
+
+
+                        <div class="mtb">
+                            <div class="paginationn dark1">
+                                <div class="Sitemap">
+                                    <asp:PlaceHolder ID="PlcSiteMap" runat="server"></asp:PlaceHolder>
+
+                                    <asp:Repeater ID="rpSiteMap" runat="server">
+                                        <ItemTemplate>
+                                            <h2>
+                                                <asp:HyperLink ID="hf" NavigateUrl='<%# Eval("RedirectLink").ToString()=="1"?GetRouteUrl("Category", new {CategoryId = Eval("Id")}):GetRouteUrl("ListProduct", new {ListProductId = Eval("Id")}) %>' runat="server"><%#Eval("Title") %></asp:HyperLink>
+
+                                            </h2>
+                                        </ItemTemplate>
+                                        <SeparatorTemplate>
+                                            <span class="Sp">»
+                                            </span>
+                                        </SeparatorTemplate>
+                                        <FooterTemplate>
+                                            <span class="Sp">»
+                                            </span>
+                                            <h1>
+                                                <asp:HyperLink ID="hfProduct" runat="server"></asp:HyperLink>
+
+                                            </h1>
+                                        </FooterTemplate>
+
+                                    </asp:Repeater>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                     
+
+                    </div>
+
+
+                                
+
+                                 <div  visible="false" id="divRelated" class="SimilarProducts1" runat="server">
+                                 
+
+<div class="simiproducts">
+                       
+    <div class="mainproduct">
+       
+                                        <%--عکس محصول--%>
+                                 <div class="product-right1" id="divImage" runat="server">
+                        <div id="RightSideProduct">
+                            <div class="zoom-wrapper">
+                                <div class="zoom-left">
+                                    <div class="zoominner" style="">
+                                        <img style="border: 1px solid #e8e8e6;" id="zoom_03f" src="ddd" data-zoom-image="" runat="server" />
+                                    </div>
+
+                                    <div id="lista1" class="als-container">
+                                        <span class="als-prev"></span>
+                                        <div class="als-viewport" style="width: auto !Important">
+                                            <div id="gallery_01f" style="width: 400px !Important;">
+                                                <div class="gallery_01f mainproductp" >
+                                                    <asp:Repeater ID="repGallery" runat="server">
+                                                        <HeaderTemplate>
+                                                        </HeaderTemplate>
+                                                        <ItemTemplate>
+                                                            <a href="#" class="elevatezoom-gallery" data-update="" id="HyperLink1" data-image='<%#"../../Upload/Image/large/"+Eval("Image") %>' data-zoom-image='<%#"../../Upload/Image/large/"+Eval("Image") %>' runat="server" >
+                                                                <%-- <a  class="elevatezoom-gallery"  data-update="" title='<%#Eval("Title")%>'  data-image='<%#"~/Upload/Image/Small/"+Eval("Image") %>' data-zoom-image='<%#"/../Upload/Image/large/"+Eval("Image") %>' >--%>
+                                                                <asp:Image ID="Image1" runat="server" ImageUrl='<%#"~/Upload/Image/small/"+Eval("Image") %>' AlternateText='<%#Eval("Title") %>' Width="75" Height="60px" />
+                                                            </a>
+                                                        </ItemTemplate>
+                                                    </asp:Repeater>
+
+                                                    <%--                    <a href="#"  class="elevatezoom-gallery active" data-update="" data-image="images/small/image1.png" data-zoom-image="images/large/image1.png">
+                        <img src="images/thumb/image1.jpg" width="100" /></a>--%>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="als-next"></span>
+                                    </div>
+
+                                    <a href="#" class="jTscrollerPrevButton"></a>
+                                    <a href="#" class="jTscrollerNextButton"></a>
+                                </div>
+
+                                <div style="clear: both;"></div>
+
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+                                <%--عکس محصول--%>
+
+                                 <div id="SimilarProductsTitle1" class="mainpic">
+                                                    <span class="SimilarProductsTtitle" id="ContentPlaceHolder2_repRelatedProduct_Label2_0">عنوان
+                                                    </span>
+                                                </div>
+                                
+    </div>
+
+
+
+                        <div class="relatidpr">
+                            
+                            <div class="SimilarProductsLableDiv">
+
+                            <asp:Label ID="Label1" CssClass="SimilarProductsLable" runat="server" Text="محصولات مرتبط"></asp:Label>
+                        </div>
+
+                            <ul id="content-slider" class="content-slider">
+
+                                
+                                <asp:Repeater ID="repRelatedProduct" runat="server">
+                                    <HeaderTemplate>
+                                    </HeaderTemplate>
+
+
+                                    <ItemTemplate>
+                                        <li>
+
+                                            <%--  <a  class="productItem" title='<%#Eval("Title")%>' data-imgurl='<%#"/../Upload/Image/Large/"+Eval("Image") %>'  rel="gallery">--%>
+                                            <asp:HyperLink runat="server" ID="HyperLink2"
+                                                NavigateUrl='<%# GetRouteUrl("ProductDetail", new {ProductId = Eval("RelatedProductId"),Name=Eval("Title") }) %>' CssClass="productss">
+                                                <asp:HiddenField ID="hf" runat="server" Value='<%#Eval("Id")%>' />
+                                                <div id="SimilarProductsImage">
+                                                    <asp:Image ID="Image2" CssClass="SimilarProductsImage" runat="server" ImageUrl='<%#"~/Upload/Image/Small/"+Eval("Image") %>' AlternateText='<%#Eval("Title") %>' />
+                                                </div>
+                                                <div id="SimilarProductsTitle">
+                                                    <asp:Label ID="Label2" runat="server" CssClass="SimilarProductsTtitle" Text='<%#Eval("Title")%>'></asp:Label>
+                                                </div>
+
+                                            </asp:HyperLink>
+                                        </li>
+                                    </ItemTemplate>
+
+
+
+                                    <FooterTemplate></FooterTemplate>
+                                </asp:Repeater>
+                            </ul>
+                        </div>
+
+
+
+
+
+    </div>
+
+                    </div>
+
+
+
+  <div class="summeryy">
+
+                        <div class="summary" runat="server" id="divsummery">
+                            <asp:Label ID="lblsumery" runat="server" Text='<%#Eval("Summery")%>'></asp:Label>
+                        </div>
+
+                    </div>
+
+
+
+                                 <div class="dc-impactdiv">
+
+                                        <div id="LeftSideProduct">
+
+                                            <ul class="colorss">
+                                                <asp:PlaceHolder ID="plcShowDetail" runat="server"></asp:PlaceHolder>
+                                            </ul>
+
+
+                                            <ul class="colorss">
+                                                <asp:Repeater ID="rpShowTopPage" runat="server">
+                                                    <ItemTemplate>
+                                                        <li>
+                                                            <span class="prodt-tit"><%#Eval("Title") %> </span>
+                                                            <span class="prodt-dc"><%#Eval("Value") %> </span>
+                                                        </li>
+
+                                                    </ItemTemplate>
+
+                                                </asp:Repeater>
+                                            </ul>
+
+
+
+                                        </div>
+
+                                    </div>
+
+
+
+
+
+
+                               
+
+                            </div>
+                        </div>
+
+                        <div class="domtabDesc" style="display: none;" runat="server" id="Tabcom" visible="false">
+                            <a id="command" name="command"></a>
+                           
+
+                             <asp:Repeater ID="rpParent" runat="server" OnItemDataBound="rpParent_ItemDataBound">
+                                    <ItemTemplate>
+
+
+                                        <div class="Clear" id="Parent" style="margin-top: 10px;">
+                                            <div class="divRight" style="width: 600px">
+                                                <div class="DivFieldSection">
+                                                    <div class="Label"><%#Eval("Title")%></div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="Clear" id="Chield">
+                                            <div class="divRight" style="width: 100%">
+                                                <div class="DivFieldSection">
+                                                    <asp:Repeater ID="rpPChield" runat="server" OnItemDataBound="rpPChield_ItemDataBound">
+                                                        <ItemTemplate>
+
+                                                            <div class="Clear information">
+                                                                <div class="divRight divright1">
+                                                                    <div class="DivFieldSection">
+                                                                        <asp:HiddenField ID="hfId" Value='<%#Eval("Id")%>' runat="server" />
+                                                                        <asp:HiddenField ID="hfType" Value='<%#Eval("Type")%>' runat="server" />
+
+                                                                        <asp:Label ID="Label1" runat="server" class="detailt" Text='<%# Eval("Title")%>'></asp:Label>
+
+
+
+                                                                    </div>
+                                                                </div>
+                                                                <div class="Clear value1" id="Value">
+
+                                                                    <asp:Image ID="imgValue" Visible="false" ImageUrl='<%#Eval("ChbValue").ToString()==""?"~/Themes/Admin/Image/uncheck.png":(Convert.ToBoolean(Eval("ChbValue"))==true? "~/Themes/Admin/Image/checked.png":"~/Themes/Admin/Image/uncheck.png")%>' runat="server" />
+                                                                    <asp:Label ID="lblValue" Visible="false" runat="server" Text='<%#Eval("TextValue")%>'></asp:Label>
+
+
+                                                                    <asp:Repeater ID="rpValue" runat="server">
+                                                                        <ItemTemplate>
+                                                                            <asp:HiddenField ID="hfIdDetail" Value='<%#Eval("Id")%>' runat="server" />
+
+                                                                            <asp:Label ID="Label1" runat="server" Text='<%#Eval("ValueName")%>'></asp:Label>
+
+
+                                                                        </ItemTemplate>
+                                                                        <SeparatorTemplate>
+                                                                            ,
+                                                                        </SeparatorTemplate>
+                                                                    </asp:Repeater>
+                                                                </div>
+
+
+                                                            </div>
+
+
+                                                        </ItemTemplate>
+                                                    </asp:Repeater>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                    </ItemTemplate>
+                                </asp:Repeater>
+
+
+                             <span style="" class="moreinfo">
+
+                                    <asp:Label ID="OnlineShop_LabelProductName" runat="server"></asp:Label>
+                                </span>
+
+
+
+                            <div class="product_content">
+                                <asp:HiddenField ID="CommentType" runat="server"></asp:HiddenField>
+
+
+
+                                <asp:Label ID="LblTitleModule" runat="server" Text="" ClientIDMode="Static" CssClass="LblTitleContactUs" ClientID="LblTitle">
+                                    <Info:Info runat="server" ID="Info3" PublicId="11" />
+                                </asp:Label>
+                                <div class="comment">
+                                    <div class="comment_tiltle"><span></span></div>
+
+
+
+
+
+
+                                    <div class="allcomments">
+                                        <asp:Repeater ID="repProductCommand" runat="server">
+                                            <ItemTemplate>
+
+                                                <div class="comment2_txt evencomments">
+
+                                                    <div class="comment2_txt_top">
+                                                        <asp:Image ID="Image1" runat="server" ImageUrl="~/Themes/Public/Paging/images/comment.png" Width="25" Height="25" CssClass="commentimage" />
+                                                        <span class="userN">
+                                                            <asp:Label ID="LblName" runat="server" Text='<%#Eval("Name") %>'></asp:Label>
+                                                        </span>
+
+                                                    </div>
+
+                                                    <p>
+                                                        <asp:Label ID="lbltext" runat="server" Text='<%#Eval("Description") %>'></asp:Label>
+                                                    </p>
+                                                </div>
+
+
+                                            </ItemTemplate>
+
+                                            <AlternatingItemTemplate>
+
+                                                <div class="comment2_txt oddcomments">
+
+                                                    <div class="comment2_txt_top">
+                                                        <asp:Image ID="Image1" runat="server" ImageUrl="~/Themes/Public/Paging/images/comment.png" Width="25" Height="25" />
+                                                        <span class="userN">
+                                                            <asp:Label ID="LblName" runat="server" Text='<%#Eval("Name") %>'></asp:Label>
+                                                        </span>
+
+                                                    </div>
+
+                                                    <p>
+                                                        <asp:Label ID="lbltext" runat="server" Text='<%#Eval("Description") %>'></asp:Label>
+                                                    </p>
+                                                </div>
+
+                                            </AlternatingItemTemplate>
+
+                                            <FooterTemplate></table></FooterTemplate>
+                                        </asp:Repeater>
+                                    </div>
+
+
+
+
+
+
+
+
+                                </div>
+
+                               
+                            </div>
+                        </div>
+
+                        <div class="domtabDesc" style="display: none;" runat="server" id="TabUpload" visible="false">
+
+
+                            <a id="upload" name="upload"></a>
+                            <div class="product_content">
+                                <asp:HiddenField ID="hfImagename" runat="server" />
+                                <asp:HiddenField ID="hfuploadId" runat="server" />
+                                <div class="Clear">
+
+                                    <div id="divRight">
+                                        <asp:Repeater ID="repFileUpload" runat="server">
+
+                                            <HeaderTemplate>
+                                                <div></div>
+                                            </HeaderTemplate>
+                                            <ItemTemplate>
+                                                <div class="divRight">
+
+                                                    <div class="divRightImg">
+                                                        <asp:Image ID="Image1" runat="server" ImageUrl="~/Themes/Public/shop/Images/DownloadIcon.png" /></td>
+                                                    </div>
+
+                                                    <div class="divRightTitle">
+                                                        <%#Eval("Title")%>
+                                                    </div>
+
+                                                    <div class="divRightFile">
+
+                                                        <asp:Button runat="server" CssClass="btndivRightFile" ID="btndownload" OnClick="linkfileName_Click" CommandArgument='<%#Eval("FileName") %>' CommandName='<%#Eval("Title") %>' Text="دانلود" />
+                                                    </div>
+
+                                                </div>
+
+                                            </ItemTemplate>
+
+
+                                        </asp:Repeater>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+
+
+
+                   
+
+
+
+
+
+
+                    <asp:PlaceHolder ID="plcKeyword" runat="server">
+                        <div class="keyword">
+                            کلمات کلیدی:
+                    <asp:Label ID="lblKeyword" runat="server" Text=""></asp:Label>
+                        </div>
+                    </asp:PlaceHolder>
+
+
+                </div>
+            </div>
+
+            <%--zoom and box --%>
+            <script src='<%=ResolveUrl("~/Themes/Public/shop/js/Custom.js")%>' type="text/javascript"></script>
+            <script src='<%= ResolveUrl("~/Themes/scr/js/jquery.elevatezoom.js")%>' type="text/javascript"></script>
+            <script src='<%= ResolveUrl("~/Themes/scr/js/jquery.fancybox.pack.js")%>' type="text/javascript"></script>
+           <%-- <script src='<%=  ResolveUrl("~/Themes/Public/shop/js/lightslider.js")%>' type="text/javascript"></script>--%>
+            <script src='<%=  ResolveUrl("~/Themes/Public/shop/js/domtab.js")%>' type="text/javascript"></script>
+
+
+            <script type="text/javascript">
+                $(function () {
+                    $('#contactFrame').css('width', '100%');
+                });
+                function SuccessSubmit() {
+                    alert("ثبت با موفقیت انجام شد");
+                }
+
+            </script>
+         <%--   <script>
+                $(document).ready(function () {
+                    $("#content-slider").lightSlider({
+                        loop: true,
+                        keyPress: true
+                    });
+
+                });
+            </script>--%>
+
+            <script type="text/javascript">
+                $(document).ready(function () {
+
+                    $('#<%=zoom_03f.ClientID%>').elevateZoom({
+                        constrainType: "height", constrainSize: 274,
+                        zoomType: "lens", containLensZoom: true,
+                        gallery: 'gallery_01f',
+                        cursor: 'pointer', galleryActiveClass: "active"
+                    });
+
+
+                    $('#<%=zoom_03f.ClientID%>').bind("click", function (e) {
+                        var ez = $('#<%=zoom_03f.ClientID%>').data('elevateZoom');
+                        ez.closeAll(); //NEW: This function force hides the lens, tint and window	
+                        $.fancybox(ez.getGalleryList());
+                        return false;
+                    });
+                });
+            </script>
+
+        </div>
+    </div>
+</asp:Content>
+
+

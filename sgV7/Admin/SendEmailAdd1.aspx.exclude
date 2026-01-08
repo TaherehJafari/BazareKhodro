@@ -1,0 +1,318 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="SendEmailAdd1.aspx.cs" Inherits="Admin_BoxSettings" %>
+<%@ Register Assembly="DevExpress.Web.ASPxTreeList.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxTreeList" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.ASPxHtmlEditor.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxHtmlEditor" TagPrefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxSpellChecker.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" namespace="DevExpress.Web.ASPxSpellChecker" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxEditors.v12.1" namespace="DevExpress.Web.ASPxEditors" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxTreeList.v12.1" namespace="DevExpress.Web.ASPxTreeList" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxSpellChecker.v12.1" namespace="DevExpress.Web.ASPxSpellChecker" tagprefix="dx" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+<link href="../Themes/Admintheme/Styles/Grid.css" rel="stylesheet" />
+ <script src="../Themes/Admintheme/Js/jquery.min.js"></script>
+<script src="../Themes/Admintheme/Js/jquery.blockUI.js"></script>
+    <title></title>
+        
+    <script type="text/javascript" >
+
+
+        function SuccessSubmit() {
+            window.top.window.RefreshPage();
+        }
+
+        function fail(Msg) {
+            success(Msg);
+        }
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server">
+</asp:ScriptManager>
+        <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Always"  >
+        <contenttemplate>
+                    <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">عنوان</div>
+        <asp:TextBox runat="server" ID="txtTitle"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+      </div>
+            </div>
+         </div>
+         <br />
+                               <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">ایمیل</div>
+      <asp:DropDownList ID="drpEmail" Width="200px" runat="server"></asp:DropDownList>
+      </div>
+                   
+            </div>
+         </div>
+         <br />
+                 <asp:Panel ID="Panel1" runat="server" Style="direction:rtl" GroupingText="متن ایمیل">
+   <div class="DivFieldsContainerSection">
+           <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">موضوع</div>
+            <asp:RadioButtonList ID="rdTypeBox"  RepeatColumns="5" RepeatLayout="Table" OnSelectedIndexChanged="rdTypeBox_SelectedIndexChanged"
+             
+               Width="500" runat="server"  AutoPostBack="true"
+              >
+                         <asp:ListItem Text="اخبار" Value="5"></asp:ListItem>
+                <asp:ListItem Text="متن" Value="1"></asp:ListItem>
+        </asp:RadioButtonList> 
+       </div>
+            </div>
+         </div>
+         <br />
+
+
+   
+
+   
+        <div class="Clear" runat="server"  id="TypeModule">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">نمایش به صورت</div>
+                 <asp:RadioButtonList ID="rdTypeModule"  AutoPostBack="true" OnSelectedIndexChanged="rdTypeModule_SelectedIndexChanged"   RepeatColumns="5" RepeatLayout="Table" 
+               Width="500" runat="server"  
+              >
+        </asp:RadioButtonList> 
+      </div>
+            </div>
+         </div>    
+         <br />
+
+            <div runat="server" visible="false" id="CountModule">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">تعداد</div>
+        <asp:TextBox runat="server" ID="txtCountModule"   style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+      </div>
+            </div>
+         </div>
+
+        <br />
+
+       <asp:Panel ID="PlcCustom" runat="server" style="display:none" >
+
+
+            <dx:ASPxTreeList ID="treeList" runat="server" AutoGenerateColumns="False" Width="50%"  
+            KeyFieldName="Id" ParentFieldName="ParentId" AutoGenerateServiceColumns="True" 
+             RightToLeft="True" DataCacheMode="Enabled" 
+            CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua" 
+            Theme="Aqua" SettingsPager-AlwaysShowPager="True"  
+                SettingsPager-NumericButtonCount="50" 
+               >
+            <Images SpriteCssFilePath="App_Themes/Aqua/{0}/sprite.css">
+                <LoadingPanel Url="App_Themes/Aqua/TreeList/Loading.gif">
+                </LoadingPanel>
+            </Images>
+            <SettingsLoadingPanel ImagePosition="Top" />
+            <Settings GridLines="Both" />
+            <SettingsBehavior AllowFocusedNode="True" FocusNodeOnLoad="false" />
+            <ClientSideEvents  />
+            <Columns>
+
+  
+
+                  <dx:TreeListTextColumn Caption="Check " FieldName="Check" Visible="false" VisibleIndex="0"
+                    HeaderStyle-HorizontalAlign="Center" CellStyle-HorizontalAlign="Right">
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <CellStyle HorizontalAlign="Right">
+                    </CellStyle>
+                </dx:TreeListTextColumn>
+
+                <dx:TreeListTextColumn Caption="عنوان " FieldName="Title" VisibleIndex="1"
+                    HeaderStyle-HorizontalAlign="Center" CellStyle-HorizontalAlign="Right">
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <CellStyle HorizontalAlign="Right">
+                    </CellStyle>
+                </dx:TreeListTextColumn>
+       
+
+     
+                <%-- دکمه های موجود در درخت --%>
+            </Columns>
+            <Styles CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua">
+                <Node Font-Size="9pt">
+                </Node>
+                <CustomizationWindowContent VerticalAlign="Top">
+                </CustomizationWindowContent>
+            </Styles>
+            <ImagesEditors>
+                <DropDownEditDropDown>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtDropDownHover_Aqua" PressedCssClass="dxEditors_edtDropDownPressed_Aqua" />
+                </DropDownEditDropDown>
+                <SpinEditIncrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditIncrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditIncrementImagePressed_Aqua" />
+                </SpinEditIncrement>
+                <SpinEditDecrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditDecrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditDecrementImagePressed_Aqua" />
+                </SpinEditDecrement>
+                <SpinEditLargeIncrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeIncImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeIncImagePressed_Aqua" />
+                </SpinEditLargeIncrement>
+                <SpinEditLargeDecrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeDecImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeDecImagePressed_Aqua" />
+                </SpinEditLargeDecrement>
+            </ImagesEditors>
+             <SettingsPager AlwaysShowPager="True" NumericButtonCount="50">
+             </SettingsPager>
+            <SettingsCustomizationWindow Enabled="True" />
+             <SettingsSelection Enabled="True" Recursive="true"/>
+        </dx:ASPxTreeList>
+  <br />
+
+
+      </asp:Panel>
+      <br />
+
+          <div id="Div3" class="DivFieldSection">
+              <asp:Button ID="btnshow" runat="server" Style="width:200px" Text="اضافه کردن به متن ایمیل" CssClass="Submit"  onclick="btnshow_Click" />
+
+          </div>
+           
+       </asp:Panel>
+   <asp:Panel ID="plctext" runat="server" GroupingText="متن" style="direction:rtl;display:none" Width="100%">
+ 
+
+         <br />
+      <div class="Clear">
+         <div id="Div4" class="DivFieldSection" style="clear:both"  >
+        <div  class="Label">
+     
+                           
+        </div>
+              <dx:ASPxHtmlEditor ID="txtDescription"  Width="600px"  RightToLeft="True"     runat="server">
+                              <SettingsImageUpload UploadImageFolder="~/upload/Menu/Large"  />
+                            
+                            </dx:ASPxHtmlEditor>
+      </div>
+      </div>
+          </asp:Panel>
+          <asp:Panel ID="pnlUser" runat="server" Style="direction:rtl;display:none;"  GroupingText="کاربران">
+
+                <div class="DivFieldsContainerSection">
+           <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">کاربران</div>
+            <asp:RadioButtonList ID="rdUser"  RepeatColumns="5" RepeatLayout="Table" OnSelectedIndexChanged="rdUser_SelectedIndexChanged"
+             
+               Width="500" runat="server"  AutoPostBack="true"
+              >
+                         <asp:ListItem Text="تمامی کاربران" Value="1"></asp:ListItem>
+                <asp:ListItem Text="انتخاب کابر" Value="2"></asp:ListItem>
+        </asp:RadioButtonList> 
+       </div>
+            </div>
+              </div>
+                    <br />
+
+     <asp:Panel ID="plcUser" runat="server" style="display:none" >
+
+            <dx:ASPxTreeList ID="trUser" runat="server" AutoGenerateColumns="False" Width="50%"  
+            KeyFieldName="Id" ParentFieldName="ParentId" AutoGenerateServiceColumns="True" 
+             RightToLeft="True" DataCacheMode="Enabled" 
+            CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua" 
+            Theme="Aqua" SettingsPager-AlwaysShowPager="True"  
+                SettingsPager-NumericButtonCount="50" 
+               >
+            <Images SpriteCssFilePath="App_Themes/Aqua/{0}/sprite.css">
+                <LoadingPanel Url="App_Themes/Aqua/TreeList/Loading.gif">
+                </LoadingPanel>
+            </Images>
+            <SettingsLoadingPanel ImagePosition="Top" />
+            <Settings GridLines="Both" />
+            <SettingsBehavior AllowFocusedNode="True" FocusNodeOnLoad="false" />
+            <ClientSideEvents  />
+            <Columns>
+
+  
+
+                  <dx:TreeListTextColumn Caption="Check " FieldName="Check" Visible="false" VisibleIndex="0"
+                    HeaderStyle-HorizontalAlign="Center" CellStyle-HorizontalAlign="Right">
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <CellStyle HorizontalAlign="Right">
+                    </CellStyle>
+                </dx:TreeListTextColumn>
+
+                <dx:TreeListTextColumn Caption="نام کاربر " FieldName="Name" VisibleIndex="1"
+                    HeaderStyle-HorizontalAlign="Center" CellStyle-HorizontalAlign="Right">
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <CellStyle HorizontalAlign="Right">
+                    </CellStyle>
+                </dx:TreeListTextColumn>
+       
+         <dx:TreeListTextColumn Caption="ایمیل "  FieldName="Email" VisibleIndex="2"
+                    HeaderStyle-HorizontalAlign="Center" CellStyle-HorizontalAlign="Right">
+                    <HeaderStyle HorizontalAlign="Center" />
+                    <CellStyle HorizontalAlign="Right">
+                    </CellStyle>
+                </dx:TreeListTextColumn>
+ 
+     
+                <%-- دکمه های موجود در درخت --%>
+            </Columns>
+            <Styles CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua">
+                <Node Font-Size="9pt">
+                </Node>
+                <CustomizationWindowContent VerticalAlign="Top">
+                </CustomizationWindowContent>
+            </Styles>
+            <ImagesEditors>
+                <DropDownEditDropDown>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtDropDownHover_Aqua" PressedCssClass="dxEditors_edtDropDownPressed_Aqua" />
+                </DropDownEditDropDown>
+                <SpinEditIncrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditIncrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditIncrementImagePressed_Aqua" />
+                </SpinEditIncrement>
+                <SpinEditDecrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditDecrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditDecrementImagePressed_Aqua" />
+                </SpinEditDecrement>
+                <SpinEditLargeIncrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeIncImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeIncImagePressed_Aqua" />
+                </SpinEditLargeIncrement>
+                <SpinEditLargeDecrement>
+                    <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeDecImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeDecImagePressed_Aqua" />
+                </SpinEditLargeDecrement>
+            </ImagesEditors>
+             <SettingsPager AlwaysShowPager="True" NumericButtonCount="50">
+             </SettingsPager>
+            <SettingsCustomizationWindow Enabled="True" />
+             <SettingsSelection Enabled="True" Recursive="true"/>
+        </dx:ASPxTreeList>
+  <br />
+
+
+      </asp:Panel>
+         </div>
+             
+      <asp:Button ID="btnSubmit" runat="server" Text="ثبت" CssClass="Submit"  onclick="btnSubmit_Click" />
+              </asp:Panel>
+ 
+</contenttemplate>
+<%--          <Triggers>
+        <asp:PostBackTrigger ControlID = "btnSubmit"/>
+        <asp:PostBackTrigger ControlID = "btnshow"/>
+        <asp:PostBackTrigger  ControlID="rdTypeBox"/>
+
+
+    </Triggers>--%>
+       </asp:UpdatePanel>
+    </form>
+</body>
+</html>

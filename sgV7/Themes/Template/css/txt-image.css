@@ -1,0 +1,13 @@
+﻿.img-responsive-rp {
+   max-width: 145px !important;
+    height: 115px !important;
+    min-width: 100px;
+    padding: 5px;
+    display: inline-block !important;
+}
+.mb-25{
+    margin-bottom:25px;
+}
+.noPad{
+	padding:0;
+}

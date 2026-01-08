@@ -1,0 +1,28 @@
+﻿.div-like {
+    display: inline-block;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.46);
+    background: #ffffff;
+    padding: 0px 4px 1px;
+    border-radius: 5px;
+    line-height: 1em;
+    font-size: 13px;
+    margin-bottom: 5px;
+    margin-right: 10px;
+}
+.align {
+    vertical-align: sub;
+}
+.dislike-icon {
+    color: #df0c0c;
+    font-size: 18px;
+}
+.like-icon {
+    color: #19a929;
+    font-size: 18px;
+}
+.color-red {
+    color: #ba1c1c;
+}
+.color-green {
+    color: #1c9329;
+}

@@ -1,0 +1,688 @@
+﻿@font-face {
+    font-family: "Yekan" !important;
+    src: url(../fonts/BYekan.eot);
+    src: url(../fonts/BYekan.eot?#iefix) format("embedded-opentype"), url(../fonts/BYekan.woff) format("woff"), url(../fonts/BYekan.ttf) format("truetype"), url(../fonts/BYekan.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "dorit";
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot);
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot?#iefix) format("embedded-opentype"),url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "BTitr";
+    src: url(../fonts/BTitrBold.eot);
+    src: url(../fonts/BTitrBold.eot?#iefix) format("embedded-opentype"), url(../fonts/BTitrBold.woff) format("woff"), url(../fonts/BTitrBold.ttf) format("truetype"), url(../fonts/BTitrBold.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+body {
+
+     /*font-family: Yekan;
+     font-size:13px;*/
+}
+/*.btn{
+	background:linear-gradient(to bottom, #444444, #222222);
+	padding:8px 12px;
+	cursor:pointer;
+	border:1px solid #2C467E;
+	border-radius:4px;
+	margin:2px 0px 6px 0px;
+	font:8pt Tahoma, Geneva, sans-serif;
+	color:#FFFFFF;
+	text-decoration:none;
+}*/
+.b1{
+	background:linear-gradient(to bottom, #555, #111);
+	border-color:#333;
+	/*font:normal 18px yekan;*/
+}
+.b2{
+	background:linear-gradient(to bottom, #555, #222);
+	border-color:#b31919;
+		/*font:normal 18px yekan;*/
+}
+.b3{
+	background:linear-gradient(to bottom, #69b319, #578e1c);
+	border-color:#578e1c;
+		/*font:normal 18px yekan;*/
+}
+.b4{
+	background:linear-gradient(to bottom, #e8b15b, #b27d29);
+	border-color:#b27d29;
+		/*font:normal 18px yekan;*/
+}
+.b5{
+	background:linear-gradient(to bottom, #29aab2, #187278);
+	border-color:#187278;
+}
+.demo-container {
+	width: 600px;
+	height: 320px;
+}
+
+.demo-placeholder {
+	width: 400px;
+	height: 300px;
+	font-size: 14px;
+	line-height: 1.2em;
+}
+
+.legend table {
+	border-spacing: 5px;
+}
+.valid_box2{width:92%;background:#e3a02c;
+border:1px #ddd solid;padding:10px;margin:0 0 10px 0;}
+.valid_box3{width:92%;clear:both;background: #EFEFEF;
+border:1px #77DC5C solid;padding:5px 20px 36px 60px;margin:0 0 10px 0;}
+.valid_boxLogin{clear:both;               
+background: #000;border: 1px #cccccc solid;
+padding:5px 20px 6px 60px;margin:0 0 10px 0; text-align:right;}
+.valid_boxLogin h3{ font:normal 16px yekan; color:#fff; text-align:right; padding:0; margin:0;}
+ .grid
+{
+	color : #444;
+	/*font-family : Tahoma;
+	font-size : 8pt;*/
+	font-style : normal;
+	font-weight : normal;
+	text-decoration : none;
+	background-color : White;
+	text-align : center;
+	vertical-align : middle;
+	border-style : solid;
+	border-width : 1px;
+	border-color : rgb(147, 149, 152);
+	width : 100%;
+}
+.gridCell
+{
+	height : 32px;
+	color : Black;
+	/*font-family : Tahoma;*/
+	font-size : 11pt;
+	font-style : normal;
+	font-weight : normal;
+	text-decoration : none;
+	text-align : center;
+	vertical-align : middle;
+	/*text-align:right;*/
+	padding:10px;
+	border-style : solid;
+	border-width : 1px;
+	border-color : rgb(147, 149, 152);
+}
+.gridCell span{  text-align:right;}
+.gridHeader
+{
+	color : #444;
+	text-decoration : none;
+	background-color : rgb(220, 221, 222);
+	text-align : center;
+	vertical-align : middle;
+	height : 30px;
+	border-style : solid;
+	border-width : 1px;
+	border-color : rgb(147, 149, 152);
+}
+
+.textboxx
+{
+    background: url('../images/user.png') no-repeat scroll right center #eee;
+    border: 1px solid #ccc;
+
+    color: #333;
+    padding: 4px 10px;
+    outline: none;
+   
+   
+    
+    
+}
+.btnDownload
+{
+    background: url('../Image/Grid/download.png') no-repeat scroll right center;
+   
+  
+   
+   
+    
+    
+}
+.showInList
+{
+    padding-top: 0px;
+    text-align: center;
+    font-style: normal;
+    font-weight: normal;
+    color: White;
+    text-decoration: none;
+    padding-left: 0px;
+    padding-right: 46px;
+    padding-top: 3px;
+    padding-bottom: 0px;
+    background-image: url('../Image/inactive.png');
+    background-repeat: no-repeat;
+    color:Black;
+}
+.showInList2
+{
+    padding-top: 0px;
+    text-align: center;
+    font-style: normal;
+    font-weight: normal;
+    color: White;
+    text-decoration: none;
+    padding-left: 0px;
+    padding-right: 18px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    background-image: url('../Image/inactive.gif');
+    background-repeat: no-repeat;
+    color:Black;
+}
+.NoshowInList
+{
+    padding-top: 0px;
+    text-align: center;
+    font-style: normal;
+    font-weight: normal;
+    color: White;
+    text-decoration: none;
+    padding-left: 0px;
+    padding-right: 41px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-image: url('../Image/active.png');
+    background-repeat: no-repeat;
+    color: Black;
+}
+.popcontextpanel
+{
+    width: 240px;
+    background-repeat: no-repeat;
+    border-style: solid;
+    border-width: 1px;
+    border-color: Black;
+    text-align: justify;
+    font-size: 8pt;
+    font-weight: normal;
+    padding: 5px 5px 5px 5px;
+    color: Black;
+    line-height: 20px;
+    background-color: #EEEEEE;
+}
+.gridHeader2
+{
+	color : rgb(25, 73, 79);
+	/*font-family : Tahoma;*/
+	font-size : 10pt;
+	font-style : normal;
+	font-weight : bold;
+	text-decoration : none;
+	background-color : rgb(190, 220, 250);
+	text-align : center;
+	vertical-align : middle;
+	height : 30px;
+	border-style : solid;
+	border-width : 1px;
+	border-color : rgb(147, 149, 152);
+}
+.gridHeader3
+{
+	color :rgb(133, 54, 218);
+	/*font-family : Tahoma;*/
+	font-size : 10pt;
+	font-style : normal;
+	font-weight : bold;
+	text-decoration : none;
+	background-color : rgb(185, 234, 210);
+	text-align : center;
+	vertical-align : middle;
+	height : 30px;
+	border-style : solid;
+	border-width : 1px;
+	border-color : rgb(147, 149, 152);
+}
+ .tooltip2 {
+           
+            color: #000000;
+            outline: none;
+            cursor: pointer;
+            text-decoration: none;
+            position: relative;
+        }
+
+            .tooltip2 span {
+                margin-right: -999em;
+                position: absolute;
+               /* opacity: 0;*/
+            }
+
+            .tooltip2:hover span {
+                border-radius: 5px 5px;
+                -moz-border-radius: 5px;
+                -webkit-border-radius: 5px;
+                box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+                -webkit-box-shadow: 0px 0px rgba(0, 0, 0, 0.1);
+                -moz-box-shadow: 0px 0px rgba(0, 0, 0, 0.1);
+                font-family: 'BBadr';
+                position: absolute;
+                left: 2em;
+                top: 0em;
+                z-index: 99;
+                margin-left: 0;
+                height:auto;
+                width: 50px;
+                padding-right:25px;
+                text-align:center;
+                
+               /* opacity: 1;*/
+            }
+
+            .tooltip2:hover img {
+                /*border: 0;
+                margin: -10px 0 0 -55px;
+                float: left;
+                position: absolute;*/
+            }
+
+            .tooltip2:hover em {
+                font-family: 'BBadr';
+                font-size: 12px;
+                font-weight: bold;
+                display: block;
+                padding: 0.2em 0 0.6em 0;
+            }
+
+        .classic {
+           
+            padding: 1.5em 1em;
+            
+        }
+
+        .custom {
+            padding: 0.5em 0.8em 0.8em 2em;
+        }
+
+        * html a:hover {
+            background: transparent;
+        }
+
+        .classic {
+            background: #F27070;
+border: 1px solid #FFF;
+        }
+
+        .critical {
+            background: #FFCCAA;
+            border: 1px solid #FF3334;
+        }
+
+        .help {
+            background: #9FDAEE;
+            border: 1px solid #2BB0D7;
+        }
+
+        .infotooltip {
+            background: #9FDAEE;
+            border: 1px solid #2BB0D7;
+        }
+
+        .warning {
+            background: #FFFFAA;
+            border: 1px solid #FFAD33;
+        }
+   .Chairdddd{     
+        
+    /*padding: 0px 7px;
+    cursor: pointer;
+    border: 2px solid #729CF5;
+    border-radius: 5px;
+    margin: 1px;
+   color: #131212;
+   */
+    background: rgba(0, 0, 0, 0) url("../Image/SeatGreen.PNG") no-repeat scroll 0 0;
+    border: medium none;
+    color: black;
+    float: right;
+    font-size: 9pt;
+    height: 23px;
+    line-height: 13px;
+    margin-bottom: 3px;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 2px;
+    text-align: center;
+    width: 26px;
+     text-decoration: none;
+}
+    .ChairNoSelect{     
+    background: #FF3334 url("../Image/tranparent.PNG") no-repeat scroll 0 0;
+    background: yellow;
+    border: medium none;
+    color: black;
+    float: right;
+    font-size: 9pt;
+    height: 23px;
+    line-height: 13px;
+    margin-bottom: 3px;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 2px;
+    text-align: center;
+    width: 26px;
+     text-decoration: none;
+}
+     .ChairNoSelect2{     
+    background: #FF3334 url("../Image/concertchair3.PNG") no-repeat scroll 0 0;
+    float: right;
+    height: 30px;
+    line-height: 13px;
+    padding: 0px;
+    text-align: center;
+    width: 30px;
+     text-decoration: none;
+}
+  .ChairNoSelectfree{     
+     float: right;
+    height: 30px;
+    line-height: 13px;
+    padding: 0px;
+    text-align: center;
+    width: 30px;
+     text-decoration: none;
+     color: white;
+}
+   /*.ChairNoExist{     
+  float: right;
+height: 20px;
+text-align: center;
+width: 23px;
+
+font-size: 8px;
+cursor: pointer;
+text-decoration: none;
+color: white !important;
+line-height: 12px;
+}*/
+.ChairNoExistNew {
+    background:#FFFFFF;
+}
+.ChairNoSelectNew {
+  background: #F90C3B url("../Image/concertchair3.PNG") no-repeat scroll 0 0;
+     /*background:#F90C3B;*/
+}
+.ChairNoSelectNew2 {
+  background: #F90C3B url("../Image/concertchair2.PNG") no-repeat scroll 0 0;
+     /*background:#F90C3B;*/
+}
+   .Chairch{     
+        
+    padding: 0px 7px;
+    cursor: pointer;
+    margin: 1px;
+    text-decoration: none;
+}
+.Chair3{     
+        
+    padding-left:8px;
+    padding-right:8px;
+    cursor: pointer;
+    border: 2px solid #F90C3B;
+    border-radius: 5px;
+    margin: 1px;
+   color: #131212;
+    text-decoration: none;
+    background-color:#F90C3B;
+}
+.Chair3Two{     
+        
+    padding-left:5px;
+    padding-right:5px;
+    cursor: pointer;
+    border: 2px solid #F90C3B;
+    border-radius: 5px;
+    margin: 1px;
+   color: #131212;
+    text-decoration: none;
+    background-color:#F90C3B;
+}
+.ChairSelect
+{
+   
+    padding-left: 8px;
+    padding-right: 8px;
+    cursor: pointer;
+    border:2px solid #33CC33;
+    background-color:rgba(5, 171, 197, 0.368627);
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+.ChairSelectTwo
+{
+    padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+    border: 2px solid #33CC33;
+     background-color:rgba(5, 171, 197, 0.368627);
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+.ChairReserve
+{
+    padding-left: 8px;
+    padding-right: 8px;
+    cursor: pointer;
+    border: 2px solid #FFFF00;
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+
+.ChairReserveTwo
+{
+     padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+    border: 2px solid #FFFF00;
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+.ChairNotSell
+{
+    padding-left: 8px;
+    padding-right: 8px;
+    cursor: pointer;
+    border: 2px solid #666666;
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+.ChairNotSellTwo
+{
+    padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+    border: 2px solid #666666;
+    border-radius: 5px;
+    margin: 1px;
+    color: #131212;
+    text-decoration: none;
+}
+ .Chair2{     
+        
+    padding: 0px 11px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 5px;
+    margin: -1px;
+   color: #131212;
+    text-decoration: none;
+}
+ .Chair2Two{     
+        
+   padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 5px;
+    margin: -1px;
+   color: #131212;
+    text-decoration: none;
+}
+.ChairTowIndex
+{
+    padding-left:8px;
+    padding-right:8px;
+    cursor: pointer;
+    border: 2px solid #729CF5;
+    border-radius: 5px;
+    margin: 1px;
+   color: #131212;
+    text-decoration: none;
+    }
+    .ChairTowIndexTwo
+{
+   padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+    border: 2px solid #729CF5;
+    border-radius: 5px;
+    margin: 1px;
+   color: #131212;
+    text-decoration: none;
+    }
+/*---------prod_box----------*/
+.prod_box
+{
+    width: 212px;
+    height: auto;
+    float: right;
+    padding: 6px 47px 16px 79px;
+   /* background-color: #FFFFFF;*/
+}
+.top_prod_box
+{
+    width: 190px;
+    height: 12px;
+  /*  background: url('ImgStyleSheet/product_box_top.gif') no-repeat center bottom;*/
+    float: left;
+    padding: 0px;
+    margin: 0px;
+    background-color: #F7F3F3;
+}
+.bottom_prod_box
+{
+    width: 190px;
+    height: 10px;
+    /*background: url(ImgStyleSheet/product_box_bottom.gif) no-repeat center top;*/
+    float: left;
+    padding: 0px;
+    margin: 0px;
+    background-color: #F7F3F3;
+}
+.center_prod_box
+{
+    width: 190px;
+    height: auto;
+    min-height: 166px;
+    /*background: url(ImgStyleSheet/product_box_center.gif) repeat-y;*/
+    float: left;
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+    background-color: #F7F3F3;
+}
+.prod_details_tab
+{
+    width: 190px;
+    height: 31px;
+    float: left;
+    /*background: url(ImgStyleSheet/products_details_bg.gif) no-repeat center;*/
+    margin: 3px 0 0 0;
+    background-color: #F7F3F3;
+}
+img.left_bt{
+float:left;
+padding:6px 0 0 6px;
+}
+
+.product_title{
+color:#ea2222;
+padding:5px 0 5px 0;
+font-weight:bold;
+}
+.product_title a{
+text-decoration:none;
+color:#ea2222;
+padding:5px 0 5px 0;
+font-weight:bold;
+}
+.product_title a:hover{
+color:#064E5A;
+}
+.product_img{
+padding:5px 0 5px 0;
+}
+.prod_price{
+padding:5px 0 5px 0;
+}
+.loading_overlay {
+    display: block;
+    position: absolute;
+    background: #fff;
+    width: 10%;
+    height: 10%;
+    left: 868px;
+    top: 94px;
+}
+
+    .loading_overlay div {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 50px;
+        height: 52px;
+        line-height: 50px;
+        margin: -30px 0 0 -30px;
+        padding: 6px;
+    }
+
+    .loading_overlay img {
+        width: 50px;
+        height: 52px;
+    }
+.ChairCaption {
+    padding:15px;
+}
+/*.Error {
+    border: 1px solid #FFECD9;
+    padding: 8px 20px 8px 8px;
+    margin: 3px;
+    color: red;
+    background-color: #FFFBF9;
+}
+.Error, legend {
+    font-size: 12px;
+}*/
+ .gridHeaderAdmin {
+   background-color:#c9cccc;
+}
+.gridRowAdmin,.gridHeaderAdmin td {
+border: 1px solid #c9cccc;
+text-align: center;
+}

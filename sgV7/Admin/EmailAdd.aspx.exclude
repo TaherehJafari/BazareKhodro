@@ -1,0 +1,92 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="EmailAdd.aspx.cs" Inherits="Admin_Email" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+<link href="../Themes/Discount/Styles/Grid.css" rel="stylesheet" />
+ <script src="../Themes/Discount/Js/jquery.min.js"></script>
+<script src="../Themes/Discount/Js/jquery.blockUI.js"></script>
+    <title></title>
+        
+    <script type="text/javascript" >
+        function SuccessSubmit() {
+            window.top.window.RefreshPage();
+        }
+        
+        function fail(Msg) {
+            success(Msg);
+        }
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server">
+</asp:ScriptManager>
+        <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional"  >
+        <contenttemplate>
+             <asp:Panel ID="Panel4" runat="server" GroupingText="::. توجه .::" 
+                        Style="color: Red; font-family: Tahoma;
+                                                    font-size: 12px; direction: rtl; width: 100%; text-align:justify; margin-bottom:7px;background-color:#EDEDED;" >
+                        <div class="divrtl" style="width: 100%; text-align:justify">
+                            <div style=" color:Gray">
+                                کاربر گرامی : لطفا آدرس smtp را بدرستی وارد نمایید. به طور مثال در هنگام استفاده 
+                                از آدرس Yahoo از <span style="color:Red">smtp.mail.yahoo.com</span> و در هنگام 
+                                استفاده از آدرس Gmail از آدرس<span style="color:Red">smtp.gmail.com  
+                                </span>را درج نمایید.  
+                              
+                            </div>
+                        </div>
+                    </asp:Panel>
+   <div class="DivFieldsContainerSection">
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">ایمیل</div>
+        <asp:TextBox runat="server" ID="txtUserName"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+        <asp:RequiredFieldValidator runat="server" ForeColor="Red"   ClientIDMode="Static" ID="vldRqUserName" Display="Dynamic" ControlToValidate="txtUserName" ErrorMessage="*"></asp:RequiredFieldValidator>
+      </div>
+            </div>
+         </div>
+         <br />
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">پسورد</div>
+        <asp:TextBox runat="server" ID="txtPassword"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+        <asp:RequiredFieldValidator runat="server" ForeColor="Red"   ClientIDMode="Static" ID="vldRqPassword" Display="Dynamic" ControlToValidate="txtPassword" ErrorMessage="*"></asp:RequiredFieldValidator>
+      </div>
+            </div>
+         </div>
+    
+      <br />
+               <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">Smtp</div>
+        <asp:TextBox runat="server" ID="txtsmtp"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+        <asp:RequiredFieldValidator runat="server" ForeColor="Red"   ClientIDMode="Static" ID="RequiredFieldValidator1" Display="Dynamic" ControlToValidate="txtsmtp" ErrorMessage="*"></asp:RequiredFieldValidator>
+      </div>
+            </div>
+         </div>
+    <br />
+               <div id="Show"  class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  id="divActive" runat="server"  class="Label">فعال </div>
+      <asp:CheckBox ID="chbActive" runat="server" />
+      </div>
+                   
+            </div>
+         </div>
+       <br />
+      <br />
+          <div id="Div3" class="DivFieldSection">
+<asp:Button ID="btnSubmit" runat="server" Text="ثبت" CssClass="Submit"  onclick="btnSubmit_Click" />
+          </div>
+</contenttemplate>
+          <Triggers>
+        <asp:PostBackTrigger ControlID = "btnSubmit"/>
+    </Triggers>
+       </asp:UpdatePanel>
+    </form>
+</body>
+</html>

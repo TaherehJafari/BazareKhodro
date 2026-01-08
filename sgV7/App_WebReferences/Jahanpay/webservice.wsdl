@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://www.jahanpay.com/soap/JahanPay_cmV6YW9ubGluZS5uZXQ=" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://www.jahanpay.com/soap/JahanPay_cmV6YW9ubGluZS5uZXQ=" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://www.jahanpay.com/soap/JahanPay_cmV6YW9ubGluZS5uZXQ=">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:import namespace="http://schemas.xmlsoap.org/wsdl/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="requestpaymentRequest">
+    <wsdl:part name="_api" type="xsd:string" />
+    <wsdl:part name="_price" type="xsd:string" />
+    <wsdl:part name="_callback" type="xsd:string" />
+    <wsdl:part name="_orderid" type="xsd:string" />
+    <wsdl:part name="_description" type="xsd:string" />
+    <wsdl:part name="_secure_params_b_gateway" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="requestpaymentResponse">
+    <wsdl:part name="return" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="verificationRequest">
+    <wsdl:part name="_api" type="xsd:string" />
+    <wsdl:part name="_price" type="xsd:string" />
+    <wsdl:part name="_au" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="verificationResponse">
+    <wsdl:part name="return" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:portType name="JahanPay_cmV6YW9ubGluZS5uZXQ=PortType">
+    <wsdl:operation name="requestpayment">
+      <wsdl:input message="tns:requestpaymentRequest" />
+      <wsdl:output message="tns:requestpaymentResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="verification">
+      <wsdl:input message="tns:verificationRequest" />
+      <wsdl:output message="tns:verificationResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="JahanPay_cmV6YW9ubGluZS5uZXQ=Binding" type="tns:JahanPay_cmV6YW9ubGluZS5uZXQ=PortType">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="requestpayment">
+      <soap:operation soapAction="http://www.jahanpay.com/index.php/webservice/requestpayment" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://soapinterop.org" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://soapinterop.org" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="verification">
+      <soap:operation soapAction="http://www.jahanpay.com/index.php/webservice/verification" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" namespace="http://soapinterop.org" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" namespace="http://soapinterop.org" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="JahanPay_cmV6YW9ubGluZS5uZXQ=">
+    <wsdl:port name="JahanPay_cmV6YW9ubGluZS5uZXQ=Port" binding="tns:JahanPay_cmV6YW9ubGluZS5uZXQ=Binding">
+      <soap:address location="http://www.jahanpay.com/index.php/webservice" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

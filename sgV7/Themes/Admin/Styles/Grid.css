@@ -1,0 +1,313 @@
+﻿@font-face {
+    font-family: 'BYekan';
+    src: url('~/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('~/Themes/Public/Fonts/BYekan.woff')format('woff'), url('~/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+@font-face {
+    font-family: 'Yekan';
+    src: url('~/Themes/Public/Fonts/Yekan.eot?#')format('eot'), url('~/Themes/Public/Fonts/Yekan.woff')format('woff'), url('~/Themes/Public/Fonts/Yekan.ttf')format('truetype');
+}
+.table
+{
+    width:600px;
+}
+
+.table tr td
+{
+    width:100px;
+}
+
+.divRight
+{
+float:right;
+width:350px;    
+direction:rtl;
+}
+
+.Clear
+{
+clear:both;
+overflow:hidden
+    
+}
+.Submit {
+    font-size: 11pt;
+    font-family: BYekan;
+    background: #0078AE url('../Module/images/ui-bg_glass_45_0078ae_1x400.png') repeat-x scroll 50% 50%;
+    border: 1px solid #77D5F7;
+    color: #FFFFFF;
+    font-weight: normal;
+    cursor: pointer;
+    margin: 0.5em 0.4em 0.5em 0;
+    width: 100px
+}
+
+.Add
+{
+   background-color: transparent;
+    background-image: url("../Image/Search.png");
+    background-repeat: no-repeat;
+    border-width: 0;
+    cursor: pointer;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    width: 32px;
+    float:right;
+}
+.Addcss
+{
+   background-color: transparent;
+    background-image: url("../Image/add.png");
+    background-repeat: no-repeat;
+    border-width: 0;
+    cursor: pointer;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    width: 32px;
+    float:right;
+}
+.DivFieldsContainerSection
+{
+    direction:rtl;
+    overflow:hidden;
+    height:auto;
+}
+
+.Label
+{
+ float: right;
+   /* font-family: Tahoma;*/
+    font-size: 10pt;
+    width: 110px;  
+    direction:rtl;
+}
+
+.FooterGrid
+{
+    background: none repeat scroll 0 0 #EFF7FC;
+      border-color: #AEC5D1 #FFFFFF #FFFFFF;
+    border-image: none;
+    border-style: solid;
+    border-width: 1px 0 1px 1px;
+    color:Black;
+}
+
+
+.raTransp {
+    opacity: 0.6;
+      background-color: #FFFFFF;
+    color: #FFFFFF;
+      background-image: none;
+    left: 0;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.raDiv
+{
+    background-color: transparent;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 2;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-image: url('../Image/ajax-loader.gif');
+}
+
+.HeadGrid th a
+{
+   text-decoration:none;
+   color:#00156E; 
+   font-weight:normal;
+}
+
+.HeadGrid th
+{
+    font: 12px/16px tahoma,arial,sans-serif;
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: #7DA5E0 url('../Image/Grid/WebResource.axd.gif') repeat-x scroll 0 -2300px;
+    border-color: -moz-use-text-color -moz-use-text-color #5D8CC9 #89AEE5;
+    border-image: none;
+    border-style: none none solid solid;
+    border-width: 0 0 1px 1px;
+     empty-cells: show;
+}
+
+.Search tr td {
+    padding-right: 20px;
+    font-family: BYekan;
+    font-size: 10pt;
+}
+
+div.tab {
+    float: left;
+    border: 1px solid #ccc;
+    background-color: #f1f1f1;
+    width: 30%;
+    height: 300px;
+}
+
+/* Style the buttons inside the tab */
+div.tab button {
+    display: block;
+    background-color: inherit;
+    color: black;
+    padding: 22px 16px;
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Change background color of buttons on hover */
+div.tab button:hover {
+    background-color: #ddd;
+}
+
+/* Create an active/current "tab button" class */
+div.tab button.active {
+    background-color: #ccc;
+}
+
+/* Style the tab content */
+.tabcontent {
+    float: left;
+    padding: 0px 12px;
+    border: 1px solid #ccc;
+    width: 70%;
+    border-left: none;
+    height: 300px;
+}
+.table-wrapper,.table-wrapper2,.table-wrapper3 {
+  position:relative;
+}
+.table-scroll,.table-scroll2,.table-scroll3,.table-scroll5 {
+  height:300px;
+  overflow:auto;  
+  margin-top:20px;
+
+}
+.table-scroll4 {
+    height:400px;
+  overflow:auto;  
+  margin-top:20px;
+ width: 100%;
+}
+
+
+.table-scroll5 {
+            width:55%;
+        }
+
+        .table-scroll2,.table-scroll { width: 77%;
+        }
+.table-wrapper table,.table-wrapper2 table,.table-wrapper3 table {
+  width:100%;
+
+}
+.table-wrapper table *,.table-wrapper2 table *,.table-wrapper3 table * {
+  
+  color:black;
+}
+.table-wrapper table thead th .text,.table-wrapper2 table thead th .text,.table-wrapper3 table thead th .text {
+  position:absolute;   
+  top:-20px;
+  z-index:2;
+  height:20px;
+  width:35%;
+  border:1px solid red;
+}
+
+.table-scroll7 .gridHeaderAdmin{
+    color:#000;
+}
+.table-wrapper6 {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    border: 1px solid #bbb;
+    margin-top: 20px;
+}
+
+.table-scroll7 {
+    width: fit-content;
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: -ms-fit-content;
+    max-height:300px;
+    float: right;
+}
+.table-scroll6 {
+    width: fit-content;
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: -ms-fit-content;
+    float: right;
+    min-width: 100%;
+}
+.FitContent {
+    min-width: 100%;
+    float: right;
+
+}
+.divrow{
+    min-width:100%;
+    float: right;
+    text-align: center;
+    margin: 0 auto;
+    
+}
+.divcol{
+    min-width:100%;
+    float: right;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -o-flex;
+     display: flex;
+     display: -ms-flexbox;
+    text-align: center; 
+    margin: 0 auto;   
+    -ms-flex-pack: center;
+     align-content: center;
+     justify-content: center;
+}
+.divChair{
+     min-width:100%;
+    float: right;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -o-flex;
+     display: flex;
+     display: -ms-flexbox;
+    text-align: center; 
+    margin: 0 auto;   
+    -ms-flex-pack: center;
+     align-content: center;
+     justify-content: center;
+}
+.divcol div:first-child{
+    margin-right:30px;
+
+}
+.divcol div:last-child{
+    margin-left: 30px;
+}
+.table-wrapper2 .table-scroll3{
+    height:auto;
+}
+.ReportNoWrap{
+    font-size:14px;
+}

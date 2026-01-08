@@ -1,0 +1,259 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp206Master.master.cs" Inherits="Temp206Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="Image" TagName="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/FavoriteList.ascx" TagPrefix="Image" TagName="FavoriteList" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="Image" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/NewsSlide.ascx" TagPrefix="Image" TagName="NewsSlide" %>
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+<link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+   <%-- <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Temp206/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp197/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp197/scripts/date.js")%>' type="text/javascript"></script>
+
+  
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+   <style> 
+   .logo {
+    margin-top: 1%!important;
+}
+   .fa{color:white!important;padding:2px}
+@media(max-width:992px){.closemenubar{display:block!important}}   
+.closemenubar{display:none}
+.title-ContactUs{border-bottom: solid 2px black!important;
+#contactFrame{margin-top: 4%;}
+margin-bottom: 28px!important;}
+.icon-menu:hover {
+  transform: rotate(360deg);
+}
+   @media(max-width:992px){
+.menumobile{margin-top: 12px!important;}
+.shabake{margin-top: 25px!important;}
+}
+   @media(max-width:1110px){
+.menumobile{margin-top: 18px!important;}
+.shabake{margin-top: 28px!important;}
+}
+  @media(max-width:528px){
+.menumobile{margin-top: -7px!important;}
+.shabake{margin-top: 7px!important;}
+}
+ @media(max-width:722px){
+.menumobile{margin-top: 14px!important;}
+.shabake{margin-top:25px!important;}
+}
+ @media(max-width:610px){
+.menumobile{margin-top: 8px!important;}
+.shabake{margin-top:21px!important;}
+}
+ @media(max-width:560px){
+.menumobile{margin-top: 3px!important;}
+.shabake{margin-top:15px!important;}
+}
+ @media(max-width:478px){
+.menumobile{margin-top: -7px!important;}
+.shabake{margin-top:7px!important;}
+}
+
+
+   </style>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="container-fluid noPad">
+            <header>
+                <div class="container-fluid noPad">
+                    
+                    <div id="header_top" class="container-fluid header_top noPad" runat="server">
+                       
+                        <div class="col-md-5 col-sm-8 col-xs-8 SearchShop-pd" style="margin-top: 0%;display:none">
+                            <div class="col-md-12 col-sm-12 col-xs-12 mt-5 noPad">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+                            </div>
+                        </div>
+                        <ul class="my_header_links col-md-5 col-sm-8 col-xs-8 text-left" style="display:none">
+                            <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                <li id="lblName1" style="color: #fff; display: none">
+                                    <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                    <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                </li>
+
+                                <li style="color: #fff;">
+                                    <asp:Label ID="lblCredit" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                                </li>
+                            </div>
+                            <div id="divRegister" style="display: inline-block; border-left: 1px solid #ccc;">
+                                 <li class="last registeric">
+                                        <i class="far fa-user" style="font-size: 16px;padding: 10px;vertical-align: middle;"></i>
+                                        <a  href="login.aspx"  class="mainlogin">
+                                           ورود به حساب کاربری
+                                        </a>
+                                    </li>
+                                <Info:Info runat="server" ID="Info" PublicId="43" />
+                            </div>
+                            <div style="display: inline-block;">
+                                <Info:Info runat="server" ID="Info3" PublicId="44" />
+                            </div>
+                            <div id="Plcresponsepage" runat="server" visible="False" style="display: none">
+                                <li>
+                                    <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink3" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <a href="formlist.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <a href="formpayment.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                    <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                    </asp:HyperLink>
+
+                                </li>
+                                <li>
+                                    <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                </li>
+                            </div>
+                            <span class="top-basket">
+                                <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+                                <span style="display:none">
+                                <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server" >
+                                    <i class="fas fa-shopping-cart" style="font-size: 17px; color: #616161; padding-right: 8px;display:none"></i>
+                                       
+                                    <span>
+                                        <label style="font-weight: bold; display: none; border-radius: 50%; background: #00bfd6; padding: 1px 8px; color: #fff;">
+                                            <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                        </label>
+                                    </span>
+                                </asp:HyperLink>
+                                    </span>
+                            </span>
+                        </ul>
+                    </div>
+
+                      <div class=" col-lg-12" style="padding-right: 0%;
+padding-left: 0px;">
+                          <Info:Info runat="server" ID="Info2" PublicId="4" />
+                      </div>
+                    <div class="row bg-white col-lg-12">
+                         <div class="col-md-2 col-sm-4 col-xs-4 logo">
+                            <Image:Image runat="server" ID="Image1" PublicId="5"  />
+                        </div>
+                        <div  class="col-md-8 col-sm-4 col-xs-3 noPad menumobile" style="margin-top: 26px;">
+                            <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose" PublicId="2"/>
+							
+                        </div>
+                            <div  class="col-md-2 col-sm-4 col-xs-5  noPad shabake" style="margin-top: 26px;text-align: left;">
+                            <a target="_blank" href="https://instagram.com/soroushplast"> <i class="fa fa-instagram"></i></a>
+							<iclass="fa fa-youtube"></i>
+							 <a target="_blank" href="https://www.linkedin.com/company/soroush-plastic-sepahan"> <i class="fa fa-linkedin"></i></a>
+							<i class="fa fa-twitter"></i>
+							<i class="fa fa-facebook"></i>
+							<button><a href="http://en.soroushplast.ir/">EN</a></button>
+                        </div>
+						
+                        </div>
+              
+                </div>
+            </header>
+
+            <div id="Master" runat="server">
+                <div class="container-fluid noPad fix-h">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                    </asp:ContentPlaceHolder>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+          <footer>
+               
+                    <Info:Info runat="server" ID="Info1" PublicId="2" />
+             
+               
+            </footer>
+        </div>
+
+    </form>
+    <script>
+        $(document).ready(function () {
+
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 150) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+            $(".dropdown li a span").before("<i class='fas fa-arrow-circle-down' style='font-size:13px'></i>");
+
+            $(".table2").addClass("table-responsive");
+
+            $(".title-box").css("display", "none");
+
+            $(".body-box").css("display", "none");
+            $("#ctl00_ContentPlaceHolder1_Box_15721").show();
+            $(".fa-bars").before("<span style='color:white;padding-left:2px'>منو</span>");
+            $(".navbar-right").before("<li class='dropdown closemenubar' ><a class='closemenu'><i class='fa fa-times menu' style='font-size: 22px;padding:10px;color: white !important;'></i></a></li>");
+            $(".closemenu").click(function () {
+                $('#navbar-menu').removeClass('in');
+                $(".navbar-toggle i").removeClass("fa fa-times");
+                $(".navbar-toggle i").addClass("fa fa-bars");
+            });
+
+            $("#contactFrame").before("<h3 style='border-bottom:solid 2px black;text-align:center;font-size:19px;padding-bottom:10px'>ارسال پیام</h3>")
+        });
+    </script>
+</body>
+</html>
+

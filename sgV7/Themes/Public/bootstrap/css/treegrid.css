@@ -1,0 +1,179 @@
+﻿/*.treegrid-indent {width:16px; height: 16px; display: inline-block; position: relative;}
+
+.treegrid-expander {width:16px; height: 16px; display: inline-block; position: relative; cursor: pointer;}
+
+.treegrid-expander-expanded{background-image: url(../img/collapse.png); }
+.treegrid-expander-collapsed{background-image: url(../img/expand.png);}*/
+.Menutree ul.nav {
+    margin-bottom: 2px;
+    font-size: 14px; /* to change font-size, please change instead .lbl */
+}
+.Menutree ul.nav ul,
+.Menutree ul.nav ul li {
+    list-style: none!important;
+    list-style-type: none!important;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+.Menutree ul.nav ul {
+    padding-left: 0;
+    width: auto;
+}
+.Menutree ul.nav ul.children {
+    padding-right: 5px;
+    width: auto;
+}
+.Menutree ul.nav ul.children li{
+    margin-left: 0px;
+}
+/*.Menutree ul.nav ul.children li:hover{
+   background:#eee;
+}*/
+.Menutree ul.nav li a:hover {
+    text-decoration: none;
+}
+
+/*.Menutree ul.nav li a:hover .lbl {
+    color: #999!important;
+}*/
+
+    .Menutree ul.nav li.current > a .lbl {
+        background-color: #428bca;
+        color: #fff !important;
+        margin-top: 4px;
+        display: inline-block;
+    }
+
+/* parent item */
+.Menutree ul.nav li.parent a {
+    padding: 0px;
+    
+}
+.Menutree ul.nav>li.parent>a {
+   
+    text-transform: uppercase;
+}    
+/*.Menutree ul.nav li.parent a:hover {
+    background-color: #fff;
+    -webkit-box-shadow:inset 0 3px 8px rgba(0,0,0,0.125);
+    -moz-box-shadow:inset 0 3px 8px rgba(0,0,0,0.125);
+    box-shadow:inset 0 3px 8px rgba(0,0,0,0.125);    
+}*/
+
+/* link tag (a)*/
+.Menutree ul.nav li.parent ul li a {
+    border: none;
+    display:block;
+    padding-right: 5px;
+	margin: 10px 0;
+}
+
+.Menutree ul.nav li.parent ul li a:hover {
+    background-color: #fff;
+    -webkit-box-shadow:none;
+    -moz-box-shadow:none;
+    box-shadow:none;  
+}
+
+/* sign for parent item */
+.Menutree ul.nav li .sign {
+   /* display: inline-block;*/
+    /*width: 14px;*/
+    /*padding: 5px 8px;
+    background-color: transparent;
+    color: #fff;*/
+}
+/*.Menutree ul.nav li.parent>a>.sign{
+    margin-left: 0px;
+    background-color: #999;
+}*/
+
+/* label */
+.Menutree ul.nav li .lbl {
+    padding: 5px 6px;
+   /* display: inline-block;*/
+}
+.Menutree ul.nav li.current>a>.lbl {
+    color: #fff;
+}
+.Menutree ul.nav  li a .lbl{
+    font-size: 14px;
+}
+
+/* THEMATIQUE
+------------------------- */
+/* theme 1 */
+/*.Menutree ul.nav>li.item-1.parent>a {
+    border: solid 1px #ff6307;
+}
+.Menutree ul.nav>li.item-1.parent>a>.sign,
+.Menutree ul.nav>li.item-1 li.parent>a>.sign{
+    margin-left: 0px;
+    background-color: #ff6307;
+}
+.Menutree ul.nav>li.item-1 .lbl {
+    color: #ff6307;
+}
+.Menutree ul.nav>li.item-1 li.current>a .lbl {
+    background-color: #ff6307;
+    color: #fff!important;
+}
+
+.Menutree ul.nav>li.item-8.parent>a {
+    border: solid 1px #51c3eb;
+}
+.Menutree ul.nav>li.item-8.parent>a>.sign,
+.Menutree ul.nav>li.item-8 li.parent>a>.sign{
+    margin-left: 0px;
+    background-color: #51c3eb;
+}
+.Menutree ul.nav>li.item-8 .lbl {
+    color: #51c3eb;
+}
+.Menutree ul.nav>li.item-8 li.current>a .lbl {
+    background-color: #51c3eb;
+    color: #fff!important;
+}
+
+.Menutree ul.nav>li.item-15.parent>a {
+    border: solid 1px #94cf00;
+}
+.Menutree ul.nav>li.item-15.parent>a>.sign,
+.Menutree ul.nav>li.item-15 li.parent>a>.sign{
+    margin-left: 0px;
+    background-color: #94cf00;
+}
+.Menutree ul.nav>li.item-15 .lbl {
+    color: #94cf00;
+}
+.Menutree ul.nav>li.item-15 li.current>a .lbl {
+    background-color: #94cf00;
+    color: #fff!important;
+}*/
+
+/* theme 4 */
+/*.Menutree ul.nav>li.item-22.parent>a {
+    border: solid 1px #ef409c;
+}
+.Menutree ul.nav>li.item-22.parent>a>.sign,
+.Menutree ul.nav>li.item-22 li.parent>a>.sign{
+    margin-left: 0px;
+    background-color: #ef409c;
+}
+.Menutree ul.nav>li.item-22 .lbl {
+    color: #ef409c;
+}
+.Menutree ul.nav>li.item-22 li.current>a .lbl {
+    background-color: #ef409c;
+    color: #fff!important;
+}*/
+.nav > li > a{
+    padding:5px 0;
+}
+.Menutree a{
+    color:#428bca;
+}
+.Menutree a:hover{
+    color:#2a6496;
+    text-decoration:none;
+}

@@ -1,0 +1,136 @@
+﻿.itemarticle {
+    margin-bottom: 15px;
+    direction: ltr;
+}
+
+.itemarticle a {
+    float: right;
+    width: 100%;
+    position: relative;
+    z-index: 8;
+}
+
+.ehover12 {
+    background: #1ca7ca;
+}
+
+.hoveref {
+    /*float: left;*/
+    position: relative;
+}
+
+.hoveref, .hoveref .overlay {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.hoveref, .hoveref h2 {
+    text-align: center;
+    margin: 0;
+}
+
+.hoveref img {
+    display: block;
+    position: relative;
+}
+
+.ehover12 img {
+    max-width: none !important;
+    width: calc(100% + 20px);
+    -webkit-transition: opacity .35s, -webkit-transform .35s;
+    transition: opacity .35s, transform .35s;
+    -webkit-transform: translate3d(-10px, 0, 0);
+    transform: translate3d(-10px, 0, 0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    display: block;
+    height: auto;
+    min-height: 200px;
+}
+
+.hoveref img {
+    display: block;
+    position: relative;
+}
+.hoveref .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.hoveref h2 {
+    position: relative;
+    font-size: 15px;
+    padding: 16px 10px;
+    background: rgba(0, 0, 0, .6);
+}
+
+.hoveref a.info, .hoveref h2 {
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.ehover12 h2 {
+    position: relative;
+    overflow: hidden;
+    z-index: 8;
+}
+
+.hoveref, .hoveref h2 {
+    text-align: center;
+}
+
+.ehover12 h2::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    -webkit-transition: -webkit-transform .35s;
+    transition: transform .35s;
+    -webkit-transform: translate3d(-100%, 0, 0);
+    transform: translate3d(-100%, 0, 0);
+}
+    
+.hoveref span.info {
+    text-decoration: none;
+    padding: 7px 14px;
+    margin: 0;
+    border-radius: 0;
+    background-color: transparent;
+    font-size: 14px;
+    display:block;
+}
+
+
+.info.nullbutton {
+    direction: rtl !important;
+}
+
+.ehover12 span {
+    color: #FFF;
+    opacity: 0;
+    -webkit-transition: opacity .35s, -webkit-transform .35s;
+    transition: opacity .35s, transform .35s;
+    -webkit-transform: translate3d(100%, 0, 0);
+    transform: translate3d(100%, 0, 0);
+}
+
+.ehover12:hover img {
+    opacity: .1;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.ehover12:hover h2::after {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.ehover12:hover span {
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}

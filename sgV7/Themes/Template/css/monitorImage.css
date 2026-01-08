@@ -1,0 +1,52 @@
+﻿.pic_part {
+    border-radius: 3px;
+    float: initial;
+    position: relative;
+    width: 100%;
+    z-index: 2;
+}
+
+.desktop {
+    background: rgba(0, 0, 0, 0) url(/Themes/Temp109/images/mn2.png) no-repeat scroll top center;
+    background-size: 100% 100%;
+}
+
+.pic_part .main_pic {
+    border-radius: 10px;
+    display: block;
+    height: 535px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 31px 40px 147px;
+    text-align: center;
+    transition: none 0s ease 0s;
+}
+
+.pic_part .main_pic > span {
+    float: right;
+    height: 100%;
+    overflow: hidden;
+    width: 100%;
+}
+
+.pic_part .main_pic img {
+    height: auto;
+    width: 100%;
+    transition: all 10s ease;
+    -o-transition: all 10s ease;
+    -moz-transition: all 10s ease;
+    -webkit-transition: all 10s ease;
+}
+
+@media(max-width:768px) {
+    .pic_part {
+        width: 100%;
+    }
+}
+
+@media(max-width:425px) {
+    .pic_part .main_pic {
+        padding: 17px 17px 148px;
+        height: 325px;
+    }
+}

@@ -1,0 +1,367 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Admin/Admintheme.master" AutoEventWireup="true" CodeFile="SendEmailAdd2.aspx.cs" Inherits="Admin_SendEmailAdd" %>
+
+<%@ Register assembly="DevExpress.Web.ASPxSpellChecker.v12.1" namespace="DevExpress.Web.ASPxSpellChecker" tagprefix="dx" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <%@ Register Assembly="DevExpress.Web.ASPxHtmlEditor.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxHtmlEditor" TagPrefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxEditors.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" namespace="DevExpress.Web.ASPxEditors" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxSpellChecker.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" namespace="DevExpress.Web.ASPxSpellChecker" tagprefix="dx" %>
+<%@ Register TagPrefix="dx" Namespace="DevExpress.Web.ASPxEditors" Assembly="DevExpress.Web.ASPxEditors.v12.1" %>
+
+    <%@ Register Assembly="DevExpress.Web.ASPxTreeList.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxTreeList" TagPrefix="dx" %>
+<%@ Register Assembly="DevExpress.Web.ASPxEditors.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxEditors" TagPrefix="dx" %>
+
+<%@ Register assembly="DevExpress.Web.ASPxEditors.v12.1" namespace="DevExpress.Web.ASPxEditors" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxTreeList.v12.1" namespace="DevExpress.Web.ASPxTreeList" tagprefix="dx" %>
+     <script src="../Themes/Admintheme/Js/jquery.min.js"></script>
+<script src="../Themes/Admintheme/Js/jquery.blockUI.js"></script>
+    <title></title>
+        
+    <script type="text/javascript" >
+
+        function SuccessSubmit() {
+            window.top.window.RefreshPage();
+        }
+
+        function fail(Msg) {
+            success(Msg);
+        }
+    </script>
+    <style>
+
+        fieldset {
+  border: 1px solid #164A6B !important;
+  padding: 5px !important;
+}
+
+        legend {
+
+  padding: 5px !important;
+  width: auto !important;
+}
+        .usersfl , .usersfl input , .usersfl label , .emailmatnr .DivFieldSection input , .emailmatnr .DivFieldSection label {
+  float: right;
+  margin-left:5px !important;
+} {
+        float:right;
+        margin-left:5px;
+        }
+        .Label {
+        text-align:right;
+        padding-right:5px;
+        }
+
+        .emailmatn > fieldset  {
+            background: rgba(0,0,0,0.1);
+  padding: 10px 20px !important;
+        }
+        .emailmatnr > fieldset , .userfield > fieldset {
+            background: rgba(0,0,0,0.1);
+        }
+        .subbt {
+        float:right;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
+         <asp:Panel ID="pnlBody" style="direction:rtl" runat="server"  GroupingText="ثبت ایمیل">
+               <asp:Timer Id="TimerControl1" Enabled="false" Interval=2000 runat="server" 
+        ontick="TimerControl1_Tick">
+                </asp:Timer>
+        
+
+       
+                    <div class="Clear">
+               <div class="divRight"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label" style="color:#fff">عنوان</div>
+        <asp:TextBox runat="server" Height="30px" ID="txtTitle"  style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+      <asp:RequiredFieldValidator runat="server" ForeColor="Red"  ValidationGroup="Save"  ClientIDMode="Static" ID="vldRqTitle" Display="Dynamic" ControlToValidate="txtTitle" ErrorMessage="*"></asp:RequiredFieldValidator>
+    
+            </div>
+            </div>
+         </div>
+        
+       <div class="Clear">
+               <div class="divRight" >
+      <div class="DivFieldSection"  >
+        <div  class="Label" style="color:#fff">ایمیل</div>
+      <asp:DropDownList ID="drpEmail" Width="205px" runat="server"></asp:DropDownList>
+      </div>
+                   
+            </div>
+         </div>
+        
+        <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional">
+                <Triggers>
+                
+
+                </Triggers>
+                <ContentTemplate>
+                    <asp:UpdateProgress ID="updateProgress" runat="server">
+                        <ProgressTemplate>
+                            <div>
+                                <div class="raDiv">
+                                </div>
+                                <div class="raTransp">
+                                </div>
+                            </div>
+                        </ProgressTemplate>
+                    </asp:UpdateProgress>
+                   <asp:Panel ID="Panel2" runat="server" >
+                 <asp:Panel ID="Panel1" Height="415px" runat="server" Style="direction:rtl;float:right;width:32%;" GroupingText="متن ایمیل" CssClass="emailmatnr">
+  
+                           <div runat="server"  visible="false" style="float:right;direction:rtl;z-index:1000"   Id="Progressbar" >   
+       <div class="raTransp"></div>
+       <div style= "margin-top:500px;margin-right:500px; background-color:transparent;background-position: center center;background-repeat: no-repeat;position: absolute;z-index: 2;height: 100%;margin: 0;padding: 0;wIdth: 100%;" >
+        <div style=" background-color:Black;height:12px;wIdth:300px;margin-right:200px;">
+                
+            <div Id="bar" runat=server  class="dvProgress">
+            </div>
+             
+
+
+               <%-- <div Id="bar" runat=server style="height:20px; wIdth:0px; background-color:Blue;float:left">
+                </div>--%>
+            </div>
+            <asp:Label Id="Label13" style="margin-right:200px;" runat="server" Text="0 %"></asp:Label>
+       
+            </div>
+      </div>
+                     
+                      <div class="DivFieldsContainerSection" style="height:415px">
+           <div class="Clear">
+               <div class="divRight" style="width:300px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label" style="color:#fff">موضوع</div>
+            <asp:RadioButtonList ID="rdTypeBox"  RepeatColumns="5" RepeatLayout="Table" OnSelectedIndexChanged="rdTypeBox_SelectedIndexChanged"
+             
+               Width="300" runat="server"  AutoPostBack="true"
+              >
+                         <asp:ListItem Text="اخبار" Value="5"></asp:ListItem>
+                <asp:ListItem Text="متن" Value="1"></asp:ListItem>
+        </asp:RadioButtonList> 
+       </div>
+            </div>
+         </div>
+       
+
+
+   
+
+   
+        <div class="Clear" runat="server"  id="TypeModule">
+               <div class="divRight" style="width:300px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label" style="color:#fff">نمایش به صورت</div>
+                 <asp:RadioButtonList ID="rdTypeModule"  AutoPostBack="true" OnSelectedIndexChanged="rdTypeModule_SelectedIndexChanged"   RepeatColumns="5" RepeatLayout="Table" 
+               Width="300" runat="server"  
+              >
+        </asp:RadioButtonList> 
+      </div>
+            </div>
+         </div>    
+      
+
+            <div runat="server" visible="false" id="CountModule">
+               <div class="divRight" style="width:200px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label" style="color:#fff">تعداد</div>
+        <asp:TextBox runat="server" ID="txtCountModule"   style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+      </div>
+            </div>
+         </div>
+
+
+       <asp:Panel ID="PlcCustom" runat="server" style="display:none"   >
+
+
+            <dx:ASPxTreeList ID="treeList" runat="server" AutoGenerateColumns="False" AutoGenerateServiceColumns="True" CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua" DataCacheMode="Enabled" KeyFieldName="Id" ParentFieldName="ParentId" RightToLeft="True" SettingsPager-AlwaysShowPager="True" SettingsPager-NumericButtonCount="50" Theme="Aqua" Width="50%">
+                <images spritecssfilepath="App_Themes/Aqua/{0}/sprite.css">
+                    <loadingpanel url="App_Themes/Aqua/TreeList/Loading.gif">
+                    </loadingpanel>
+                </images>
+                <SettingsLoadingPanel ImagePosition="Top" />
+                <Settings GridLines="Both" />
+                <SettingsBehavior AllowFocusedNode="True" FocusNodeOnLoad="false" />
+                <ClientSideEvents  />
+                <Columns>
+                    <dx:TreeListTextColumn Caption="Check " CellStyle-HorizontalAlign="Right" FieldName="Check" HeaderStyle-HorizontalAlign="Center" Visible="false" VisibleIndex="0">
+                        <HeaderStyle HorizontalAlign="Center" />
+                        <cellstyle horizontalalign="Right">
+                        </cellstyle>
+                    </dx:TreeListTextColumn>
+                    <dx:TreeListTextColumn Caption="عنوان " CellStyle-HorizontalAlign="Right" FieldName="Title" HeaderStyle-HorizontalAlign="Center" VisibleIndex="1">
+                        <HeaderStyle HorizontalAlign="Center" />
+                        <cellstyle horizontalalign="Right">
+                        </cellstyle>
+                    </dx:TreeListTextColumn>
+                    <%-- دکمه های موجود در درخت --%>
+                </Columns>
+                <styles cssfilepath="~/App_Themes/Aqua/{0}/styles.css" csspostfix="Aqua">
+                    <node font-size="9pt">
+                    </node>
+                    <customizationwindowcontent verticalalign="Top">
+                    </customizationwindowcontent>
+                </styles>
+                <imageseditors>
+                    <dropdowneditdropdown>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtDropDownHover_Aqua" PressedCssClass="dxEditors_edtDropDownPressed_Aqua" />
+                    </dropdowneditdropdown>
+                    <spineditincrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditIncrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditIncrementImagePressed_Aqua" />
+                    </spineditincrement>
+                    <spineditdecrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditDecrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditDecrementImagePressed_Aqua" />
+                    </spineditdecrement>
+                    <spineditlargeincrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeIncImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeIncImagePressed_Aqua" />
+                    </spineditlargeincrement>
+                    <spineditlargedecrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeDecImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeDecImagePressed_Aqua" />
+                    </spineditlargedecrement>
+                </imageseditors>
+                <settingspager alwaysshowpager="True" numericbuttoncount="50">
+                </settingspager>
+                <SettingsCustomizationWindow Enabled="True" />
+                <SettingsSelection Enabled="True" Recursive="true"/>
+            </dx:ASPxTreeList>
+  <br />
+
+
+      </asp:Panel>
+     
+
+    
+           </div>
+       </asp:Panel> 
+                          <div style="float:right;padding:15px;">      <div id="Div3" class="DivFieldSection">
+              <asp:Button ID="btnshow" runat="server" style="width:80px;margin-top:200px" Text="ثبت>>" CssClass="Submit"  onclick="btnshow_Click" />
+
+          </div></div>
+   <asp:Panel ID="plctext" runat="server" GroupingText="متن" Style="direction:rtl;float:right" CssClass="emailmatn" >
+ 
+      <asp:RequiredFieldValidator runat="server" ForeColor="Red"  ValidationGroup="Save"  ClientIDMode="Static" ID="RequiredFieldValidator1" Display="Dynamic" ControlToValidate="txtDescription" ErrorMessage="متن ایمیل را وارد نمایید"></asp:RequiredFieldValidator>
+
+        
+      <div class="Clear">
+         <div id="Div4" class="DivFieldSection" style="clear:both"  >
+        <div  class="Label">
+     
+                           
+        </div>
+              <dx:ASPxHtmlEditor ID="txtDescription" runat="server" RightToLeft="True" Width="500px">
+                  <SettingsImageUpload UploadImageFolder="~/upload/Menu/Large"  />
+             </dx:ASPxHtmlEditor>
+      </div>
+      </div>
+          </asp:Panel>
+                       </asp:Panel>
+
+          <asp:Panel ID="pnlUser" runat="server" Style="direction:rtl;clear:both;float:right;width:100%;"  GroupingText="کاربران" CssClass="userfield">
+
+                <div class="DivFieldsContainerSection">
+           <div class="Clear">
+               <div class="divRight"  >
+      <div class="DivFieldSection usersfl" >
+        <div  class="Label" style="color:#fff;float:right;">کاربران</div>
+            <asp:RadioButtonList ID="rdUser"  RepeatColumns="5" RepeatLayout="Table" OnSelectedIndexChanged="rdUser_SelectedIndexChanged"
+             
+               Width="500" runat="server"  AutoPostBack="true" 
+              >
+                         <asp:ListItem Text="تمامی کاربران" Selected="True"  Value="1"></asp:ListItem>
+                <asp:ListItem Text="انتخاب کابر" Value="2"></asp:ListItem>
+        </asp:RadioButtonList> 
+
+       </div>
+            </div>
+              </div>
+                   
+
+     <asp:Panel ID="plcUser" runat="server" style="display:none;" >
+
+            <dx:ASPxTreeList ID="trUser" runat="server" AutoGenerateColumns="False" AutoGenerateServiceColumns="True" CssFilePath="~/App_Themes/Aqua/{0}/styles.css" CssPostfix="Aqua" DataCacheMode="Enabled" KeyFieldName="Id" ParentFieldName="ParentId" RightToLeft="True" SettingsPager-AlwaysShowPager="True" SettingsPager-NumericButtonCount="50" Theme="Aqua" Width="50%">
+                <images spritecssfilepath="App_Themes/Aqua/{0}/sprite.css">
+                    <loadingpanel url="App_Themes/Aqua/TreeList/Loading.gif">
+                    </loadingpanel>
+                </images>
+                <SettingsLoadingPanel ImagePosition="Top" />
+                <Settings GridLines="Both" />
+                <SettingsBehavior AllowFocusedNode="True" FocusNodeOnLoad="false" />
+                <ClientSideEvents  />
+                <Columns>
+                    <dx:TreeListTextColumn Caption="Check " CellStyle-HorizontalAlign="Right" FieldName="Check" HeaderStyle-HorizontalAlign="Center" Visible="false" VisibleIndex="0">
+                        <HeaderStyle HorizontalAlign="Center" />
+                        <cellstyle horizontalalign="Right">
+                        </cellstyle>
+                    </dx:TreeListTextColumn>
+                    <dx:TreeListTextColumn Caption="نام کاربر " CellStyle-HorizontalAlign="Right" FieldName="Name" HeaderStyle-HorizontalAlign="Center" VisibleIndex="1">
+                        <HeaderStyle HorizontalAlign="Center" />
+                        <cellstyle horizontalalign="Right">
+                        </cellstyle>
+                    </dx:TreeListTextColumn>
+                    <dx:TreeListTextColumn Caption="ایمیل " CellStyle-HorizontalAlign="Right" FieldName="Email" HeaderStyle-HorizontalAlign="Center" VisibleIndex="2">
+                        <HeaderStyle HorizontalAlign="Center" />
+                        <cellstyle horizontalalign="Right">
+                        </cellstyle>
+                    </dx:TreeListTextColumn>
+                    <%-- دکمه های موجود در درخت --%>
+                </Columns>
+                <styles cssfilepath="~/App_Themes/Aqua/{0}/styles.css" csspostfix="Aqua">
+                    <node font-size="9pt">
+                    </node>
+                    <customizationwindowcontent verticalalign="Top">
+                    </customizationwindowcontent>
+                </styles>
+                <imageseditors>
+                    <dropdowneditdropdown>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtDropDownHover_Aqua" PressedCssClass="dxEditors_edtDropDownPressed_Aqua" />
+                    </dropdowneditdropdown>
+                    <spineditincrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditIncrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditIncrementImagePressed_Aqua" />
+                    </spineditincrement>
+                    <spineditdecrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditDecrementImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditDecrementImagePressed_Aqua" />
+                    </spineditdecrement>
+                    <spineditlargeincrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeIncImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeIncImagePressed_Aqua" />
+                    </spineditlargeincrement>
+                    <spineditlargedecrement>
+                        <SpriteProperties HottrackedCssClass="dxEditors_edtSpinEditLargeDecImageHover_Aqua"
+                        PressedCssClass="dxEditors_edtSpinEditLargeDecImagePressed_Aqua" />
+                    </spineditlargedecrement>
+                </imageseditors>
+                <settingspager alwaysshowpager="True" numericbuttoncount="50">
+                </settingspager>
+                <SettingsCustomizationWindow Enabled="True" />
+                <SettingsSelection Enabled="True" Recursive="true"/>
+            </dx:ASPxTreeList>
+  <br />
+
+
+      </asp:Panel>
+         </div>
+             
+      <asp:Button ID="btnSubmit" runat="server" Text="ثبت" ValidationGroup="Save" CssClass="Submit subbt"  onclick="btnSubmit_Click" />
+              </asp:Panel>
+ 
+
+</ContentTemplate>
+  <Triggers>
+   
+            <asp:AsyncPostBackTrigger ControlId=TimerControl1 EventName=Tick />
+        </Triggers>
+            </asp:UpdatePanel>
+
+             </asp:Panel>
+</asp:Content>

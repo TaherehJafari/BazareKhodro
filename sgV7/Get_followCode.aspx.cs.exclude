@@ -1,0 +1,50 @@
+﻿using Portal;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Get_followCode : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+        
+        }
+    }
+
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+
+        Bindgrid();
+      
+    }
+    protected void grdProductOrder_PageIndexChanging(object sender, GridViewPageEventArgs e)
+    {
+    
+        Bindgrid();
+    }
+
+    public void Bindgrid(bool Paging = true)
+    {
+          
+        DataTable dt = Portal.ProductOrder.SelectAll(null, null, new object[] { "TrackingCode", txtCode.Text });
+        
+            FormView1.DataSource = dt;         
+            FormView1.DataBind();
+
+   if (dt.Rows.Count > 0)
+        {
+            Panel2.Visible = true;
+            plcMainHead.Visible = true;
+            grdOrderDetail.DataSource = OrderDetail.SelectAll(null, null, new object[] { "OrderId", dt.Rows[0]["Id"] });
+            grdOrderDetail.DataBind();
+        }
+       
+    }
+}

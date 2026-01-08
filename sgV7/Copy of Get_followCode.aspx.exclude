@@ -1,0 +1,135 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Copy of Get_followCode.aspx.cs" Inherits="Get_followCode" %>
+<%@ Register Src="~/Admin/Pager.ascx" TagPrefix="custom" TagName="Pager" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <script src="Themes/Admin/Js/Grid.js"></script>
+     <link href="Themes/Admin/Styles/Grid.css" rel="stylesheet" />
+    <script type="text/javascript">
+        
+
+        function OpenOrder(Id) {
+
+            $("#Add").empty();
+
+            $("#Add").append('<iframe id="I1"   onload = "setIframeHeight( this.id )"  style="border: 1px dotted #000000; background-color: White;width:750px;min-height:300px; name="I1" src=OrderDetail.aspx?Id=' + Id + '></iframe>');
+            $("#Add").dialog('open');
+        }
+
+
+        function OpenCustomer(Id) {
+
+            $("#Add").empty();
+
+            $("#Add").append('<iframe id="I1"   onload = "setIframeHeight( this.id )"  style="border: 1px dotted #000000; background-color: White;width:750px;min-height:300px; name="I1" src=Customer.aspx?Id=' + Id + '></iframe>');
+            $("#Add").dialog('open');
+        }
+
+    </script>
+</asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+<asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+  <div id="GetFollow">
+
+  <div class="CodeRegist">
+
+    <div class="CodeFollow">   
+            <div class="Code">
+                <asp:Label ID="Label2" runat="server" Font-Size="9pt"  style=" width:100px"
+                    Text="کد پیگیری خود را وارد نمایید:"></asp:Label>
+            </div>
+            <div class="Code">
+                <asp:TextBox ID="txtCode" runat="server" CssClass="txtCodeFollow"></asp:TextBox>
+            </div>
+    </div>
+    <br />
+
+
+    <asp:Button CssClass="btnSend" ID="btnSubmit" runat="server" Font-Names="Tahoma" Font-Size="8pt"  style="margin:0 305px 0"
+        Text="نمایش سفارش" Height="25px" onclick="btnSubmit_Click" Width="80px" />
+
+
+</div>
+
+<asp:Panel ID="Panel2" GroupingText=" " Style="direction: rtl" runat="server">
+            <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional">
+                <Triggers>
+                
+         
+                    <asp:AsyncPostBackTrigger ControlID="btnSubmit" EventName="Click" />
+                </Triggers>
+                <ContentTemplate>
+                    <asp:UpdateProgress ID="updateProgress" runat="server">
+                        <ProgressTemplate>
+                            <div>
+                                <div class="raDiv">
+                                </div>
+                                <div class="raTransp">
+                                </div>
+                            </div>
+                        </ProgressTemplate>
+                    </asp:UpdateProgress>
+                    <asp:GridView ID="grdProductOrder" runat="server" PagerStyle-CssClass="FooterGrid" AllowPaging="true" 
+                        PagerSettings-Visible="false" Width="100%" HeaderStyle-CssClass="HeadGrid" AutoGenerateColumns="False" 
+                        DataKeyNames="Id,IsRead" OnPageIndexChanging="grdProductOrder_PageIndexChanging" >
+                        <Columns>
+          
+              
+                            <asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber" />
+
+
+                                   <asp:TemplateField  HeaderText="نام">
+                        <ItemTemplate>
+                            <%# Eval("Name")%>
+                      <asp:ImageButton ID="btnCustomerDetail" CommandName="Customer"  CommandArgument='<%# Eval("Id")%>'   runat="server"  ImageUrl="~/Themes/Admin/Image/Grid/detail.png"
+                                Width="15px" Height="15px" ToolTip="مشخصات مشتری"      />
+                                  </ItemTemplate>
+                      
+                    </asp:TemplateField>
+
+<%--<asp:BoundField DataField="UserName" HeaderText="کاربر" />--%>
+<asp:BoundField DataField="SendDate" HeaderText="تاریخ سفارش" />
+<asp:BoundField DataField="CreatDate" HeaderText="تاریخ ثبت" />
+                            <asp:BoundField DataField="PaymentStatuse" HeaderText=" وضعیت پرداخت" />
+                            
+                            <asp:TemplateField  HeaderText="لیست سفارش">
+                        <ItemTemplate>
+                      <asp:ImageButton ID="btbOrderLine" CommandName="OrdeLine"  CommandArgument='<%# Eval("Id")%>'   runat="server"  ImageUrl="~/Themes/Admin/Image/Grid/basket.png"
+                                Width="15px" Height="15px" ToolTip="سفارشات"      />
+                                  </ItemTemplate>
+                      
+                    </asp:TemplateField>
+
+
+                
+                        </Columns>
+                        <EmptyDataTemplate>
+                       رکورد با این شماره تراکنش یافت نشد
+                        </EmptyDataTemplate>
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+                    </asp:GridView>
+                    <asp:PlaceHolder ID="Pg"  runat="server">
+                    <custom:Pager ID="custPager" runat="server" OnPageChanged="custPager_PageChanged" />
+                    </asp:PlaceHolder>
+                </ContentTemplate>
+            </asp:UpdatePanel>
+        </asp:Panel>
+      <script type="text/javascript">
+          $(document).ready(function () {
+              $("#Add").dialog({
+                  autoOpen: false
+              , width: 800,
+                  modal: true
+              });
+          });
+          function pageLoad(sender, args) {
+              if (args.get_isPartialLoad()) {
+                  $("#Add").dialog({
+                      autoOpen: false,
+                      width: 800,
+                      modal: true
+                  });
+              }
+          }
+</script>
+    </asp:Content>

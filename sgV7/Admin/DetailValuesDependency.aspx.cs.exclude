@@ -1,0 +1,66 @@
+﻿using Portal;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Admin_DetailValuesDependency : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["Admin"] == null)
+        {
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            return;
+        }
+        if (!IsPostBack)
+        {
+            if (Request.QueryString["Id"] != "")
+                BindData();
+            PageDrop();
+        }
+    }
+
+    public void PageDrop()
+    {
+        drpFileds.DataSource = ProductDetail.SelectAllDetailValues(Convert.ToInt32(Request.QueryString["Id"]));
+        drpFileds.DataTextField = "Title";
+        drpFileds.DataValueField = "Id";
+        drpFileds.DataBind();
+        drpFileds.SelectedIndex = 0;
+    }
+
+    public void BindData()
+    {
+        DataTable Dt_BlogPosts = BlogPosts.SelectRow(Convert.ToInt32(Request.QueryString["Id"]));
+        if (Dt_BlogPosts.Rows.Count > 0)
+        {            
+            txtTitle.Text = Function.GetNullString(Dt_BlogPosts.Rows[0]["Title"]);
+          //  drpFileds.Checked = Convert.ToBoolean(Dt_BlogPosts.Rows[0]["IsLink"]);
+            ChbIsShow.Checked = Function.GetNotNullBooleanValue(Dt_BlogPosts.Rows[0]["IsShow"]);
+            
+        }
+    }
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        if (Session["Admin"] != null)
+        {
+            //DataRow Dr_Save = BlogPosts.InsertRow(txtTitle.Text, drpFileds.SelectedValue, ChbIsShow.Checked, ChbIsShow.Checked, Convert.ToInt32(Session["Admin"]), DateTime.Now,  new object[]{} );
+
+            //if (Dr_Save != null)
+            //{
+            //    if (Convert.ToBoolean(Dr_Save[0]))
+            //        ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            //    else
+            //        ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+            //}
+            //else
+            //    ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+        }
+    }
+
+}

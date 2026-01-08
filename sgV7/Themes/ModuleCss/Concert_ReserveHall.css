@@ -1,0 +1,104 @@
+﻿.EventPage{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    padding: 20px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+
+
+.galery-cinema{
+    padding: 10px 15px;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #dadada;
+}
+.detail-hall {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 7px;
+    padding-left: 8%;
+    padding-right: 7%;
+}
+del {
+    color: #ff7575;
+}
+.h4, h4 {
+    font-size: 16px;
+}
+.teal-text {
+    color: #009688;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 2em;
+}
+.fa-size {
+    color: #1976d2;
+    font-size: 20px;
+    vertical-align: bottom;
+}
+.reserve-online {
+    padding: 15px 15px 5px 15px;
+    color: #2196f3 !important;
+    border: 1px solid;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom:15px;
+}
+.ribbon {
+    position: absolute;
+    left: -5px;
+    top: -5px;
+    z-index: 10;
+    overflow: hidden;
+    width: 95px;
+    height: 95px;
+    text-align: right;
+}
+    .ribbon span {
+        font-size: 14px;
+        font-weight: 700;
+        color: #fff;
+        text-transform: uppercase;
+        text-align: center;
+        line-height: 25px;
+        transform: rotate(-45deg);
+        -webkit-transform: rotate(-45deg);
+        width: 100px;
+        display: block;
+        background: #79a70a;
+        background: -webkit-gradient(linear,left top,left bottom,from(#f70505),to(#8f0808));
+        background: linear-gradient(#f70505,#8f0808);
+        -webkit-box-shadow: 0 3px 10px -5px #000;
+        box-shadow: 0 3px 10px -5px #000;
+        position: absolute;
+        top: 19px;
+        left: -21px;
+    }
+        .ribbon span:after, .ribbon span:before {
+            content: "";
+            position: absolute;
+            top: 100%;
+            z-index: -1;
+        }
+
+ .ribbon span:before {
+    left: 0;
+    border: 3px solid #8f0808;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+}
+        .ribbon span:after {
+            right: 0;
+            border: 3px solid #8f0808;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+        }
+
+.pnlInstallpaymentInfo {
+    background-color: #f4f1f1;
+    border: 1px solid #ddd2d2;
+    border-radius: 5px;
+}

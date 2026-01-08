@@ -1,0 +1,54 @@
+﻿.dist{
+    padding:0 7px;
+    margin-bottom:14px;
+}
+.block2{
+    width: 100%;
+    float: right;
+    background: #000;
+    color:#fff;
+    transition:all ease 0.4s;
+}
+.block2:hover{
+    background:#c40000;
+    color:#fff;
+}
+.block2:hover .pd-4{
+    padding:10px;
+    transition:all ease 0.4s;
+}
+.block2:hover .pd-4 .img-block2{
+    height:208px;
+    transition:all ease 0.4s;
+}
+.block2 h3 a{
+    color:#c40000;
+    font-weight:bold;
+    padding-top: 30px;
+    transition:all ease 0.4s;
+}
+.block2:hover h3 a{
+    color:#fff;
+}
+.pd-4{
+    padding:4px;
+    transition:all ease 0.4s;
+}
+.img-block2{
+    height:220px;
+    width:100%;
+}
+.img-block3{
+    height:228px;
+    width:100%;
+}
+.mtb-25{
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.box-sh{
+    box-shadow: 0 0 10px rgba(0,0,0, .9);
+    width: 100%;
+    float: right;
+}

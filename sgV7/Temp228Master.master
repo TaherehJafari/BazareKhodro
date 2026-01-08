@@ -1,0 +1,213 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp228Master.master.cs" Inherits="Temp228Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="Image" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/MenuMultipurposeVersion2.ascx" TagPrefix="Image" TagName="MenuMultipurposeVersion2" %>
+
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="Themes/Temp228/assets/css/bootstrap.rtl.min.css" rel="stylesheet" />
+    <%--<link href="Themes/Public/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet" />--%>
+
+    <link rel="stylesheet" href="Themes/Temp228/assets/css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="Themes/Temp228/assets/css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="Themes/Temp228/assets/css/main.css" />
+
+
+
+
+    <%--<script src='<%# ResolveUrl("~/Themes/Temp228/assets/js/jquery-3.6.0.min.js")%>' type="text/javascript"></script>--%>
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp228/assets/js/bootstrap.bundle.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp228/assets/js/owl.carousel.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp228/assets/js/persianumber.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp228/assets/js/script.js")%>' type="text/javascript"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+       
+    </asp:ContentPlaceHolder>
+  
+    <style>
+        nav.navbar.bootsnav {
+            margin-bottom: 0;
+            background-color: inherit !important;
+            border-bottom: none !important;
+        }
+
+        .dropdown {
+            margin-left: 1rem !important;
+            margin-right: 1rem !important;
+        }
+
+        @media (min-width: 1024px) {
+            nav.navbar.bootsnav ul.nav > li > a {
+                padding: 0px !important;
+                font-weight: 599 !important;
+            }
+        }
+    </style>
+    <script>
+        function btnSearchClick() {
+            document.getElementById("hfEventNameForSearch").value = $("#EventNameSearchBox").val();
+            alert(document.getElementById("hfEventNameForSearch").value);
+            window.location.href = 'ListConcert/0/' + $("#EventNameSearchBox").val();
+        }
+        
+      
+        $(document).ready(function () {
+         
+            var current = location.pathname;
+            if (current.toString().substring(current.toString().lastIndexOf('/') + 1).length == 0)
+                current = current + 'Home';
+          
+            
+            $('#nav ul li a').each(function () {
+               
+                var $this = $(this);
+                var navigation = $(this).attr('href');
+                if (navigation != null && navigation != undefined)
+               if ($this.attr('href').indexOf(current) !== -1) {
+                    $this.addClass('active');
+                }
+                else
+                    $this.removeClass('active');
+            })
+        });
+
+
+  
+      
+
+       
+     
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+         <asp:HiddenField ID="hfEventNameForSearch" runat="server" ClientIDMode="Static" />
+        <header id="header">
+            <div class="header-wrapper">
+                <div class="container">
+                    <div class="row justify-content-center align-items-center mb-3">
+                        <Image:Image runat="server" ID="Image" PublicId="5" Cssclass="brand-img d-inline-block" TagaClass="col-lg-3 mb-lg-0 mb-3 pe-lg-5 text-lg-start text-center" />
+                        <div class="navbar-wrapper col-lg-9">
+                            <!------------------ main-nav start------------------>
+
+                            <nav class="navbar navbar-expand-lg mt-lg-0 mt-3">
+                                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse order-lg-1 order-2" id="main-menu">
+                                    <%--<Image:MenuMultipurpose runat="server" ID="MenuMultipurpose" PublicId="2" />--%>
+                                    <Image:MenuMultipurposeVersion2 runat="server" ID="MenuMultipurposeVersion2" PublicId="2" ulClass="navbar-nav me-auto mt-lg-0 mt-4" Liclass="nav-item" h1class="nav-link mx-lg-3" />
+                                 <%--    <ul class="navbar-nav me-auto mt-lg-0 mt-4">
+                              <li class="nav-item">
+                                 <a class="nav-link active mx-lg-3" href="#">برنامه ها</a>
+                              </li>
+                              <li class="nav-item menu-item-has-children">
+                                 <a class="nav-link mx-lg-3" href="#">آرشیو</a>
+                              </li>
+                              <li class="nav-item">
+                                 <a class="nav-link mx-lg-3" href="#">درباره ما</a>
+                              </li>
+                              <li class="nav-item">
+                                 <a class="nav-link mx-lg-3" href="#">تماس با ما</a>
+                              </li>
+                           </ul>--%>
+                                </div>
+                                <ul class="nav left-btns justify-content-between align-items-center ms-auto order-lg-2  order-1">
+                                    <li class="nav-item me-3" id="divLoginRegister" runat="server">
+                                        <a class="nav-link d-flex justify-content-center align-items-center" href="#">
+                                            <img src="/Themes/Temp228/assets/images/Profile.svg" alt="" class="me-2" width="14.3px" height="18.4px">
+                                            ورود / ثبت نام
+                                        </a>
+                                    </li>
+                                    <li  id="divUserInfo" runat="server" >
+                                        <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                        <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                        <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton>
+                                    </li>
+                                 
+                                    <li class="nav-item">
+                                        <a class="nav-link d-flex justify-content-center align-items-center" href="#">
+                                            <img src="/Themes/Temp228/assets/images/Ticket.svg" alt="" class="me-2" width="24px" height="24px">
+                                            پیگیری خرید                      
+                                        </a>
+                                    </li>
+                                </ul>
+                            </nav>
+                            <!------------------ main-nav end------------------>
+                            <div id="search-bar">
+                                <div class="row w-100 m-0">
+                                    <div role="search" method="" action="" id="searchform" class="col-lg-6 p-0 pe-lg-2 mb-lg-0 mb-2">
+                                        
+                                        <asp:TextBox ID="EventNameSearchBox" ClientIDMode="Static" class="searchform-input" runat="server"></asp:TextBox>
+                                        <asp:LinkButton ID="searchsubmit" CssClass="btn btn-default btn-pink" runat="server"  OnClick="searchsubmit_Click" ClientIDMode="Static"></asp:LinkButton>
+                                    </div>
+                                    <div id="choose-city" class="col-lg-6 d-flex justify-content-center align-items-center p-1">
+                                        <p class="choose-city-title d-flex justify-content-center align-items-center">
+                                            <img src="/Themes/Temp228/assets/images/Location.svg" alt="" width="18px" height="17.7px" class="me-1">
+                                            شهر خود را انتخاب کنید
+                                        </p>
+                                         <asp:DropDownList  CssClass="w-50 ms-auto px-2 py-1" runat="server" ID="cities"  AutoPostBack="true" OnSelectedIndexChanged="cities_SelectedIndexChanged" ClientIDMode="Static" title="شهر مورد نظر" ></asp:DropDownList>
+                                      <%--  <select name="cities" id="cities" class="">
+                                            <option value="تهران">تهران</option>
+                                            <option value="کرج">کرج</option>
+                                            <option value="شیراز">شیراز</option>
+                                        </select>--%>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="calendar">
+                        <div class="d-flex align-items-center">
+                            <img src="/Themes/Temp228/assets/images/calendar.svg" alt="" class="me-2" width="18px" height="17px">
+                            <p class="calendar-date">
+                                <span>امروز:</span>
+                                <span><%= Helper.GetFarsiDate(Function.ConvertToShamsi(DateTime.Now), false, true, false, false)%></span>
+                                <span><%= Helper.GetFarsiDate(Function.ConvertToShamsi(DateTime.Now), false, false, false, false,true)%> -</span>
+                                <span dir="ltr"><%=DateTime.Now.ToString("MMMM", System.Globalization.CultureInfo.InvariantCulture)+" "+DateTime.Now.ToString("dd", System.Globalization.CultureInfo.InvariantCulture)+" , "+DateTime.Now.ToString("yyyy", System.Globalization.CultureInfo.InvariantCulture) %></span>
+                                <span dir="ltr"><%=DateTime.Now.ToString("dddd", System.Globalization.CultureInfo.InvariantCulture) %>,</span>
+
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+            </asp:ContentPlaceHolder>
+            <!------------------ concerts-list end------------------>
+        </main>
+        <!------------------ footer start------------------>
+        <footer class="mb-5">
+            <div class="container py-5">
+                <Info:Info runat="server" ID="Info2" PublicId="2" />
+
+            </div>
+        </footer>
+        <!------------------ footer end------------------>
+    </form>
+</body>
+
+
+</html>

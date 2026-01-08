@@ -1,0 +1,38 @@
+[
+  {
+    "outputFileName": "Themes/Temp111/css/style.min.css",
+    "inputFiles": [
+      "Themes/Temp111/css/style.css"
+    ]
+  },
+  {
+    "outputFileName": "Themes/Temp100/css/stylesheet.min.css",
+    "inputFiles": [
+      "Themes/Temp100/css/stylesheet.css"
+    ]
+  },
+  {
+    "outputFileName": "Themes/Temp110/css/style.min.css",
+    "inputFiles": [
+      "Themes/Temp110/css/style.css"
+    ]
+  },
+  {
+    "outputFileName": "Themes/Temp100/css/main.min.css",
+    "inputFiles": [
+      "Themes/Temp100/css/main.css"
+    ]
+  },
+  {
+    "outputFileName": "Themes/Temp153/css/style.min.css",
+    "inputFiles": [
+      "Themes/Temp153/css/style.css"
+    ]
+  },
+  {
+    "outputFileName": "Themes/ModuleCss/News.min.css",
+    "inputFiles": [
+      "Themes/ModuleCss/News.css"
+    ]
+  }
+]

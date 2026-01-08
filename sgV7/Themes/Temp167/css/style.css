@@ -1,0 +1,568 @@
+﻿
+
+.blk-reg,
+.nivo-controlNav,
+.slides-pagination {
+    display: none
+}
+
+.img-belit,
+.img-box {
+    max-width: 100%
+}
+
+.flip-clock-label,
+body {
+    font-family: iransans
+}
+
+#header_top a:hover,
+.arhive:hover,
+.footer a:hover,
+.veiw-teaser:hover,
+.veiw-ticket:hover,
+a:hover {
+    text-decoration: none
+}
+
+@font-face {
+    font-family: iransans;
+    src: url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.eot?#iefix) format("embedded-opentype"), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.woff) format("woff"), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.ttf) format("truetype")
+}
+
+@font-face {
+    font-family: BNazanin;
+    src: url(/Themes/Public/Fonts/BNazanin.eot?#iefix) format("embedded-opentype"), url(/Themes/Public/Fonts/BNazanin.woff) format("woff"), url(/Themes/Public/Fonts/BNazanin.ttf) format("truetype")
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    font-size: 14px
+}
+
+#lblCredit {
+    color: #fff;
+    padding: 0 6px
+}
+
+
+.buy-ticket,
+.footer,
+.h3-cat,
+.info-footer,
+.lslide,
+.title-concert,
+.title-news,
+.titr-pg {
+    text-align: center
+}
+
+.header-logo ul li:hover a,
+.rmm.style .rmm-mobile li a {
+    color: #ed217c !important
+}
+.rmm.style ul,
+.rmm.style ul li:hover {
+    background: 0 0 !important
+}
+
+.rmm.style ul li a:hover span {
+    border-bottom: 1px solid #ed217c
+}
+.rmm.style ul {
+    box-shadow: 0 0 0 rgba(0, 0, 0, .15) !important;
+    padding: 5px 0 !important
+}
+
+.rmm.style ul ul,
+.rmm.style ul ul ul {
+    padding: 0 !important
+}
+
+.rmm.style ul ul li {
+    border-bottom: 1px solid #c6c6c6 !important;
+    border-top: 0 solid !important;
+    background: #777
+}
+.rmm.style ul li a {
+    padding: 5px 0 5px 30px !important;
+    font-size: 14px !important;
+    font-weight: normal !important;
+}
+.rmm.style ul li:hover ul li a {
+    color: #fff !important;
+    font-size: 14px;
+    padding: 5px 10px !important;
+    text-align: right
+}
+.rmm.style ul ul li a:hover,
+.rmm.style ul ul li:hover {
+    background: #ed217c !important
+}
+.rmm-toggled-button span {
+    background: #fff !important
+}
+.rmm-toggled-button {
+    border: 0 !important;
+    margin: 0 !important;
+    background: #222;
+}
+
+.rmm.style .rmm-mobile {
+    z-index: 10;
+    top: 43px;
+    position: absolute;
+    left: 0
+}
+
+.rmm-toggled {
+    width: auto !important;
+    position: absolute;
+    min-height: 30px !important;
+    z-index: 100;
+    right: 4px;
+    top: 4px;
+    border-radius: 5px;
+}
+
+.rmm.style .rmm-mobile li,
+.rmm.style .rmm-mobile li:hover {
+    background: #222 !important
+}
+.rmm.style .rmm-mobile li > a:not(:only-child):after {
+    margin-right: 0 !important
+}
+.noPad {
+    padding: 0
+}
+
+.fix-h {
+    min-height: 600px;
+    margin-top: 5px;
+    margin-bottom:20px;
+}
+header {
+    width: 100%;
+    z-index: 10;
+    position:relative;
+    /*-webkit-clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 85% 75%, 50% 100%, 15% 75%, 0% 75%);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 85% 75%, 50% 100%, 15% 75%, 0% 75%);*/
+}
+    header:after {
+        content: "";
+        width: 100%;
+        height: 27px;
+        background: url(../images/header-bottom.png) no-repeat;
+        top: 70px;
+        right: 0px;
+        background-size: contain;
+        display: block;
+    }
+.header-logo {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}            
+a {
+    cursor: pointer
+}
+
+#slides a {
+    cursor: default !important
+}
+
+.timer-baner {
+    bottom: 2% !important;
+    right: 3% !important
+}
+.flip-clock-wrapper ul {
+    width: 44px !important;
+    height: 51px !important;
+}
+.flip-clock-wrapper ul li {
+    line-height: 53px !important;
+}
+.flip-clock-wrapper ul li a div div.inn {
+    font-size: 38px !important;
+}
+.flip-clock-dot.bottom {
+    bottom: 42px !important;
+}
+
+.flip-clock-dot.top {
+    top: 20px !important;
+}
+
+#header_top {
+    width: 100%;
+    float: right;
+    background: #ed217c;
+}
+footer {
+    width: 100%;
+    float: right;
+    background: #ed217c;
+    -webkit-clip-path: polygon(50% 14%, 79% 0, 100% 0, 100% 100%, 0 100%, 0 0, 22% 0);
+    clip-path: polygon(50% 14%, 79% 0, 100% 0, 100% 100%, 0 100%, 0 0, 22% 0);
+    margin-top: -45px;
+}
+
+.link-black a {
+    color: #222
+}
+
+.my_header_links {
+    margin-bottom: 0;
+    font-size: 12px;
+    color: #fff
+}
+
+.header_top ul li a {
+    color: #fff;
+    padding: 2px 3px !important
+}
+
+.theme-default .nivoSlider {
+    margin-bottom: 0 !important;
+    box-shadow: 0 0 !important
+}
+.footer {
+    min-height: 100px;
+    padding: 20px 15px 10px 15px;
+}
+.footer p {
+    margin-bottom: 6px
+}
+
+.info-footer {
+    font-size: 12px;
+    padding: 5px;
+    background: #000;
+    color: #fff;
+}
+.info-footer a {
+    color: #fff;
+}
+.my_header_links ul li a {
+    font-size: 13px;
+    padding: 6px 10px !important
+}
+
+#divRegister a {
+    color: #fff !important;
+    padding: 4px 6px !important
+}
+.row {
+    margin-left: 0;
+    margin-right: 0
+}
+.listSans .active {
+    color: #000 !important;
+    background-color: #fff !important;
+    border-color: #fff !important;
+    padding: 0 0 5px 0;
+    font-size: 18px;
+}
+.listSans .list-group-width {
+    border: 1px solid #dcdcdc !important;
+    margin: 5px 0;
+    border-radius: 0 !important;
+    background: #f7f7f7;
+    padding: 4px !important;
+}
+.border-dash {
+    width: 100%;
+    float: right;
+    border: 1px dashed #d4d4d4 !important;
+    padding: 5px;
+}
+.listSans .btn-success {
+    background-color: #ed217c !important;
+    border-color: #ed217c !important;
+    padding: 10px !important;
+    color: #fff;
+}
+.listSans .list-group-width:hover {
+    border: 1px solid #ed217c !important;
+}
+.location {
+    color: #ffffff !important;
+    background: #000 !important;
+}
+.info th {
+    background-color: #ed217c !important;
+    color: #fff;
+}
+marquee {
+    max-height: 200px
+}
+
+hr {
+    margin-top: 10px;
+    margin-bottom: 10px
+}
+
+.footer a {
+    color: #333
+}
+
+.footer a:hover {
+    color: #333
+}
+
+.panel-primary .panel-heading {
+    background-color: #ed217c !important;
+    border-color: #ed217c !important;
+    color: #fff
+}
+
+.panel-primary {
+    border-color: #ed217c
+}
+
+.Menutree a {
+    color: #222 !important
+}
+
+.Archives,
+.Archives:hover,
+.lightSlider a,
+.lslide,
+.location a{
+    color: #fff
+}
+.EmailDiv .form-horizontal .form-group .col-sm-6 input[type=button] {
+    width: 20%;
+    display: block;
+    background: #ed217c !important;
+    border-color: #ed217c !important
+}
+
+
+.EmailDiv .form-horizontal .form-group .col-sm-6 {
+    width: 100%
+}
+
+.EmailDiv .form-horizontal .form-group .col-sm-6 span {
+    display: block
+}
+
+.EmailDiv .form-horizontal .form-group .col-sm-6 input {
+    display: block;
+    width: 100%;
+    background-color: rgb(49, 49, 49) !important;
+    border: 1px solid #ed217c !important;
+    color: #fff;
+}
+
+.BlogPost-main,
+.ListConcert,
+.listReserv,
+.News-main,
+.RSS-NEWS,
+.listNews,
+.listPost,
+.main-film,
+.main-gallery,
+.ticket-main{
+    background: #fff !important;
+    padding: 0 !important;
+    border: 0 solid !important;
+    border-radius: 0 !important;
+    margin-top: 0px !important;
+}
+
+.Menu-pg {
+    background: #fff !important;
+    padding: 15px !important;
+    border: 0 solid !important;
+    border-radius: 0 !important;
+    margin-top: 0px !important;
+}
+.ListConcert{
+    margin-bottom:15px;
+}
+
+.titr-pg {
+    background: url(/Themes/temp167/images/ahang-record-min.png) no-repeat !important;
+    background-size: 100% 100% !important;
+    height: 40px;
+    font-size: 22px;
+}
+
+.titr-pg h1 {
+    font-size: 22px !important
+}
+
+.main-list-concert .concert-cat {
+    display: none
+}
+.concert-cat {
+    color: #ed217c !important;
+}
+.prodt-tit {
+    padding-top: 0px !important;
+    padding-bottom: 2px !important;
+}
+.carousel-control.left, .carousel-control.right {
+    background-image: none
+}
+
+.logo img {
+    max-width: 200px;
+    position: relative;
+}
+.bg-black{
+    background-color:#000;
+    color:#fff;
+}
+.list-program {
+    color: #fff;
+    font-size: 22px;
+    padding-bottom: 7px;
+    margin: 15px 0;
+    display: block;
+    border-bottom: 1px solid #ed217c;
+}
+.main-list-concert .TicketShare {
+    border: 1px solid #fff !important;
+    color: #fff !important;
+    background: #000 !important;
+    box-shadow: 0 0 0px 0px #e4e4e4 !important;
+}
+.main-list-concert .detail-concert-Share {
+    color: #fff !important;
+}
+.main-list-concert .shareTicket {
+    border-top: 1px solid #fff !important;
+}
+.main-list-concert .gray-link {
+    color: #fff !important;
+}
+.moreDetailShare {
+    background: #ed217c !important;
+}
+.main-info {
+    padding-bottom: 25px;
+}
+.main-info .main-box{
+    padding: 0;
+}
+.main-info .body-box {
+    padding:0 5px;
+}
+.main-info .title-box {
+    font-size: 22px;
+    border-bottom: 1px solid #ed217c;
+    padding: 0 0 3px 0;
+    margin-bottom: 15px;
+}
+.main-info .body-box .mb-15 {
+    padding:0;
+}
+.main-info .body-box .news-content{
+    padding:0 7px;
+}
+.main-info .body-box .post-title h3 {
+    font-size: 15px !important;
+    color: #fff !important;
+    line-height: 1.5em;
+}
+.main-info .body-box .link-post {
+    color: #5f5f5f;
+}
+.Post-link1 {
+    color: #ed217c !important;
+    background: none !important;
+}
+.concertEventShare{
+    padding:0 7px;
+}
+.concert-title a {
+    color: #ed217c !important;
+}
+.divLeft {
+    list-style: none;
+    display: inline-block;
+}
+.menu-left {
+    left: -140px;
+    padding: 0 30px;
+    position: fixed;
+    top: 50%;
+    width: 250px;
+    z-index: 9;
+}
+
+.divLeft li {
+    position: relative;
+    right: 0;
+    transition: all 1s;
+    float: right;
+    width: 160px;
+    padding: 8px 13px 8px 10px;
+    border-radius: 0 5px 5px 0;
+}
+.divLeft > li:hover {
+    right: -120px;
+    transition: all 1s;
+}
+.divLeft > li:first-child {
+    background-color: #622863;
+}
+.divLeft > li:nth-child(2) {
+    background-color: #777777;
+}
+.divLeft > li:nth-child(3) {
+    background-color: #ed217c;
+}
+.music-custom, .video-custom,.ticket-custom {
+    color: #fff;
+    font-size: 1.3em;
+}
+.divLeft > li a {
+    color: #fff;
+    padding: 0 7px;
+    vertical-align: top;
+    font-size: 16px;
+}
+
+@media(max-width:1024px) {
+    .timer-baner {
+        bottom: -12% !important;
+        right: 0% !important;
+    }
+    .logo img {
+        max-width: 100%;
+    }
+    }
+    @media(max-width:768px) {
+        .logo img {
+            max-width: 100%;
+        }
+
+        .header-logo {
+            min-height: 65px;
+        }
+    }
+@media(max-width:768px){
+    .menu-left{
+        top:20%;
+    }
+
+}
+@media(max-width:425px) {
+    .fix-h {
+        min-height: 200px;
+        margin-top: 40px;
+    }
+
+    .header-logo {
+        min-height: 50px;
+    }
+}

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>MYTick8</title>
+      <link rel="stylesheet" href="./assets/css/bootstrap.rtl.min.css">
+      <link rel="stylesheet" href="./assets/css/owl.theme.default.min.css">
+      <link rel="stylesheet" href="./assets/css/owl.carousel.min.css">
+      <link rel="stylesheet" href="./assets/css/main.css">
+   </head>
+   <body>
+      <header id="header" class="mb-5">
+         <div class="header-wrapper">
+            <div class="container">
+               <div class="row justify-content-center align-items-center mb-3">
+                  <a href="#" id="brand" class="col-lg-3 mb-lg-0 mb-3 pe-lg-5 text-lg-start text-center">
+                  <img src="./assets/images/logo-web.svg" alt="MYTick8" class="brand-img d-inline-block">
+                  </a>
+                  <div class="navbar-wrapper col-lg-9">
+                     <!------------------ main-nav start------------------>
+                     <nav class="navbar navbar-expand-lg mt-lg-0 mt-3">
+                        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse order-lg-1 order-2" id="main-menu">
+                           <ul class="navbar-nav me-auto mt-lg-0 mt-4">
+                              <li class="nav-item">
+                                 <a class="nav-link active mx-lg-3" href="#">برنامه ها</a>
+                              </li>
+                              <li class="nav-item menu-item-has-children">
+                                 <a class="nav-link mx-lg-3" href="#">آرشیو</a>
+                              </li>
+                              <li class="nav-item">
+                                 <a class="nav-link mx-lg-3" href="#">درباره ما</a>
+                              </li>
+                              <li class="nav-item">
+                                 <a class="nav-link mx-lg-3" href="#">تماس با ما</a>
+                              </li>
+                           </ul>
+                        </div>
+                        <ul class="nav left-btns justify-content-between align-items-center ms-auto order-lg-2  order-1">
+                           <li class="nav-item me-3">
+                              <a class="nav-link d-flex justify-content-center align-items-center" href="#">
+                              <img src="./assets/images/Profile.svg" alt="" class="me-2" width="14.3px" height="18.4px">
+                              ورود / ثبت نام
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link d-flex justify-content-center align-items-center" href="#">
+                              <img src="./assets/images/Ticket.svg" alt="" class="me-2" width="24px" height="24px">
+                              پیگیری خرید                      
+                              </a>
+                           </li>
+                        </ul>
+                     </nav>
+                     <!------------------ main-nav end------------------>
+                     <div id="search-bar">
+                        <div class="row w-100 m-0">
+                           <form role="search" method="" action="" id="searchform" class="col-lg-6 p-0 pe-lg-2 mb-lg-0 mb-2">
+                              <input type="text" value="" name="s" id="s" class="searchform-input" >
+                              <input type="submit" id="searchsubmit" value="" >
+                           </form>
+                           <div id="choose-city" class="col-lg-6 d-flex justify-content-center align-items-center p-1">
+                              <p class="choose-city-title d-flex justify-content-center align-items-center">
+                                 <img src="./assets/images/Location.svg" alt="" width="18px" height="17.7px" class="me-1">
+                                 شهر خود را انتخاب کنید
+                              </p>
+                              <select name="cities" id="cities" class="w-50 ms-auto px-2 py-1">
+                                 <option value="تهران">تهران</option>
+                                 <option value="کرج">کرج</option>
+                                 <option value="شیراز">شیراز</option>
+                              </select>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div id="calendar">
+                  <div class="d-flex align-items-center">
+                     <img src="./assets/images/calendar.svg" alt="" class="me-2" width="18px" height="17px">
+                     <p class="calendar-date">
+                        <span>امروز:</span>
+                        <span>شنبه</span>
+                        <span>10 تیر 1402 -</span>
+                        <span dir="ltr">July 1, 2023</span>
+                        <span dir="ltr">Saturday,</span>
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </header>
+      <main>
+         <!------------------ breadcrumb start ------------------>
+         <div id="breadcrumb" class="my-4 pb-3">
+            <div class="container">
+               <nav>
+                  <ol class="breadcrumb">
+                     <li class="breadcrumb-item"><a href="#">برنامه ها</a></li>
+                     <li class="breadcrumb-item active" aria-current="page">میثم ابراهیمی</li>
+                  </ol>
+               </nav>
+            </div>
+         </div>
+         <!------------------ breadcrumb end ------------------>
+         <!---------------------------------------- #select-info start ---------------------------------------->
+         <section id="select-info">
+            <div class="container">
+               <!------------------ concert-banner start ------------------>
+               <div class="concert-banner">
+                  <div class="d-grid h-100">
+                     <div class="concert-banner__caption p-5">
+                        <h1 class="concert-banner__caption--title pe-2 mb-2">میثم ابراهیمی</h1>
+                        <p class="concert-banner__caption--info d-flex justify-content-start align-items-center mb-2">
+                           <img src="./assets/images/ticket-location.svg" alt="" class="me-1" width="25.1px" height="25.1px">
+                           تهران ،مرکز همایش میلاد
+                        </p>
+                        <p class="concert-banner__caption--info d-flex justify-content-start align-items-center mb-2">
+                           <img src="./assets/images/ticket-calendar.svg" alt="" class="me-1" width="25.1px" height="25.1px">
+                           پنجشنبه 08 تیر
+                        </p>
+                     </div>
+                     <div class="concert-banner__image">
+                        <img class="h-100" src="./assets/images/Meysam-Ebrahimi-8-Dey-97-62-2.png" alt="">
+                     </div>
+                  </div>
+               </div>
+               <!------------------ concert-banner end ------------------>
+               <!------------------ buy-process start ------------------>
+               <div id="buy-process" class="my-5">
+                  <ul class="nav justify-content-md-evenly justify-content-center align-items-center">
+                     <li class="nav-item buy-process__item col active">
+                        <a class="nav-link buy-process__link px-sm-3 px-2" href="#">
+                           <div class="buy-process--shape">
+                              <span class="buy-process--shape-num">1</span>
+                           </div>
+                           <p class="buy-process--text">انتخاب سانس</p>
+                        </a>
+                     </li>
+                     <li class="nav-item buy-process__item col active">
+                        <a class="nav-link buy-process__link px-sm-3 px-2" href="#">
+                           <div class="buy-process--shape">
+                              <span class="buy-process--shape-num">2</span>
+                           </div>
+                           <p class="buy-process--text">انتخاب صندلی</p>
+                        </a>
+                     </li>
+                     <li class="nav-item buy-process__item col active">
+                        <a class="nav-link buy-process__link px-sm-3 px-2" href="#">
+                           <div class="buy-process--shape">
+                              <span class="buy-process--shape-num">3</span>
+                           </div>
+                           <p class="buy-process--text">تکمیل اطلاعات</p>
+                        </a>
+                     </li>
+                     <li class="nav-item buy-process__item col">
+                        <a class="nav-link buy-process__link px-sm-3 px-2" href="#">
+                           <div class="buy-process--shape">
+                              <span class="buy-process--shape-num">4</span>
+                           </div>
+                           <p class="buy-process--text">پرداخت</p>
+                        </a>
+                     </li>
+                     <li class="nav-item buy-process__item col">
+                        <a class="nav-link buy-process__link px-sm-3 px-2" href="#">
+                           <div class="buy-process--shape">
+                              <span class="buy-process--shape-num">5</span>
+                           </div>
+                           <p class="buy-process--text">دریافت بلیت</p>
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+               <!------------------ buy-process end ------------------>
+               <!------------------ select-info start ------------------>
+               <div class="select-info mb-5">
+                  <form action="">
+                     <div class="row">
+                        <div class="col-lg-6">
+                           <div class="row mb-3">
+                              <div class="col-sm-6">
+                                 <label for="InputFirstName" class="form-label form-label--required">نام</label>
+                                 <input type="text" class="form-control" id="InputFirstName" placeholder="لطفا نام خود را وارد کنید">
+                              </div>
+                              <div class="col-sm-6">
+                                 <label for="InputLastName" class="form-label form-label--required">نام خانوادگی</label>
+                                 <input type="text" class="form-control" id="InputLastName" placeholder="لطفا نام خانوادگی خود را وارد کنید">
+                              </div>
+                           </div>
+                           <div class="row mb-3">
+                              <div class="col-sm-6">
+                                 <label for="InputMobile" class="form-label form-label--required">موبایل</label>
+                                 <input type="tel" class="form-control" id="InputMobile" placeholder="09xxxxxxxx مثال">
+                              </div>
+                              <div class="col-sm-6">
+                                 <label for="InputBank" class="form-label">انتخاب درگاه بانکی</label>
+                                 <select class="form-control form-select" id="InputBank">
+                                    <option selected>سامان</option>
+                                    <option>ملت</option>
+                                    <option>پاسارگاد</option>
+                                 </select>
+                              </div>
+                           </div>
+                           <div class="row mb-5">
+                              <div class="col-sm-6">
+                                 <label for="Inputcaptcha" class="form-label form-label--required">لطفا متن تصویر زیر را وارد کنید</label>
+                                 <input type="text" class="form-control" id="Inputcaptcha" placeholder="لطفا متن تصویر را وارد کنید">
+                              </div>
+                              <div class="captcha col-sm-6 d-flex justify-content-center align-items-end">
+                                 <img src="./assets/images/captcha.png" alt="" class="me-2" width="163px" height= "43px">
+                                 <button class="refresh-captcha btn border-0 p-0">
+                                 <img src="./assets/images/refresh-square.svg" alt="" width="42px" height= "42px">
+                                 </button>
+                              </div>
+                           </div>
+                           <div class="select-info__description">
+                              <h6 class="select-info__description--heading mb-3">قوانین و توضیحات:</h6>
+                              <p class="select-info__description--text">
+                                 کلیه کارتهای عضو شتاب قابل قبول است.تمام صندلی های خریداری شده در این خرید، برای شماره موبایل و کدملی که در همین صفحه وارد میکنید صادر شده و اطلاعات برای ایشان پیامک میشود..پس از این مرحله وارد درگاه پرداخت بانکی میشوید و اشکالات احتمالی در آن مرحله مربوط به سایت ملوتیک نمیباشد.اگر به هر دلیلی موفق به پرداخت نشوید، صندلی ها به مدت ۱۰ دقیقه برای شما رزرو میماند(رنگ نارنجی) و پس از آن برای خرید باز میشوند.
+                              </p>
+                           </div>
+                        </div>
+                        <!------------------ select-info__part start ------------------>
+                        <div class="col-lg-6">
+                           <div class="select-info__part mb-3">
+                              <div class="select-info__title d-flex flex-wrap justify-content-between align-items-center mt-lg-0 mb-1 mt-3">
+                                 <h3 class="select-info__title--heading mb-3 px-2">میثم ابراهیمی</h3>
+                                 <ul class="select-info__title--list">
+                                    <li class="select-info__title--item d-flex justify-content-start align-items-center mb-2">
+                                       <img src="./assets/images/ticket-location.svg" alt="" class="me-1" width="14.9px" height="17.9px">
+                                       تهران ،مرکز همایش میلاد
+                                    </li>
+                                    <li class="select-info__title--item d-flex justify-content-start align-items-center mb-2">
+                                       <img src="./assets/images/ticket-calendar.svg" alt="" class="me-1" width="18.4px" height="19.9px">
+                                       پنجشنبه 08 تیر
+                                    </li>
+                                    <li class="select-info__title--item d-flex justify-content-start align-items-center mb-2">
+                                       <img src="./assets/images/ticket-time.svg" alt="" class="me-1" width="19px" height="19px">
+                                       ساعت 21:00 
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="select-info__checkout pb-3">
+                                 <ul class="select-info__checkout--titles nav justify-content-around align-items-center py-2 px-4">
+                                    <li class="select-info__checkout--th col text-center">جایگاه</li>
+                                    <li class="select-info__checkout--th col text-center">ردیف</li>
+                                    <li class="select-info__checkout--th col text-center">صندلی</li>
+                                    <li class="select-info__checkout--th col text-center">قیمت</li>
+                                 </ul>
+                                 <ul class="select-info__checkout--list nav justify-content-around align-items-center py-1 px-4">
+                                    <li class="select-info__checkout--item col text-center">همکف I</li>
+                                    <li class="select-info__checkout--item col text-center">28</li>
+                                    <li class="select-info__checkout--item col text-center">29</li>
+                                    <li class="select-info__checkout--item col text-center">3,000,000 ریال</li>
+                                 </ul>
+                                 <ul class="select-info__checkout--list nav justify-content-around align-items-center py-1 px-4">
+                                    <li class="select-info__checkout--item col text-center">همکف I</li>
+                                    <li class="select-info__checkout--item col text-center">28</li>
+                                    <li class="select-info__checkout--item col text-center">29</li>
+                                    <li class="select-info__checkout--item col text-center">3,000,000 ریال</li>
+                                 </ul>
+                                 <ul class="select-info__checkout--total nav justify-content-evenly align-items-center py-1 px-5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="mb-3" width="100%" height="3" viewBox="0 0 435 3" fill="none">
+                                       <path d="M0.205078 1.40454L434.351 2.29138" stroke="#BAC6D3"/>
+                                    </svg>
+                                    <li class="select-info__checkout--total-item col text-start">مبلغ کل:</li>
+                                    <li class="select-info__checkout--total-item col text-end">6,000,000 ریال </li>
+                                 </ul>
+                                 <ul class="select-info__checkout--total-tax nav justify-content-evenly align-items-center py-1 px-5">
+                                    <li class="select-info__checkout--total-tax-item col text-start">مبلغ کل با احتساب ۹٪ ارزش افزوده:</li>
+                                    <li class="select-info__checkout--total-tax-item col text-end">6,540,000 ریال</li>
+                                 </ul>
+                              </div>
+                           </div>
+                           <button type="submit" class="select-info__part--submit btn d-block w-100 border-0 p-2">قوانین را پذیرفته ام، پرداخت</button>
+                        </div>
+                        <!------------------ select-info__part end ------------------>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </section>
+         <!---------------------------------------- #select-info end ---------------------------------------->
+      </main>
+      <!------------------ footer start------------------>
+      <footer class="mb-5">
+         <div class="container py-5">
+            <div class="row justify-content-lg-between justify-content-center align-items-start">
+               <div class="col-lg-2 col-sm-4 mb-lg-0 mb-4">
+                  <ul class="footer__nav nav flex-column align-items-lg-start align-items-center">
+                     <li class="nav-item mb-2">
+                        <h6 class="footer--title">پشتیبانی</h6>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">تیکت</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">مرکز پاسخگویی</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">ارتباط با مدیر</a>
+                     </li>
+                  </ul>
+               </div>
+               <div class="col-lg-2 col-sm-4 mb-4">
+                  <ul class="footer__nav nav flex-column align-items-lg-start align-items-center">
+                     <li class="nav-item mb-2">
+                        <h6 class="footer--title">درباره ما</h6>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">درباره ما</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">بلاگ</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link footer__link" href="#">اسپانسر</a>
+                     </li>
+                  </ul>
+               </div>
+               <div class="col-lg-2 col-sm-4 ms-auto mb-4">
+                  <a href="#" class="d-flex justify-content-center align-items-center">
+                  <img src="./assets/images/namad.png" alt="" width="150px" height="150px">
+                  </a>
+               </div>
+            </div>
+            <div id="social-copyright" class="row flex-wrap justify-content-center align-items-center mt-4">
+               <div class="col-6">
+                  <ul id="social" class="nav justify-content-lg-start justify-content-center align-items-center">
+                     <li class="nav-item social__item">
+                        <a href="#" class="nav-link social__link p-1">
+                        <img src="./assets/images/social-instagram.svg" alt="instagram" width="16px" height="16px">
+                        </a>
+                     </li>
+                     <li class="nav-item social__item">
+                        <a href="#" class="nav-link social__link p-1">
+                        <img src="./assets/images/social-twitter.svg" alt="twitter" width="16px" height="16px">
+                        </a>
+                     </li>
+                     <li class="nav-item social__item">
+                        <a href="#" class="nav-link social__link p-1">
+                        <img src="./assets/images/social-facebook.svg" alt="facebook" width="16px" height="16px">
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+               <div class="col-lg-2 col-sm-4 col-4 ms-auto">
+                  <h6 class="copyright__text text-center" dir="ltr">©2023MyTick8</h6>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!------------------ footer end------------------>
+      <script src="./assets/js/jquery-3.6.0.min.js"></script>
+      <script src="./assets/js/bootstrap.bundle.min.js"></script>
+      <script src="./assets/js/owl.carousel.min.js"></script>
+      <script src="./assets/js/persianumber.js"></script>
+      <script src="./assets/js/script.js"></script>
+   </body>
+</html>

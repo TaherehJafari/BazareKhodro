@@ -1,0 +1,199 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Bank : System.Web.UI.Page
+{
+    string parsianPin;
+    private com.pec24.www.EShopService ParsianOnlinePay;
+    private bankmelat.PaymentGatewayImplService MellatOnlinePay;
+    private bankTejarat.MerchantService TejaratPayOnline;
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        string verifyResult;
+        string settleResult;
+        string reversalResult;
+        string[] VerifyArray;
+        string[] settleArray;
+        string alertBank="";
+
+        MellatOnlinePay = new bankmelat.PaymentGatewayImplService();
+        ParsianOnlinePay = new com.pec24.www.EShopService();
+        #region Mellat
+
+        DataTable dt = Portal.Payment.SelectOne(Convert.ToInt32(Request.Params["BankName"].ToString()));
+
+        //dt = Project.SelectBank(Convert.ToInt32(Session["adminCode"]), Request.Params["BankName"]);
+
+        if (dt.Rows.Count > 0)
+        {
+            if (Convert.ToInt32(Request.Params["BankName"].ToString()) == 1)
+            {
+
+
+
+                if (Request.Params["ResCode"].ToString() != "0")
+                {
+                    return;
+                }
+                else
+                {
+                    verifyResult = MellatOnlinePay.bpVerifyRequest(Convert.ToInt64(dt.Rows[0]["Terminal"].ToString()), dt.Rows[0]["User"].ToString(), dt.Rows[0]["Pass"].ToString(), Int64.Parse(Request.QueryString["OrderId"].ToString()), Int64.Parse(Request.Params["saleOrderId"].ToString()), Int64.Parse(Request.Params["saleReferenceId"].ToString()));
+                    VerifyArray = verifyResult.Split(',');
+
+                    settleResult = MellatOnlinePay.bpSettleRequest(Convert.ToInt64(dt.Rows[0]["Terminal"].ToString()), dt.Rows[0]["User"].ToString(), dt.Rows[0]["Pass"].ToString(), Int64.Parse(Request.QueryString["OrderId"].ToString()), Int64.Parse(Request.Params["saleOrderId"].ToString()), Int64.Parse(Request.Params["saleReferenceId"].ToString()));
+                    settleArray = settleResult.Split(',');
+
+                    if (settleArray != null && settleArray[0] == "0")
+                    {
+                        if (Request.QueryString["OrderId"] != null)
+                        {
+                            Portal.OrderPayment.UpdateStatuse(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        if (Request.QueryString["TypeOnline"] != null)
+                        {
+                            Portal.OnlinePayments.UpdateStatuse(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        lbltext.Text = "  پرداخت با موفقیت انجام  شد با شماره پیگیری ";
+                        //lblMessage.Text = Request.QueryString["orderid"].ToString();
+                        if (Request.QueryString["OrderId"] != null)
+                        {
+                            lblMessage.Text = Portal.ProductOrder.SelectTrackCode(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        alertBank = " با موفقیت انجام  شد";
+                    }
+                    if (settleArray[0] != "0" && VerifyArray[0] == "0")
+                    {
+                        reversalResult = MellatOnlinePay.bpReversalRequest(Int64.Parse(dt.Rows[0]["Terminal"].ToString()), dt.Rows[0]["Terminal"].ToString(), dt.Rows[0]["Terminal"].ToString(), Int64.Parse(Request.QueryString["OrderId"].ToString()), Int64.Parse(Request.Params["saleOrderId"].ToString()), Int64.Parse(Request.Params["saleReferenceId"].ToString()));
+                        lbltext.Text = "پرداخت از درگاه بانک ملت با مشکل مواجه شد";
+                        lblMessage.Text = settleArray[0].ToString();
+                        alertBank = "با خطا شماره" + settleArray[0].ToString() + "مواجه شد.";
+                    }
+
+                    else
+                    {
+                        if (Request.QueryString["OrderId"].ToString() == "0")
+                        {
+                            lblMessage.Text = VerifyArray[0].ToString();
+                        }
+                    }
+                    if (Request.QueryString["TypeOnline"] == null)
+                    {
+                        Portal.OrderPayment.UpdateDescription(Convert.ToInt32(Request.QueryString["OrderId"].ToString()), alertBank);
+                    }
+                   else
+                    {
+                        Portal.OnlinePayments.UpdateDescription(Convert.ToInt32(Request.QueryString["OrderId"].ToString()), alertBank);
+                    }
+                }
+            }
+        #endregion
+
+            #region Parsian
+            if (Convert.ToInt32(Request.Params["BankName"]) == 2)
+            {
+
+                string authorityStr = Request.Params["au"];
+                string response = Request.Params["rs"];
+
+
+                //long authority = Convert.ToInt64(Request.QueryString["au"].ToString());
+                //byte status = Convert.ToByte(Request.QueryString["rs"].ToString());
+                if (response == "0" && authorityStr != null)
+                {
+                    long authority = long.Parse(authorityStr);
+
+                    byte status = 0;
+                
+
+                    ParsianOnlinePay.PinPaymentEnquiry(dt.Rows[0]["Terminal"].ToString(), authority, ref status);
+
+                    if (status != 0)
+                    {
+                        lbltext.Text = "پرداخت از درگاه بانک پارسیان با مشکل مواجه شد";
+                        lblMessage.Text = status.ToString();
+                        alertBank = "با خطا شماره" + status + "مواجه شد.";
+                    }
+                    else
+                    {
+                        if (Request.QueryString["OrderId"] != null)
+                        {
+                            Portal.OrderPayment.UpdateStatuse(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        //ShopPaymentOrder.Update(Convert.ToInt32(Request.QueryString["OrderId"].ToString()), 0);
+                        lbltext.Text = "  پرداخت با موفقیت انجام  شد با شماره پیگیری ";
+                       // lblMessage.Text = Request.QueryString["OrderId"].ToString();
+                        if (Request.QueryString["OrderId"] != null)
+                        {
+                            lblMessage.Text = Portal.ProductOrder.SelectTrackCode(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        alertBank = " با موفقیت انجام  شد";
+                    }
+                    if (Request.QueryString["OrderId"] != null)
+                    {
+                        Portal.OrderPayment.UpdateDescription(Convert.ToInt32(Request.QueryString["OrderId"].ToString()), alertBank);
+                    }
+                }
+
+            }
+            #endregion
+
+            #region Tejarat
+            if (Convert.ToInt32(Request.Params["BankName"]) == 4)
+            {
+                long amunt;
+                int OrderId = System.Convert.ToInt32(Request.Form["resultCode"]);
+                TejaratPayOnline = new bankTejarat.MerchantService();
+                //System.IO.File.AppendAllText(Server.MapPath("~/bank.txt"), "rCode1: " + OrderId + System.Environment.NewLine);
+                //lblAmount.Text = OrderId.ToString();
+                //lblDosNo.Text = refrenceId;
+                if (OrderId != 100)
+                {
+                    // System.IO.File.AppendAllText(Server.MapPath("~/bank.txt"), "rCode: " + OrderId + System.Environment.NewLine);
+                    lbltext.Text = "پرداخت از درگاه بانک تجارت با مشکل مواجه شد";
+                    lblMessage.Text = OrderId.ToString();
+                    alertBank = "با خطا شماره" + OrderId + "مواجه شد.";
+                }
+                else
+                {
+                    string refrenceId = Request.Form["referenceId"].ToString();
+                    //System.IO.File.AppendAllText(Server.MapPath("~/bank.txt"), "referenceId: " + refrenceId + System.Environment.NewLine);
+
+                    bankTejarat.verifyRequest k = new bankTejarat.verifyRequest();
+                    //k.merchantId = "920624";
+                    k.referenceNumber = refrenceId;
+                    amunt = TejaratPayOnline.verify(k);
+                    //lblInatallmentQty.Text = amunt.ToString();
+                    //System.IO.File.AppendAllText(Server.MapPath("~/bank.txt"), "ret Val:" + amunt + System.Environment.NewLine);
+
+                    if (amunt < 0)
+                    {
+                        lbltext.Text = "پرداخت از درگاه بانک تجارت با مشکل مواجه شد";
+                        lblMessage.Text = amunt.ToString();
+                    }
+                    else
+                    {
+                        if (Request.QueryString["OrderId"] != null)
+                        {
+                            Portal.OrderPayment.UpdateStatuse(Convert.ToInt32(Request.QueryString["OrderId"].ToString()));
+                        }
+                        lbltext.Text = "  پرداخت با موفقیت انجام  شد با شماره پیگیری ";
+                        lblMessage.Text = refrenceId.ToString();
+                        alertBank = " با موفقیت انجام  شد";
+                    }
+                    if (Request.QueryString["OrderId"] != null)
+                    {
+                        Portal.OrderPayment.UpdateDescription(Convert.ToInt32(Request.QueryString["OrderId"].ToString()), alertBank);
+                    }
+                }
+            }
+            #endregion
+
+        }
+    }
+}

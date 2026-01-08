@@ -1,0 +1,943 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp201Master.master.cs" Inherits="Temp201Master" %>
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="uc1" TagName="Image" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="MenuMultipurpose" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%--/*قالب فروشگاهی 
+ایجاد شده توسط شیران*/--%>
+
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <link href="Themes/Temp201/css/effect.css" rel="stylesheet" />
+    <link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />  
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+<script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>   
+<script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+
+      <style>
+	  .slideshow-container .div{
+		margin: 30px auto 15px !important;
+	  }
+	  .paginationn.dark1 {
+		  padding-right: 43px;
+		}
+	  .product-detail-page,.product_page .mb-15{
+	  padding: 0 !important;
+	  }
+	  .fullPage{
+		width: 83.33333333% !important;
+		margin-right: 8.33333333% !important;
+		padding: 0;
+		margin-bottom: 25px;
+	  }
+	  .spnCatHor #menu-group-0{
+	  text-align: end;}
+	  
+            .compate-check {
+  padding: 0 10px;
+  display: none !important;
+ 
+}
+.Menutree ul.nav li a:hover{ font-size: 17px !important;
+  background-color: unset !important;}
+  .Menutree a:hover{
+	  background-color: unset !important;
+  }
+.title-st{
+
+padding-left: 0px!important;
+
+font-size: 11px;
+}
+
+        .spnCatHor {
+position: relative;
+right: 10%; } 
+        @media(max-width:992px){
+           .spnCatHor {
+position: relative;
+right:0%!important; }
+  }
+        .spnCatHor .lbl:hover{color: #1faca2;background: #f2f2f2 !important;}
+        .sortby1{/*font-family: 'BYekan' !important;position: relative; */
+right: 1% !important;}
+	.logo {margin-top:6px!important;margin-bottom:6px}
+	@media(max-width:1342px){
+	.Image{margin-top: -0.5px!important;}}
+		@media(max-width:1397px){
+	.t{padding-right: 36px!important;}}
+	@media(max-width:1456px){
+	.t{padding-right: 44px!important;}}
+	@media(max-width:1441px){
+	.t{padding-right: 43px!important;}}
+	@media(max-width:1433px){
+	.t{padding-right: 42px!important;}}
+	@media(max-width:1426px){
+	.t{padding-right: 41px!important;}}
+		@media(max-width:1426px){
+	.t{padding-right: 40px!important;}}
+	@media(max-width:1410px){
+	.t{padding-right:39px!important;}}
+	@media(max-width:1402px){
+	.t{padding-right:36px!important;}}
+	@media(max-width:1395px){
+	.Image{margin-top: -1.5px!important;}
+	.t{padding-right:37px!important;}}
+	@media(max-width:1388px){
+
+	.t{padding-right:35px!important;}}
+	@media(max-width:1374px){
+
+	.t{padding-right:33px!important;}}
+	@media(max-width:1358px){
+
+	.t{padding-right:31px!important;}}
+	@media(max-width:1342px){
+
+	.t{padding-right:29px!important;}}
+	@media(max-width:1326px){
+
+	.t{padding-right:27px!important;}}
+	@media(max-width:1311px){
+
+	.t{padding-right:25px!important;}}
+	@media(max-width:1296px){
+
+	.t{padding-right:23px!important;}}
+	@media(max-width:1281px){
+
+	.t{padding-right:20px!important;}}
+		@media(max-width:1258px){
+
+	.t{padding-right:18px!important;}}
+		@media(max-width:1242px){
+
+	.t{padding-right:16px!important;}}
+	@media(max-width:1218px){
+
+	.t{padding-right:14px!important;}}
+		@media(max-width:1227px){
+
+	.t{padding-right:12px!important;}}
+	
+	ul.domtabs li {
+  border-left: none !important;}
+  @media(max-width:540px){}
+	@media(max-width:563px){
+	.Image{margin-top: 2.5px!important;}}
+	@media(max-width:540px){
+	.Image {
+  margin-top: -3.5px !important;
+}}
+	@media(max-width:515px){
+	.Image{margin-top: 5.5px!important;}}
+	
+	@media(max-width:453px){
+	
+	.Image{margin-top: -11.5px!important;}}
+	@media(max-width:449px){
+	
+	.Image{margin-top: -10.5px!important;}}
+	@media(max-width:385px){
+	.Image{margin-top: 11.5px!important;}}
+	@media(max-width:320px){
+	.Image{margin-top: 14.5px!important;}}
+	.Image{margin-top: -3.5px;}
+     @font-face {
+    font-family: 'BYekan';
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('/Themes/Public/Fonts/BYekan.woff')format('woff'), url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}  
+ @font-face {
+    font-family: 'BYekanBold';
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('/Themes/Public/Fonts/BYekan.woff')format('woff'), url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+   @font-face {
+    font-family: 'W_yekan Bold';
+    src: url('/Themes/Public/Fonts/W_yekan Bold.eot?#')format('eot'), url('/Themes/Public/Fonts/W_yekan Bold.woff')format('woff'), url('/Themes/Public/Fonts/W_yekan Bold.ttf')format('truetype');
+}
+
+  @font-face {
+    font-family: 'BYekan';
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('/Themes/Public/Fonts/BYekan.woff')format('woff'), url('/Themes/Public/Fonts/XYekan.ttf')format('truetype');
+}
+
+        @media screen and (max-width: 992px) {
+            .menu{
+                border: solid 1px #c4cac9;
+				font-size: 12pt;
+            }
+        }
+		.prodt-tit {
+    background: #10beb2 none repeat scroll 0px 0 !important;
+}
+.colorss > li {
+  
+    background-color: #e1e6e4!important;
+}
+.Menu-pg {
+
+    background: none!important;
+
+    border: none!important;
+ 
+}
+.title-Menu {
+    background: #0ebeb2!important;
+
+    border-radius: 32px!important;
+	color:white!important;}
+.panel-primary>.panel-heading {
+ background-color: #36c9bf!important;
+  border-color:#36c9bf!important;
+}
+
+a {
+    color: black !important;
+}
+.page.dark1{
+color:white!important;
+}
+.page {
+    background: #36c9bf none repeat scroll 0 0!important;
+    border: 1px solid #f7f7f7!important;color:white!important;}
+        .dropdown-menu {
+    border-top: solid 5px #00d0ff !important;
+}
+          .wrapper{ font-family: 'W_yekan';}
+		  .Menutree ul.nav li.current > a .lbl  {
+ background-color: #36c9bf!important;
+}
+
+.paginationn.dark1 {
+    color: white !important;
+}
+panel.panel-primary.panel-listproduct {
+    border-color: aquamarine;
+}
+.product-link{
+  background-color: white!important;
+border-radius: 0.25rem!important;
+box-shadow:unset !important;
+height:auto !important;
+flex-direction: column;
+overflow: hidden;
+border: none !important;
+height: 601px !important;
+width: auto !important;
+}
+          .radio-st {
+          position: relative;
+top: -4px;}
+          .block-img-product {
+          padding-top: 58px !important;
+      padding-bottom: 27px !important;
+          }
+.alert-danger{
+text-align:center}
+
+.panel-primary {
+    border-color: #36c9bf!important;
+}
+
+ .same-product-link {
+   
+    border: none !important;
+    display: block !important;
+}
+.list-product-page {
+ 
+    background: unset!important;
+    border: none!important ;
+   
+}
+.noPad {
+    padding: 0px;
+}
+.product_titlepr {
+   background:unset!important;
+padding:0px!important; 
+    font-size: 13px; 
+}
+.btn.btn-danger{
+border-radius: 2px!important;}
+.menu {
+    border: none!important ;
+	 
+    font-size: 12pt;
+}
+.prodt-tit::before {
+
+    border-right: 13px solid #10beb2!important;
+    
+}
+.paged2 .form-control {
+
+ max-width: none!important;
+
+}
+.product .details {
+background: #d9e9e6!important;
+    margin-bottom: 0px!important;
+}
+.img-product:hover {
+    opacity: 0.4;
+  
+
+}
+        .Sitemap1 p a{
+            font-size: 21px;
+position: relative;
+right: 17%;
+top: 17px;
+        }
+@media(max-width:1140px){
+.my_header_links{padding-right: 11px!important;}
+.yahkh{padding-right:17px!important}}
+@media(max-width:1323px){
+.foot{right: -69px!important;}}
+.paginationn.dark1 {
+  color: white !important;
+  
+}
+          .sp-file {
+              padding-right:32px;
+                padding-left:32px;
+				position: relative;
+top: 25px;
+          }
+		  .img-radio{border:none !important;}
+          .img-product {
+          padding: 21px;}
+span.spn-title {
+  padding-right: 32px !important;
+	text-align:right;
+    display: block!important;
+font-family: XYekan;
+font-size: 14px;
+	border-radius:10px;
+	line-height: 1.9;}
+	  hr{border-bottom: solid 2px #cac8c8;
+}
+	
+.PageActive {
+
+    font-size: medium;
+    color: white !important;
+}
+.LiteralDivBotoom {
+    border: none !important;
+border-radius: 0px !important;
+    background: #f2f2f2 !important;
+
+}
+.dropdown a span {
+   font-family: 'W_yekan Bold';
+font-size: 13pt;
+color: #6d6e71;
+
+}
+.dropdown li{font-family: 'W_yekan';}
+nav.navbar.bootsnav ul.nav > li>a>span:hover{
+background-color: #00b8de;
+    border-radius: 19px;color:white;padding-right:10px;padding-left:10px;padding-top:6px;padding-bottom:6px;
+	cursor: pointer;}
+.navbar-default {
+    background-color: unset!important;}
+	nav.navbar.bootsnav {    border-bottom: unset!important;}
+	.dropdown-menu.megamenu-content.animated.fadeInDown{
+	    background-color: rgba(60, 60, 60, 0.6)!important;
+    color: white;}
+	#ctl00_SearchShop_txtsearch{display:none}
+	.input-group-btn input {
+    background-color: unset!important;
+    background-image: url(/Themes/Public/Paging/images/seach12.png)!important;
+background-size: 100% 100%!important;
+ 
+    border: unset!important;
+    background-repeat: no-repeat!important;
+}
+nav.navbar.bootsnav ul.nav > li > a {
+    font-weight: unset !important;
+}
+nav.navbar.bootsnav ul.nav > li.dropdown > a.dropdown-toggle::after{
+content:unset!important}
+nav.bootsnav .megamenu-content {
+
+ width: 139.0% !important;
+margin-right: -25.2% !important;
+height: 200px;
+}
+.nivoSlider {
+    position: relative;
+ 
+	display: block!important;
+    margin: auto!important;}
+.theme-default .nivo-controlNav{
+text-align: center;
+    padding:28px 0!important;
+    position: relative;
+    top: -62px;
+    z-index: 10;}
+	 @media(max-width:914px){
+.litparent {
+  padding-left:16px !important;
+  padding-right:16px !important;
+}
+#ListPro{
+  padding-left:16px !important;
+  padding-right:16px !important;}}
+  @media(max-width:898px) {
+	.litparent {
+  padding-left: 20px !important;
+  padding-right:20px !important;
+}
+	#ListPro{
+  padding-left: 20px !important;
+  padding-right:20px !important;
+}
+}
+	@media(max-width:726px){
+.slide3 {
+
+   position: relative;
+width:100
+%
+ 
+}
+}
+.theme-default .nivo-controlNav a{margin: 0 0px!important;}
+
+@media(max-width:881px){.s{width:62%}}
+
+@media(max-width:1055px){.c{top: -1px !important;}}
+@media(max-width:537px){.c{top: -1px !important;}
+.c{position: relative ;
+top: -2px;}
+.img1{width:78.5%!important}
+}
+@media(max-width:1199px){
+nav.bootsnav .megamenu-content {
+width: 181.7% !important;
+margin-right: -63.5% !important;
+  
+}
+}
+@media(max-width:1200px){
+.foot {
+   
+    right: -72px !important;
+}
+}
+@media(max-width:1326px){
+.foot {
+   
+    right: -67px !important;
+}
+.foot1{ right: 60px !important;}
+}
+@media(max-width:1336px){
+.foot {
+   
+    right: -67.5px !important;
+}
+.foot1{ right: 62px !important;}
+}
+@media(max-width:1296px){
+.foot {
+   
+    right: -69px !important;
+}
+.foot1{ right: 55px !important;}
+}
+@media(max-width:1270px){
+.foot {
+   
+    right: -70px !important;
+}
+.foot1{ right: 52px !important;}
+}
+@media(max-width:1257px){
+.foot {
+   
+    right: -71px !important;
+}
+.foot1{ right: 51px !important;}
+}@media(max-width:1240px){
+.foot {
+   
+    right: -72px !important;
+}
+.foot1{ right: 49px !important;}
+}@media(max-width:1216px){
+.foot {
+   
+    right: -73px !important;
+}
+.foot1{ right: 46px !important;}
+}
+@media(max-width:1200px){
+.foot {
+   
+    right: 0px !important;
+}
+.foot1{ right: 0px !important;}
+}
+@media(max-width:1180px){
+nav.bootsnav .megamenu-content {
+width: 182% !important;
+margin-right: -64% !important;
+ 
+}
+}
+@media(max-width:1013px){
+nav.bootsnav .megamenu-content {
+width: 184% !important;
+margin-right: -65% !important;
+}
+}
+@media(max-width:1103px){
+nav.bootsnav .megamenu-content {
+
+
+}
+}
+@media(max-width:1062px){
+nav.bootsnav .megamenu-content {
+
+ 
+}
+}
+@media(max-width:1200px){
+.img1{
+
+width: 77.5%!important; 
+}
+.slide1{
+
+width: 77.5%!important; 
+}
+.slide2{
+
+width: 77.5%!important; 
+}
+}
+@media(max-width:995px){
+.img1{
+
+width: 78%!important; 
+}
+.slide1{
+
+width: 78%!important; 
+}
+.slide2{
+
+width: 78%!important; 
+}
+}
+
+@media(max-width:806px){
+.img1{
+
+width: 78.5%!important; 
+}
+.slide1{
+
+width: 78.5%!important; 
+}
+.slide2{
+
+width: 78.5%!important; 
+}
+}
+@media(max-width:707px){
+.img1{
+
+width: 79%!important; 
+}
+.slide1{
+
+width: 79!important; 
+}
+.slide2{
+
+width: 79%!important; 
+}
+}
+@media(width:390px) {
+   .Menutree ul.nav li a .lbl {
+  font-size: 12px !important;
+  background-color: unset !important;
+  position: relative;
+   top: 10px !important;}
+   .Menutree ul.nav li a .lbl {
+   font-size: 14px !important;}
+}
+nav.navbar.bootsnav ul.dropdown-menu.megamenu-content {
+    padding: 0 25px !important;
+}
+#ctl00_SearchShop_btnsearch {
+margin-right: -18px;
+       position: relative;
+    top: 0px;
+    right: 5px;
+}
+}
+
+
+
+nav.navbar.bootsnav ul.dropdown-menu.megamenu-content .col-menu {
+    padding: 0px 20px!important;}
+@media(max-width:350px){
+.df{padding-right: unset!important;}}
+@media(max-width:486px){
+.img1{margin-top: -38px!important;}
+.slide1{position: relative;
+top: 43px!important;}
+.slide2{position: relative;
+top: 24px!important;}
+.slide3{position: relative;
+top: 9px!important;margin-bottom: 60px!important}
+}
+
+@media(max-width:992px){
+
+.foot{
+right: unset!important;}}
+.nivo-control.active{
+background: url(Themes/slider/nivo-slider/default/active.png) no-repeat !important;
+background-size: 82% 82% !important;
+}
+.search {
+    margin-right: -47%!important;
+}
+.nivo-control{
+background: url(Themes/slider/nivo-slider/default/nivoer.png) no-repeat !important;
+background-size: 82% 82% !important;
+}
+nav.navbar.bootsnav li.dropdown ul.dropdown-menu {border: none!important; }
+.DivSearch .input-group-btn:last-child > .btn {
+   
+    width: 0px!important;
+}
+.DivSearch .input-group-btn:last-child > .btn {
+    height: 21px!important;
+
+}
+.search {margin-right: 59%;}
+@media(max-width:1600px)and(min-width:868px) {
+
+.my_header_links {
+padding-right: 9%;
+}
+}
+@media(max-width:992px)and(min-width:768px){
+
+.logo{
+margin-top: -9px;}
+.my_header_links{
+margin-top: 3%!important;
+padding-right: 4% !important;
+
+}
+.navbar-header{
+position: relative;
+right: 12%;}
+}
+@media(width:360px){
+.navbar-header{
+margin-top: 10px;}
+}
+.theme-default a.nivo-nextNav{
+background: url(Themes/slider/nivo-slider/default/rightbefore.png) no-repeat !important;
+}
+.theme-default a.nivo-nextNav:hover{
+background: url(Themes/slider/nivo-slider/default/rightafter.png) no-repeat !important;
+}
+.theme-default a.nivo-prevNav:hover{
+background: url(Themes/slider/nivo-slider/default/leftafter.png) no-repeat !important;
+}
+.theme-default a.nivo-prevNav{
+background: url(Themes/slider/nivo-slider/default/leftbefore.png) no-repeat !important;
+}
+.theme-default .nivo-directionNav a{
+    opacity: unset!important;
+    -webkit-transition: unset!important;
+    -moz-transition: unset!important;
+    -o-transition: unset!important;
+    transition: unset!important;
+}
+nav.navbar.bootsnav ul.nav > li > a {
+    padding: 17px 15px!important;
+    font-weight: 600;
+}
+@media(max-width:992px){
+nav.bootsnav .megamenu-content {
+height:auto!important;
+}}
+@media(max-width:1476px){
+.t{padding-right: 30px !important;}}
+@media(max-width:1470px){
+.t{padding-right: 24px !important;}}
+@media(max-width:1428px){
+.t{padding-right: 22px !important;}}
+@media(max-width:1409px){
+.t{padding-right: 20px !important;}}
+@media(max-width:1393px){
+.t{padding-right: 18px !important;}}
+@media(max-width:1378px){
+.t{padding-right: 17px !important;}}
+@media(max-width:1370px){
+.t{padding-right: 15px !important;}}
+@media(max-width:1354px){
+.t{padding-right: 14px !important;}}
+@media(max-width:1346px){
+.t{padding-right: 12px !important;}}
+@media(max-width:1331px){
+.t{padding-right: 10px !important;}}
+@media(max-width:1316px){
+.t{padding-right: 8px !important;}}
+@media(max-width:1301px){
+.t{padding-right: 6px !important;}}
+@media(max-width:1286px){
+.t{padding-right: 4px !important;}}
+@media(max-width:1270px){
+.t{padding-right: 3px !important;}}
+@media(max-width:1262px){
+.t{padding-right: 2px !important;}}
+@media(max-width:1254px){
+.t{padding-right: 1px !important;}}
+@media(max-width:1247px){
+.t{padding-right: 0px !important;}}
+@media(max-width:1440px){
+.Image {
+    margin-top: -2.5px!important;
+}}
+@media(max-width:1407px){
+.Image {
+    margin-top: -1.5px!important;
+}}
+
+@media(max-width:1367px){
+.menu {
+    margin-top: 1px!important;
+}
+@media(max-width:540px){
+	.Image {
+  margin-top: -3.5px !important;
+}}
+.my_header_links  {margin-top: 17px!important;}}
+@media(max-width:1317px){
+.menu {
+    margin-top: 0px!important;
+}
+.my_header_links  {margin-top: 15px!important;}}
+@media(max-width:1199px){
+.menu {
+    margin-top: 8px!important;
+}
+.my_header_links  {margin-top:24px!important;}}
+@media(max-width:767px){
+.menu {
+    margin-top: 6px !important;
+}
+.my_header_links  {margin-top:20px!important;}}
+@media(max-width:615px){
+.menu {
+    margin-top: 0px !important;
+}
+.my_header_links  {margin-top:14px!important;}}
+@media(max-width:537px){
+.margin{right:0px!important}
+.menu {
+    margin-top: -3px !important;
+}
+.my_header_links  {margin-top:10px!important;}}
+@media(max-width:449px){
+.Image {
+    margin-top: -1.5px !important;
+}}
+@media(max-width:380px) {
+.sortby1 {
+  width: 49% !important;}
+  
+.Menutree ul.nav li a .lbl {
+font-size: 13px !important;}}
+@media(max-width:357px){
+.Image {
+    margin-top: 6.5px !important;
+}}
+@media(max-width:1239px){
+.ce{font-size:12pt!important}}
+@media(max-width:1166px){
+.ce{font-size:11pt!important}}
+@media(max-width:1099px){
+.ce{font-size:10pt!important}
+.s{font-size:9pt!important}}
+@media(max-width:1100px){
+.menu{position: relative;
+right: -1%;}
+nav.bootsnav .megamenu-content {
+    width: 182% !important;
+    margin-right: -49% !important;}}
+	@media(max-width:1050px){
+.dropdown a span {
+    font-family: 'W_yekan Bold';
+    font-size: 12pt!important;}}
+
+    </style>
+    
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+
+    <form id="form1" runat="server"> 
+         <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+         <header> 
+		 <div class="justify-content-lg-center"> 
+		 
+                   <div class="col-md-10 col-md-offset-1 col-sm-12 col-xs-12 noPad text-center " >
+				 <img class="c" src="/Upload/Info/blue%20bar%20icon2(1).png" style="width: 100%;
+
+display: block;
+margin: auto;
+position: relative;
+top: -2px;" alt=""/>
+
+                        <div class="col-lg-2  col-sm-4 col-xs-5 logo text-center" style="margin-top: -1px; ">
+                           <uc1:Image runat="server" ID="Image4" PublicId="5" />
+                        </div>                     
+                        <div class="col-lg-9 col-sm-7 col-xs-3    menu" style="margin-top:2px;">
+                            
+                              <MenuMultipurpose:MenuMultipurpose runat="server" ID="MenuMultipurpose1" PublicId="2" />
+                        </div>
+						<ul class="my_header_links  col-lg-1 col-sm-1 col-xs-3 " style="    display: flex;   margin-top: 18px;padding-right: 12px;">
+                                <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                    <li id="lblName1" style="color: #fff; display: none">
+                                        <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                        <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                    </li>
+
+                                    <li style="color: #fff;">
+                                        <asp:Label ID="lblCredit" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                                    </li>
+                                </div>
+                                <div id="divRegister" style="display: inline-block;">
+                                    <%-- <li class="last registeric">
+                                        <i class="far fa-user" style="font-size: 16px;padding: 10px;vertical-align: middle;"></i>
+                                        <a  href="login.aspx"  class="mainlogin">
+                                           ورود به حساب کاربری
+                                        </a>
+                                    </li>--%>
+								
+                                    <Info:Info runat="server" ID="Info" PublicId="43" />
+					
+                                </div>
+									
+                                <div style="display: inline-block;">
+                                    <Info:Info runat="server" ID="Info3" PublicId="44" />
+                                </div>
+								
+								<div style="display: inline-block;
+   ">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+                            </div>
+									 
+                                <div id="Plcresponsepage" runat="server" visible="False" style="display: none">
+                                    <li>
+                                        <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink3" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <a href="formlist.aspx">
+                                            <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                                    </li>
+                                    <li>
+                                        <a href="formpayment.aspx">
+                                            <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                        <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                        </asp:HyperLink>
+
+                                    </li>
+                                    <li>
+                                        <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                    </li>
+                                </div>
+                                <span class="top-basket">
+                                    <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+                                    <span style="display: none">
+                                        <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                            <i class="fas fa-shopping-cart" style="font-size: 17px; color: #616161; padding-right: 8px; display: none"></i>
+
+                                            <span>
+                                                <label style="font-weight: bold; display: none; border-radius: 50%; background: #00bfd6; padding: 1px 8px; color: #fff;">
+                                                    <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                                </label>
+                                            </span>
+                                        </asp:HyperLink>
+                                    </span>
+                                </span>
+                            </ul>
+                    </div>
+					 </div>
+            </header>
+             
+  
+        
+           
+        <div id="Master" runat="server">
+                <div class="container-fluid noPad fix-h" style="">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+ <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                    </asp:ContentPlaceHolder>
+                   
+                </div>
+            </div>
+       
+    
+        <div class="">
+            <Info:Info runat="server" ID="Info2" PublicId="2" />
+        </div>
+      
+    </form>
+  <script>$(".menu-col span").css("color", "white");
+      $(".product").removeClass("col-sm-3 col-xs-6");
+      $(".product").addClass("col-sm-6 col-xs-12");
+      $(".LiteralDivBotoom").parent().css("padding", "0px");
+
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,270 @@
+﻿.HeadMenu
+{
+ width:238px;
+ background-color:#6B88B1;
+    height:20px;
+  color:White;  
+  float:right;
+  text-align:center
+}
+
+
+body{
+     /*background-color:#C9D9ED;*/
+     }
+a{
+  text-decoration:none;
+  }
+ul{
+	list-style:none;
+}
+#icon_card a:hover image
+{ 
+    background-image:url(Image/buying_basket1.jpg);
+}
+#bbody{
+      }
+#master{
+        /*font-family:tahoma;*/ 
+        font-size:10pt; 
+        text-align:right; 
+        width:100%; 
+        margin:auto;
+      }
+#header{
+        background-color:#DDEBF9
+        }
+#top{
+     width:100%;
+     height:42px; 
+     margin:-13px 0 0 0;
+     background-image:url(../Image/layout-browser-hd-bg.gif); 
+     border-color:#DDEBF9;
+     border-width:0;
+     
+     }
+#right{
+       float:right; 
+       width:18.35%;
+     min-height:400px;
+height:auto;
+       border:1px solid #99BBE8; 
+       padding:0;
+       margin:0 0 0 0;
+       background-color:white;
+       }
+.right_head{
+            height:30px;
+            background-image:url(../Image/ext.axd.gif); 
+            border-bottom:1px solid #99BBE8;
+                        
+            }
+.right_head_txt{
+                float:right;
+                border:1px solid #99BBE8;
+                margin:3px 3px 0 0;
+                }
+	
+#right_head_left img
+                    {
+                     border:0px 
+                    }
+.right_main{
+            clear:both;
+	        width:240px;
+	        overflow:auto;
+	     
+	        position:relative;
+	        direction:rtl;
+	        font-family:Tahoma;
+	        font-size:8pt;
+	        
+            }
+.right_menu a{
+	          display:block;
+}            
+.right_main ul{   
+               margin:0 -37px 0 0;        
+              }
+.right_main ul li{
+	              float:right;
+	              position:relative;
+	              line-height:23px;
+                  }
+  /**/                
+.right_main li ul{                  
+                  display:none;
+}
+.right_main li:hover ul{
+                        display:list-item;
+}
+/**/
+.right_main li:hover ul li ul{
+                     display:none;
+}
+.right_main li ul li:hover ul
+{
+    display:list-item;
+}
+
+.right_ul{
+	      float:left;
+	      margin-right:2px;
+	      width:230px;
+	      
+          }
+.right_ul img{
+	          margin-top:0;
+}          
+
+.right_li{
+               float:left;
+	         
+	           width:175px;
+}
+
+.right_li_ul{
+              float:left;
+	          margin-right:100px;
+	          width:125px;
+            }
+
+#left{
+      float:left;
+      width:100%;
+min-height:400px;
+height:auto;
+      /*border:1px solid #99BBE8;
+      background-color:white;*/
+      
+      }	
+.left_head1{
+	        height:30px;
+            background-image:url(../Image/ext.axd.gif); 
+            border-bottom:1px solid #99BBE8; 
+	
+            }
+.left_head1 ul{
+	           list-style:none;
+	           display:block;
+	           margin:0 4px 0 0; 
+	           color:gray;
+	           
+              } 
+.left_head1 ul a{
+	              color:gray;
+	              font-family:Tahoma;
+	              font-size:10pt;
+	              margin:2px 3px 0 0;
+                 }              
+.left_head1 ul li{                 
+                  float: right; 
+                  border-top:1px solid #99BBE8;
+                  border-right:1px solid #99BBE8;
+                  border-left:1px solid #99BBE8;
+                  width:88px;
+                  height:28px;
+                  }            
+.left_head2{
+	 
+           }    
+           
+ .left_content
+ {
+     float:left;
+      width:100%;
+      height:auto;
+      background-color:white; 
+ }
+.textbox
+{
+    width:400px;
+    border:1px solid #000000;
+    font-family:Tahoma;
+}       
+      
+
+           
+           
+/*********Register************/
+.register {
+    float:right;
+    width:350px;
+    height:40px;
+}
+.registerField {
+
+    float:right;
+    width:100px;
+
+    direction:rtl;
+    text-align:right;
+    /*font:bold 12px tahoma;*/
+}
+
+.registerValue {
+     float:right;
+    direction:rtl;
+    text-align:right;
+    font: 12px tahoma;
+}
+.registerValue .RegisterText {
+    width:200px;
+    font:12px tahoma;
+    height:22px;
+    background:#eee;
+    border:1px solid #CFCFCF;
+    }
+.registerValue table  {
+    float:right;
+    width:100%;
+}
+    .registerValue table tr {
+          float:right;
+          direction:rtl;
+    }
+.register_title {
+    float:right;
+    direction:rtl;
+    text-align:right;
+    width:100%;
+    font:bold 14px tahoma;
+    height:40px;
+}
+#divUseName{
+float:right;
+width:100%;
+}
+.registerImage {
+    float:right;
+    width:60%;
+    height:50px;
+    margin:30px 0;
+}
+
+  /*for theme 75*/
+  #ContentPlaceHolder1_Panel4 table {
+  width: 1000px !important;
+}     
+  #ContentPlaceHolder1_rdPostPosition tr {
+  display: inline;
+  float:right;
+}    
+    /*for theme 75*/   
+           
+                
+           
+           
+           
+           
+           
+           
+           
+           
+           
+           
+           
+           
+           
+           
+        

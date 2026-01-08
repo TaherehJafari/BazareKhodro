@@ -1,0 +1,125 @@
+﻿.paged2 .form-control {
+    max-width: 100% !important;
+}
+
+.h-20, .off-color, .sp2, .zoominner img {
+    height: auto !important;
+}
+
+.details {
+    height: 28px !important;
+}
+
+.product_titlepr {
+    background: 0 0 !important;
+    padding: 0 10px !important;
+    color: #333 !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+}
+
+.product_details {
+    position: relative;
+}
+
+.product_details {
+    border-radius: 6px;
+}
+
+.prod-box .img-holder img {
+    max-height: 100%;
+}
+
+.img-product {
+    margin: 0 auto;
+}
+
+.product-hide {
+    margin-bottom: 10px;
+}
+
+.sp-file {
+    height: 20px !important;
+}
+
+.product_titlepr {
+    height: 43px;
+}
+
+.product .details {
+    background: unset !important;
+    position: relative;
+    right: 10%;
+}
+
+.block-img-product {
+    height: 215px;
+}
+
+.product_details {
+    position: relative;
+    font-weight: 700;
+    background: #72bf44;
+    width: 100%;
+    padding: 2px 0 !important;
+    color: #fff !important;
+    font-size: 13px !important;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.addicon {
+    background: unset !important
+}
+
+.panel-primary .panel-heading {
+    color: #615d5d !important;
+    background-color: unset !important;
+    border-color: unset !important;
+    border-bottom: solid 1px #ebe4e4 !important;
+}
+
+.panel-primary {
+    border-color: #f2eeee !important;
+}
+
+.panel {
+    box-shadow: 0 0px 0px 0 rgba(0, 0, 0, 0.2), 0 0px 8px 0 rgba(0, 0, 0, 0.18);
+    border-color: #ccc;
+}
+
+.Menutree ul.nav li.current > a .lbl {
+    background-color: #848080 !important;
+}
+
+.listitems .product {
+    padding: 0 5px;
+}
+
+.product-link {
+    box-shadow: 0 0px 0px 0 rgb(0 0 0 / 20%), 0 0px 8px 0 rgb(0 0 0 / 18%);
+    transition: .3s ease-in-out;
+    border-radius: 3px;
+    padding: 0px;
+}
+
+.off-percent.off1 {
+    background: #fd636b;
+    margin-bottom: 2px;
+}
+
+.color-tb {
+    margin-top: 5px;
+}
+
+.icon-white {
+    color: #08436a;
+}
+
+.Menutree ul.nav li.parent a {
+    padding: 5px !important;
+}
+
+.ProducerTag {
+    display: none
+}

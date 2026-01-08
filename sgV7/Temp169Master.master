@@ -1,0 +1,192 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp169Master.master.cs" Inherits="Temp169Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="Image" TagName="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/FavoriteList.ascx" TagPrefix="Image" TagName="FavoriteList" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="Image" TagName="MenuMultipurpose" %>
+
+
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Temp169/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp169/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp169/scripts/date.js")%>' type="text/javascript"></script>
+   
+
+
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="container-fluid noPad">
+            <header>
+                <div class="container-fluid noPad">
+                    <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+                    <div id="header_top" class="container-fluid header_top noPad" runat="server">
+                        <div class="col-md-2 col-sm-3 col-xs-2 col-xs-offset-2 col-md-offset-0 col-sm-offset-1 logo">
+                            <Image:Image runat="server" ID="Image1" PublicId="5" />
+                        </div>
+                        <div class="col-md-3 col-sm-8 col-xs-8 SearchShop-pd">
+                            <div class="col-md-12 col-sm-12 col-xs-12 mt-5 noPad">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+                            </div>
+                        </div>
+                        <ul class="my_header_links col-md-7 col-sm-12 col-xs-12 text-left">
+                            <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                <li id="lblName1" style="color: #fff; display: none">
+                                    <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                    <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                </li>
+
+                                <li style="color: #fff;">
+                                    <asp:Label ID="lblCredit" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                                </li>
+                            </div>
+                            <span class="dropdown" id="divRegister" runat="server">
+                                <button class="dropdown-toggle btn-head" type="button" data-toggle="dropdown">
+                                    ورود / ثبت نام
+                                 <span class="caret"></span>
+                                </button>
+                                <ul class="dropdown-menu text-right" style="min-width: 195px;">
+                                    <li class="last registeric">
+                                        <asp:HyperLink ID="lbllogin" Text="<%$Resources:Resource, login %>" NavigateUrl="login.aspx" runat="server" CssClass="mainlogin">                          
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li class="loginic">
+                                        <span>کاربر جدید هستید؟ </span>
+                                        <asp:HyperLink ID="lblReg" Text="<%$Resources:Resource, register %>" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                                        </asp:HyperLink>
+                                    </li>
+                                </ul>
+                            </span>
+
+                            <div id="Plcresponsepage" runat="server" visible="False" style="display: initial">
+                                <li>
+                                    <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink3" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <a href="formlist.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <a href="formpayment.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                    <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                    </asp:HyperLink>
+
+                                </li>
+                                <li>
+                                    <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                </li>
+                            </div>
+                            <span class="top-basket">
+                                <i class="fas fa-shopping-cart" style="position: relative; top: 3px; left: -4px; color: #00bfd6"></i>
+                                <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                    <span>سبد خرید
+                                            <label style="font-weight: bold; display: inline-block; border-radius: 50%; background: #00bfd6; padding: 1px 8px; color: #fff;">
+                                                <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                            </label>
+                                    </span>
+                                </asp:HyperLink>
+                            </span>
+                        </ul>
+                    </div>
+
+                    
+                    <div class="row bg-black">
+                        <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose" PublicId="2" />
+                    </div>
+                </div>
+            </header>
+
+            <div id="Master" runat="server">
+                <div class="container-fluid noPad fix-h">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+              <footer>
+                  <a href="#" class="col-md-12 col-sm-12 col-xs-12 noPad scrollToTop">
+                      <img src="Themes/Temp169/images/top-img.png" class="img-responsive" />
+                  </a>
+                <div class="col-md-12 col-sm-12 col-xs-12 top-footer">
+                    <Info:Info runat="server" ID="Info1" PublicId="9" />
+                </div>
+                <div class="footer_bottom">
+                    <div class="col-md-12 col-sm-12 col-xs-12 info-footer">
+                        <Info:Info runat="server" ID="Info2" PublicId="2" />
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+    </form>
+     <script>
+        $(document).ready(function () {
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 150) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+        });
+    </script>
+</body>
+</html>

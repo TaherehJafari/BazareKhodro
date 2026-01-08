@@ -1,0 +1,53 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Admin_FormBuilderParentAdd : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["Admin"] == null)
+        {
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            return;
+        }
+
+        if (!IsPostBack)
+        {
+            if (Request.QueryString["Id"] != "")
+            {
+                BindData();
+            }
+        }
+    }
+
+    public void BindData()
+    {
+        DataTable Dt_ProductDetail = FormBuilderFields.SelectRow(Convert.ToInt32(Request.QueryString["Id"]));
+        if (Dt_ProductDetail.Rows.Count > 0)
+        {
+            txtTitle.Text = Function.GetNullString(Dt_ProductDetail.Rows[0]["Label"]);
+        }
+    }
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+
+        DataRow Dr_Save = FormBuilderFields.InsertRow(txtTitle.Text, Function.GetNotNullIntegerValue(Session["Admin"]), DateTime.Now, Function.GetIntegerValue(Request.QueryString["Id"]));
+
+        if (Dr_Save != null)
+        {
+            if (Convert.ToBoolean(Dr_Save[0]))
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            else
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+        } 
+        else
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+    }
+  
+
+}

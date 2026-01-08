@@ -1,0 +1,91 @@
+﻿.ui-dialog.ui-widget.ui-widget-content.ui-corner-all.ui-draggable.ui-resizable {
+    width: 900px !important;
+}
+
+.Advertismentspage {
+    float: right;
+    width: 100%;
+}
+
+.item-table {
+    float: right;
+    height: auto;
+    min-height: 35px;
+    padding-top: 5px;
+    width: 100%;
+}
+
+.undersearch td {
+    padding: 0 !important;
+    color: #333;
+    border: 0;
+}
+
+.dxeEditArea.dxeEditAreaSys, .dxic, .dxeButtonEdit.combodevex, .undersearch, .dxic {
+    outline: 0 none;
+    border-radius: 4px;
+    border: solid 0 !important;
+}
+
+.dx {
+    float: right;
+    width: 30px;
+}
+
+.dxeButtonEditButton, .dxeSpinIncButton, .dxeSpinDecButton, .dxeSpinLargeIncButton, .dxeSpinLargeDecButton {
+    border-radius: 4px;
+    -o-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0;
+    float: right;
+    width: 100%;
+}
+
+.HeadGrid {
+    color: #3c763d;
+    background-color: #dff0d8;
+}
+
+.panel-body .form-group {
+    margin-bottom: 5px;
+}
+
+.panel-heading {
+    padding: 5px 10px;
+}
+
+/*.panel-body .form-group {
+    width: 100%;
+}*/
+
+.panel-body .form-control {
+    width: 70% !important;
+    display: inline-block !important;
+}
+
+.panel-body label {
+    width: 26% !important;
+    display: inline-block !important;
+    text-align: left;
+}
+
+.adv-h4-title {
+    color: #e61928;
+    margin-bottom: 0;
+    text-shadow: 0px 1px 0px #696969;
+}
+
+.AdvertiseListUser-page {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #fff;
+    padding: 20px 9px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}

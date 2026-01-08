@@ -1,0 +1,612 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.IO;
+using System.Linq;
+using System.Net;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using Portal;
+using System.Web.UI.HtmlControls;
+using System.Web.Services;
+using System.Text.RegularExpressions;
+
+public partial class ProductDetailTab : System.Web.UI.Page
+{
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        
+        if (!IsPostBack)
+        {
+
+            if (RouteData.Values.Count > 0)
+            {
+                if (RouteData.Values["ProductId"] != null)
+                {
+                    //if (Session["UserId"] == null)
+                    //    DivAlarm.Visible = false;
+
+                    int ProductId = Convert.ToInt32(RouteData.Values["ProductId"]);
+
+                    txtQuantity.Attributes.Add("readonly", "readonly");
+
+                    DataTable Dt_Product = Portal.Product.Product_SelectOne(ProductId);
+                    OnlineShop_imbUp.Attributes.Add("onclick", string.Format("return upto('{0}','{1}');", txtQuantity.ClientID, 1));
+                    OnlineShop_imbDown.Attributes.Add("onclick", string.Format("return upto('{0}','{1}');", txtQuantity.ClientID, 0));
+
+                    try
+                    {
+
+                        //--------------------------------fileupload------------
+
+                        // string ae = Request.QueryString["Id"];
+                        DataTable Dt_FileUpload = Portal.FileUpload.ProductSelectRow(ProductId);
+                        if (Dt_FileUpload.Rows.Count != 0)
+                        {
+                            LiUpload.Visible = true;
+                            TabUpload.Visible = true;
+                            repFileUpload.DataSource = Dt_FileUpload;
+                            repFileUpload.DataBind();
+                        }
+
+                        //----------------------insert visiteProduct-------------
+                        DataRow Dr_visit = Portal.Product.UpdateVisit(ProductId);
+                        //----------------------productProperty-----------------------------
+
+                        lblsumery.Text = Dt_Product.Rows[0]["Summery"].ToString();
+
+                        if (Dt_Product.Rows[0]["Summery"].ToString().Length <= 160)
+                            Page.MetaDescription = Dt_Product.Rows[0]["Summery"].ToString();
+                        else
+                            Page.MetaDescription = Dt_Product.Rows[0]["Summery"].ToString().Substring(0, 160);
+
+                        Page.Title = Dt_Product.Rows[0]["Title"].ToString();
+
+                        lblMinOrder.Text = Dt_Product.Rows[0]["MinOrder"].ToString();
+                        
+
+                        #region  add Open Graph (Facebook)
+                        HtmlMeta taggraph = new HtmlMeta();
+                        taggraph.Name = "og:title";
+                        taggraph.Content = Dt_Product.Rows[0]["Title"].ToString();
+                        Header.Controls.Add(taggraph);
+
+                        HtmlMeta tag = new HtmlMeta();
+                        tag.Name = "og:description ";
+                        tag.Content = Dt_Product.Rows[0]["Summery"].ToString();
+                        Page.Header.Controls.Add(tag);
+
+                        HtmlMeta tagurl = new HtmlMeta();
+                        tagurl.Name = "og:url";
+                        tagurl.Content = Request.Url.ToString();
+                        Page.Header.Controls.Add(tagurl);
+
+                        HtmlMeta tagtype = new HtmlMeta();
+                        tagtype.Name = "og:type";
+                        tagtype.Content = "product";
+                        Page.Header.Controls.Add(tagtype);
+
+
+                        #region  add twitter
+                        //twitter tag
+                        HtmlMeta twitter = new HtmlMeta();
+                        twitter.Name = "twitter:card";
+                        twitter.Content = "summary";
+                        Page.Header.Controls.Add(tagtype);
+                        #endregion  add Open Graph (Facebook)
+
+
+                        HtmlMeta twittertitle = new HtmlMeta();
+                        twittertitle.Name = "twitter:title";
+                        twittertitle.Content = Dt_Product.Rows[0]["Title"].ToString();
+                        Page.Header.Controls.Add(twittertitle);
+
+
+                        HtmlMeta twitterDes = new HtmlMeta();
+                        twitterDes.Name = "twitter:description";
+                        twitterDes.Content = Dt_Product.Rows[0]["Summery"].ToString();
+                        Page.Header.Controls.Add(twitterDes);
+                        #endregion add twitter
+
+
+                        HtmlLink seoTag = new HtmlLink();
+                        seoTag.Attributes.Add("rel", "canonical");
+                        seoTag.Href = Request.Url.AbsoluteUri;
+                        Header.Controls.Add(seoTag);
+
+
+                        //---------------------price--------------
+                        if (!string.IsNullOrEmpty(Function.GetNullString(Dt_Product.Rows[0]["Price"])))
+                        {
+                            // divPrice.Style.Clear();
+                            divPrice.Attributes["style"] = "visibility: visible";
+                            // divPrice.Visible = true;
+                            lblprice.Text = Function.GetNullString(Dt_Product.Rows[0]["Price"]);
+                            lblPriceUnit.Text = Function.GetNullString(Dt_Product.Rows[0]["PriceName"]);
+                            lblPriceUnitOff.Text = Function.GetNullString(Dt_Product.Rows[0]["PriceName"]);
+                        }
+                        //-----------------------------------------
+
+
+                        string Keyword = ",";
+                        if (Dt_Product.Rows[0]["Keyword"] != "")
+                        {
+                            Keyword = Keyword + Dt_Product.Rows[0]["Keyword"].ToString();
+                            BindKeyword(Dt_Product.Rows[0]["Keyword"].ToString(), ProductId);
+                        }
+                        else
+                            plcKeyword.Visible = false;
+
+                        if (Convert.ToBoolean(Dt_Product.Rows[0]["IsSpecial"]))
+                        {
+                            dvSepecial.Visible = true;
+                        }
+
+                        if (Convert.ToBoolean(Dt_Product.Rows[0]["ComingSoon"]))
+                        {
+                            dvCommingSoon.Visible = true;
+                        }
+                        //  lblvisit.Text = Function.GetNullString(Dr_visit["visit"].ToString());
+                        OnlineShop_LabelProductName.Text = Function.GetNullString(Dt_Product.Rows[0]["Descriptin"]);
+
+
+                        //------------------------detail & detailValue-----------------------
+
+                        ViewState["CategoryId"] = Dt_Product.Rows[0]["CategoryId"];
+                        DataTable dt = Portal.ProductDetail.SelectProductDetailParentResualt(Convert.ToInt32(ViewState["CategoryId"]));
+
+
+                        rpParent.DataSource = dt;
+                        rpParent.DataBind();
+
+
+
+                        //--------------------Gallery--------------------------------------------
+                        DataTable Dt_Galley = Portal.Image.ProductImageSelectRow(ProductId);
+                        if (Dt_Galley.Rows.Count > 0)
+                        {
+
+                            string DefualImage = "";
+                            DataRow[] dr = Dt_Galley.Select("IsShow=true");
+                            if (dr.Count() > 0)
+                                DefualImage = dr[0]["Image"].ToString();
+                            else
+                                DefualImage = Dt_Galley.Rows[0]["Image"].ToString();
+                            zoom_03f.Src = "~/Upload/Image/Large/" + DefualImage;
+                            zoom_03f.Alt = Function.GetNullString(Dt_Product.Rows[0]["Title"]);
+                            zoom_03f.Attributes.Add("data-zoom-image", "../../Upload/Image/large/" + DefualImage);
+                            repGallery.DataSource = Dt_Galley;
+                            repGallery.DataBind();
+
+                            HtmlMeta imgtag = new HtmlMeta();
+                            imgtag.Name = "og:image";
+                            imgtag.Content = Request.Url.GetLeftPart(UriPartial.Authority) + "/Upload/Image/Large/" + DefualImage;
+                            Page.Header.Controls.Add(imgtag);
+
+                            HtmlMeta twittertag = new HtmlMeta();
+                            twittertag.Name = "twitter:image:src";
+                            twittertag.Content = Request.Url.GetLeftPart(UriPartial.Authority) + "/Upload/Image/Large/" + DefualImage;
+                            Page.Header.Controls.Add(twittertag);
+
+                        }
+                        else
+                            divImage.Visible = false;
+
+                        //--------------------------RelatedProduct----------------------------
+                        DataTable dtRelated = Portal.RelatedProduct.SelectOnProduct(ProductId);
+                        if (dtRelated.Rows.Count > 0)
+                        {
+                            divRelated.Visible = true;
+                            repRelatedProduct.DataSource = dtRelated;
+                            repRelatedProduct.DataBind();
+                        }
+                        //--------------------------------basket button-----------------------
+                        if (Convert.ToBoolean(Dt_Product.Rows[0]["IsActiveBuy"]) == true)
+                        {
+                            if (Dt_Product.Rows[0]["ProductCount"].ToString() != "")
+                            {
+                                if (Convert.ToInt32(Dt_Product.Rows[0]["ProductCount"].ToString()) > 0)
+                                {
+                                    OnlineShop_btnAdd.Visible = true;
+                                }
+                                else
+                                {
+                                    //OnlineShop_btnAdd.Enabled = false;
+                                    //OnlineShop_btnAdd.Text = "کالا موجود نیست.";
+                                    //if (!Convert.ToBoolean(dt.Rows[0]["CheckCount"]))
+                                    //{
+                                    if (!Convert.ToBoolean(Dt_Product.Rows[0]["OrderIsActive"]))
+                                        {
+                                            OnlineShop_btnAdd.Text = "کالا موجود نیست";
+                                            OnlineShop_btnAdd.Enabled = false;
+                                            dvOrder.Style.Add("display", "none");
+                                           // DivAlarm.Style.Add("display", "none");
+
+                                            hfOrderType.Value = "1";
+                                        }
+                                        else
+                                        {
+                                            dvOrder.Style.Add("display", "block");
+                                           // DivAlarm.Style.Add("display", "block");
+
+                                            lblPriceOrder.Text = "حداقل مبلغ قابل پرداخت جهت سفارش " + Dt_Product.Rows[0]["PriceOrder"].ToString() + "  است و سفارش شما تا" + Dt_Product.Rows[0]["prepareTime"] + " روز دیگر آماده تحویل است";
+                                            OnlineShop_btnAdd.Text = "سفارش";
+                                            hfOrderType.Value = "2";
+                                        }
+
+                                    //if (Convert.ToBoolean(Dt_Product.Rows[0]["ComingSoon"]))
+                                       DivAlarm.Style.Add("display", "block");
+
+                                        //OnlineShop_btnAdd.Enabled = false;
+                                        //OnlineShop_btnAdd.Text = "کالا موجود نیست";
+                                    //}
+                                    //else
+                                    //    dvOrder.Style.Add("display", "none");
+                                }
+                            }
+                            else
+                                OnlineShop_btnAdd.Visible = true;
+                        } 
+                        else
+                        {
+                            PanelBuy.Visible = false;
+                            OnlineShop_btnAdd.Visible = false;
+                        }
+                        //-------------------------------------------------------------------
+
+
+                        //-------------------------ImpactBuy------------------------------------------
+
+                        rpPImpactBuy.DataSource = Product.Product_ImpactBuy(Convert.ToInt32(ViewState["CategoryId"]), ProductId);
+                        rpPImpactBuy.DataBind();
+
+
+                        //-------------------------ImpactBuy------------------------------------------
+
+
+                        //  ----------------------------comment------------------
+                        if (Function.GetNullString(Dt_Product.Rows[0]["ComentId"]) == "3" || Function.GetNullString(Dt_Product.Rows[0]["ComentId"]) == "2")
+                        {
+                            BibdComment(ProductId);
+                            Licom.Visible = true;
+                            Tabcom.Visible = true;
+                        }
+                        else
+                        {
+                            Licom.Visible = false;
+                            Tabcom.Visible = false;
+
+                        }
+                        CommentType.Value = Dt_Product.Rows[0]["ComentId"].ToString();
+                        DataTable items = Portal.Category.GetParent(Convert.ToInt32(Dt_Product.Rows[0]["CategoryId"]));
+                        rpSiteMap.DataSource = items;
+                        rpSiteMap.DataBind();
+                        HyperLink hfp = (HyperLink)rpSiteMap.Controls[rpSiteMap.Controls.Count - 1].Controls[0].FindControl("hfProduct");
+                        
+                        hfp.Text = Dt_Product.Rows[0]["Title"].ToString();
+                        hfp.NavigateUrl = Page.GetRouteUrl("ProductDetail", new { Name = getText(Dt_Product.Rows[0]["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), ProductId = Dt_Product.Rows[0]["Id"].ToString() });
+
+                        HyperLink hfp1 = (HyperLink)rpSiteMap.Controls[rpSiteMap.Controls.Count - 1].Controls[0].FindControl("hfProduct1");
+                        hfp1.Text = Dt_Product.Rows[0]["Title"].ToString();
+                        hfp1.NavigateUrl = Page.GetRouteUrl("ProductDetail", new { Name = getText(Dt_Product.Rows[0]["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), ProductId = Dt_Product.Rows[0]["Id"].ToString() });
+
+
+                        IEnumerable<string> Key = items.AsEnumerable().Select(r => string.Format("{0}"
+                        , r.Field<string>("Title")));
+                        Page.MetaKeywords = string.Join(",", Key) + Keyword;
+
+                    }
+                    catch { }
+
+                }
+                if (ViewState["ShowopPage"] != null)
+                {
+                    rpShowTopPage.DataSource = ViewState["ShowopPage"];
+                    rpShowTopPage.DataBind();
+
+                }
+            }
+        }
+    }
+
+
+    protected void btnSend_Click(object sender, EventArgs e)
+    {
+
+     
+    }
+
+
+    public void BibdComment(int ProductId)
+    {
+        DataTable Dt_Command = Comment.SelectAll(null, null, new object[] { "NewsId", Convert.ToInt32(ProductId), "IsShow", true });
+        repProductCommand.DataSource = Dt_Command;
+        repProductCommand.DataBind();
+
+    }
+
+    protected void rpParent_ItemDataBound(object sender, RepeaterItemEventArgs e)
+    {
+        if (e.Item.ItemType == ListItemType.Item || e.Item.ItemType == ListItemType.AlternatingItem)
+        {
+
+            DataTable dt = Portal.ProductDetail.SelectProductDetailResultClient(Convert.ToInt32(ViewState["CategoryId"]), Convert.ToInt32(DataBinder.Eval(e.Item.DataItem, "Id")), Function.GetIntegerValue(RouteData.Values["ProductId"]));
+
+            Repeater rp = (Repeater)e.Item.FindControl("rpPChield");
+
+            rp.DataSource = dt;
+            rp.DataBind();
+        }
+    }
+
+
+    protected void rpPChield_ItemDataBound(object sender, RepeaterItemEventArgs e)
+    {
+        if (e.Item.ItemType == ListItemType.Item || e.Item.ItemType == ListItemType.AlternatingItem)
+        {
+
+            string value = "";
+            switch (Convert.ToInt16(DataBinder.Eval(e.Item.DataItem, "Type")))
+            {
+                case 1:
+                    Label txtValue = (Label)e.Item.FindControl("lblValue");
+                    txtValue.Visible = true;
+
+                    value = txtValue.Text;
+                    break;
+
+                case 2:
+                    System.Web.UI.WebControls.Image img = (System.Web.UI.WebControls.Image)e.Item.FindControl("imgValue");
+                    img.Visible = true;
+                    if (DataBinder.Eval(e.Item.DataItem, "ChbValue").ToString() != "")
+                        value = "دارد";
+                    else
+                        value = "ندارد";
+                    break;
+                case 3:
+                    Repeater rep = (Repeater)e.Item.FindControl("rpValue");
+
+                    DataTable dt = Portal.ProductDetail.DetailValuesClient_SelectAll(Convert.ToInt32(DataBinder.Eval(e.Item.DataItem, "Id")), Function.GetIntegerValue(RouteData.Values["ProductId"]));
+                    rep.DataSource = dt;
+                    rep.DataBind();
+
+                    if (Convert.ToBoolean(DataBinder.Eval(e.Item.DataItem, "ShowTopPage")))
+                    {
+                        IEnumerable<string> Key = dt.AsEnumerable().Select(r => string.Format("{0}"
+                     , r.Field<string>("ValueName")));
+
+                        value = string.Join(",", Key);
+                    }
+                    break;
+
+            }
+
+
+
+            if (Convert.ToBoolean(DataBinder.Eval(e.Item.DataItem, "ShowTopPage")))
+            {
+                if (ViewState["ShowopPage"] == null)
+                {
+                    DataTable dtshowtoppage = new DataTable();
+                    dtshowtoppage.Columns.Add("Title");
+                    dtshowtoppage.Columns.Add("Value");
+                    dtshowtoppage.Rows.Add(DataBinder.Eval(e.Item.DataItem, "Title").ToString(), value);
+                    ViewState["ShowopPage"] = dtshowtoppage;
+
+                }
+                else
+                {
+                    ((DataTable)ViewState["ShowopPage"]).Rows.Add(DataBinder.Eval(e.Item.DataItem, "Title").ToString(), value);
+                }
+            }
+
+        }
+    }
+
+
+    protected void OnlineShop_btnAdd_Click(object sender, EventArgs e)
+    {
+
+        if (Session["UserId"] != null)
+        {
+            string selectedValue = "";
+            foreach (RepeaterItem item in rpPImpactBuy.Items)
+            {
+                if (item.ItemType == ListItemType.Item || item.ItemType == ListItemType.AlternatingItem)
+                {
+                    var checkBox = (RadioButtonList)item.FindControl("rpValue");
+
+                    foreach (ListItem value in checkBox.Items)
+                    {
+                        if (value.Selected)
+                            selectedValue = selectedValue + "<i><Id>" + value.Value + "</Id></i>";
+                    }
+                }
+            }
+
+            //short OrderIsActive = 1;
+            //if (lblPriceOrder.Text != "")
+            //    OrderIsActive = 2;
+
+            if (hfOrderType.Value == "2")
+            {
+                if (!string.IsNullOrEmpty(lblMinOrder.Text))
+                    if (Convert.ToInt32(lblMinOrder.Text) > Convert.ToInt32(txtQuantity.Text))
+                    {
+                        lblMinOrdermsg.Style.Add("display", "block");
+                        lblMinOrdermsg.Style.Add("color", "red");
+                        lblMinOrdermsg.Text = "کاربر گرامی حداقل تعداد سفارش برای این کالا " + lblMinOrder.Text + "است"; return;
+                    }
+                    else
+                        lblMinOrdermsg.Style.Add("display", "none");
+            }
+
+            DataRow Dr_Save = TempOrder.InsertRow(Convert.ToInt32(Session["UserId"]), Convert.ToInt32(RouteData.Values["ProductId"]), Convert.ToInt32(txtQuantity.Text), selectedValue == "" ? null : "<r>" + selectedValue + "</r>",Convert.ToInt16(hfOrderType.Value));
+
+            if (Dr_Save != null)
+            {
+                if (Convert.ToBoolean(Dr_Save[0]))
+                {
+                    Response.Redirect("~/ProductOrder.aspx");
+                }
+                else
+                {
+                    lblError.Visible = false;
+                    lblError.Text = Dr_Save[1].ToString();
+                }
+            }
+            else
+            {
+                lblError.Visible = false;
+                lblError.Text = Dr_Save[1].ToString();
+
+            }
+        }
+        else
+            Response.Redirect("~/Login.aspx");
+
+    }
+
+    protected void linkfileName_Click(object sender, EventArgs e)
+    {
+        try
+        {
+            Button btn = (Button)sender;
+            string strURL = btn.CommandArgument;
+            string _exeption = Path.GetExtension(strURL);
+            string fileName = btn.CommandName;
+            // string strURL = hfImagename.Value;
+            WebClient req = new WebClient();
+            HttpResponse response = HttpContext.Current.Response;
+            response.Clear();
+            response.ClearContent();
+            response.ClearHeaders();
+            response.Buffer = true;
+            //  response.AddHeader("Content-Disposition", "attachment;filename=\"" + Server.MapPath(strURL) + "\"");
+            response.AddHeader("Content-Disposition", "attachment;filename=" + fileName + _exeption + ";");
+            byte[] data = req.DownloadData(Server.MapPath(@"~\Upload\FileUpload\\" + strURL));
+            response.BinaryWrite(data);
+            response.End();
+        }
+        catch (Exception ex)
+        {
+        }
+    }
+
+
+
+    public string getText(string html)
+    {
+        Regex r = new Regex(@"[\?\!\:\؟\;\,\،\-\.\\\/\)\(\@\~\|\^\*\&\%\#]", RegexOptions.IgnoreCase); return r.Replace(html, " ");
+    }
+
+    public void BindKeyword(string Value, int Id)
+    {
+
+
+        string[] items = Value.Split(',', '،');
+        for (int i = 0; i < items.Length; i++)
+        {
+            HyperLink hf = new HyperLink();
+            hf.NavigateUrl = HttpUtility.UrlDecode(GetRouteUrl("ProductDetail", new { ProductId = Id, Name = items[i].ToString().TrimEnd(' ').TrimStart(' ').Replace(' ', '-') }));
+            hf.Text = items[i];
+            lblKeyword.Controls.Add(hf);
+            LiteralControl lt = new LiteralControl();
+            if (i != items.Length - 1)
+                lt.Text = " ، ";
+            lblKeyword.Controls.Add(lt);
+        }
+
+    }
+
+    #region splitMoney
+    /// <summary>
+    /// جدا کردن سه رقمی قیمت
+    /// </summary>
+    /// <param name="Money"></param>
+    /// <returns></returns>
+    public static string SplitMoney(string Money)
+    {
+        string Value = "";
+        while (Money.Length > 3)
+        {
+            Value = Money.Substring(Money.Length - 3, 3) + Value;
+            Value = ',' + Value;
+
+            Money = Money.Substring(0, Money.Length - 3);
+        }
+        if (Money.Length != 0)
+            Value = Money + Value;
+        return Value;
+
+    }
+    #endregion splitMoney
+    protected void rpPImpactBuy_ItemDataBound(object sender, RepeaterItemEventArgs e)
+    {
+        if (e.Item.ItemType == ListItemType.Item || e.Item.ItemType == ListItemType.AlternatingItem)
+        {
+            RadioButtonList rd = (RadioButtonList)e.Item.FindControl("rpValue");
+            DataTable dt = Portal.ProductDetail.DetailValuesClient_SelectAll(Convert.ToInt32(DataBinder.Eval(e.Item.DataItem, "Id")), Function.GetIntegerValue(RouteData.Values["ProductId"]));
+            rd.DataSource = dt;
+            rd.DataBind();
+
+            DataRow[] dr = dt.Select(" price is null ");
+
+            rd.SelectedValue = dr[0]["Id"].ToString();
+            if (ViewState["Idvalue"] == null)
+                ViewState["Idvalue"] = "<i><Id>" + dr[0]["Id"].ToString() + "</Id></i>";
+            else
+                ViewState["Idvalue"] = ViewState["Idvalue"] + "<i><Id>" + dr[0]["Id"].ToString() + "</Id></i>";
+        }
+
+        if (e.Item.ItemType == ListItemType.Footer)
+        {
+
+            DataTable dt = Product.ProductCheck(ViewState["Idvalue"] != null ? "<r>" + ViewState["Idvalue"].ToString() + "</r>" : null, 1, Convert.ToInt32(RouteData.Values["ProductId"]));
+            lblprice.Text = SplitMoney(dt.Rows[0]["Price"].ToString());
+
+            if (dt.Rows[0]["PriceOff"].ToString() != "" && dt.Rows[0]["Price"].ToString() != "0")
+            {
+
+                if (dt.Rows[0]["PriceOff"].ToString() != "0")
+                {
+                    lblprice.Style.Add("text-decoration", "line-through");
+                    lblprice.Style.Add("color", "#333");
+                    lblOff.Text = SplitMoney((Convert.ToInt64(dt.Rows[0]["Price"].ToString()) - Convert.ToInt64(dt.Rows[0]["PriceOff"].ToString())).ToString());
+                    divoff.Style.Add("display", "block");
+                }
+            }
+            else
+                PlcPrice.Visible = false;
+
+            if (!Convert.ToBoolean(dt.Rows[0]["CheckCount"]))
+            {
+                 if (!Convert.ToBoolean(dt.Rows[0]["OrderIsActive"])) {
+                    OnlineShop_btnAdd.Enabled = false;
+                    OnlineShop_btnAdd.Text = "کالا موجود نیست";
+                    dvOrder.Style.Add("display", "none");
+                    hfOrderType.Value = "1";
+                }
+                else {
+                    dvOrder.Style.Add("display", "block");
+                    lblPriceOrder.Text = "حداقل مبلغ قابل پرداخت جهت سفارش " + dt.Rows[0]["PriceOrder"].ToString() + "  است و سفارش شما تا" + dt.Rows[0]["prepareTime"] + " روز دیگر آماده تحویل است";
+                    OnlineShop_btnAdd.Text = "سفارش";
+                    hfOrderType.Value = "2";
+                }
+                //OnlineShop_btnAdd.Enabled = false;
+                //OnlineShop_btnAdd.Text = "کالا موجود نیست";
+            }
+            else
+                dvOrder.Style.Add("display", "none");
+
+        }
+    }
+    //protected void btnGetAlarmProduct_Click(object sender, EventArgs e)
+    //{
+    //    btnGetAlarmProduct.Attributes.Add("class", "AlarmProduct");
+    //    btnGetAlarmProduct.Enabled = false;
+    //    Product.InsertProductAvailableInfo(Convert.ToInt32(RouteData.Values["ProductId"]) , Convert.ToInt32(Session["UserId"]));
+    //}
+}

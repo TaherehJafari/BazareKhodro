@@ -1,0 +1,89 @@
+﻿/*//عکس های منو*/
+#navbar-menu .icon-menu {
+    width: 35px;
+}
+
+@media(max-width:992px) {
+    .col-menu ul {
+        text-align: justify;
+    }
+}
+
+/*خط زیر منو با ایستادن روی ان*/
+.menu1 li a span::after {
+    background-color: black;
+    content: "";
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: 0;
+    transition: width 0.35s ease 0s;
+    position: absolute;
+}
+
+li a span:hover::after {
+    width: 100%;
+}
+
+.closemenu {
+    display: none;
+}
+
+@media(max-width:992px) {
+    .closemenu {
+        display: block
+    }
+}
+
+#navbar-menu nav.navbar.bootsnav.navbar-mobile ul.nav > li > a {
+    padding: 17px !important;
+    padding-top: 17px;
+    padding-bottom: 17px;
+    border-bottom: none !important;
+    border-bottom: none !important;
+    padding-top: 12px !important;
+    padding-bottom: 30px !important;
+    list-style: none !important;
+    text-align: justify;
+}
+
+nav.navbar.bootsnav .navbar-nav > li > a {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.dropdown {
+    list-style: none;
+}
+
+#navbar-menu nav.navbar.bootsnav {
+    background-color: unset !important;
+}
+
+.titr-pg {
+    color: black !important;
+}
+
+
+.title-ListGallery {
+    text-shadow: unset !important;
+    background: unset !important;
+    border-bottom: solid 2px black;
+}
+
+.title-Menu {
+    background: unset !important;
+    height: 40px;
+    margin-bottom: 6px;
+    color: #3e3e3e;
+}
+
+.Menu-pg {
+    min-height: 500px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: none !important;
+    padding: 10px;
+    border: none !important;
+}

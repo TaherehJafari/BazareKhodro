@@ -1,0 +1,148 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Shop.master.cs" Inherits="Shop" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+     <link href="Themes/Shop/css/StyleSheet.css" rel="stylesheet" />
+    <script src='<%= ResolveUrl("~/Themes/Shop/js/jquery.min.js")%>'  type="text/javascript"></script>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <%--<div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>--%>
+
+            <div id="master">
+        <div id="header">
+             <div id="header_top">
+                 <ul class="my_header_links">
+                            <li class="first">
+                                <a href="help.aspx" title="راهنمای خرید">
+                                <img height="20" style="margin:2px 0 0 0" src="images/help-128.png" alt="راهنمای خرید">
+                                راهنمای خرید</a>
+                            </li>
+
+                            <li>                      
+                             <a title="سبد خرید" href="ProductOrder.aspx">
+                                <img height="20" style="margin:2px 0 0 0" src="images/shop_cart.png" alt="سبد خرید">
+                                  <span>
+                                     <label style=" font-weight:bold;">            
+                                        <span id="lblCountAll">1</span> 
+                                     </label>
+                                   سبـدخریـد
+                              </span>
+                              </a>   
+                            </li>
+
+                            
+                              <div id="advertisingGuest">
+
+                              <li class="first">
+                                 
+                                <a href="get_followcode.aspx" title="پیگیری سفارش خرید">
+                                <img width="25" height="25" style="margin:-3px 0 0" src="images/Bar_Code_Reader-128.png" alt="پیگیری سفارش خرید">
+                                پیگیری سفارش خرید
+                                </a>
+                            </li>
+
+                             <li>
+                              <a href="register.aspx" title="ثبت نام" class="top-link-checkout">
+                               <img src="images/register1.png" alt="ثبت نام">عضویت
+                              </a>
+                             </li>
+
+                            <li class=" last">
+                             <a href="login.aspx" title="ورود">
+                              <img height="20" style="margin:2px 0 0 0" src="images/login1.png" alt="ورود">ورود
+                             </a>
+                            </li>
+
+                        </div>
+
+              
+                        
+                        </ul>
+             </div>
+
+             <div id="banner"></div>
+
+             <div id="header_bottom">
+                      <div class="search">                         
+                             <div class="sright"></div>
+                             <span class="searchin">
+                                <span class="searchintext"> همه گروه ها </span>
+                                <span class="searchinarrow"></span>
+                                 <select id="ddrMainCategory" name="ddrMainCategory">
+	<option value="All"> همه گروه ها </option>
+	<option value="Mobile-Phone"> گوشی موبایل </option>
+	<option value="Tablet"> تبلت </option>
+	<option value="Notebook-Netbook-Ultrabook">لپ&zwnj;تاپ</option>
+	<option value="All-in-PC"> کامپیوترهای All-in-One</option>
+	<option value="Network"> تجهیزات شبکه و ارتباطات </option>
+	<option value="Data-Storage"> تجهیزات ذخیره سازی اطلاعات </option>
+	<option value="Monitor"> نمایشگر (مانیتور) </option>
+	<option value="Speaker"> اسپیکر (بلندگو) </option>
+	<option value="Mouse">ماوس (موشواره) </option>
+	<option value="Keyboard">کیبورد (صفحه کلید) </option>
+	<option value="Headphone-Headset-Microphone"> هدفون، هدست، میکروفون </option>
+	<option value="Printer"> پرینتر </option>
+	<option value="Scanner"> اسکنر </option>
+	<option value="Telephone"> تلفن</option>
+	<option value="Calculator"> ماشین حساب </option>
+	<option value="Data-Video-Projector">دیتا-ویدیو پروژکتور </option>
+	<option value="Digital-Camera"> دوربین عکاسی </option>
+	<option value="Camcorder"> دوربین فیلم برداری </option>
+	<option value="TV"> تلویزیون </option>
+	<option value="Home-Theatre"> سینمای خانگی </option>
+	<option value="Game-Console"> کنسول بازی </option>
+	<option value="Portable-Music-Video-Player"> پخش کننده موسیقی و ویدئوی پرتابل</option>
+	<option value="Lighting-Tools"> تجهیزات آتلیه و نورپردازی </option>
+	<option value="Telephone-Accessories">لوازم جانبی تلفن</option>
+
+</select>
+                             </span>
+                                <asp:TextBox runat="server" ID="SearchBox" onblur="if(this.value=='') $(this).val('جستجوی مدل یا گروه کالا ...').css('color', '');" onfocus="if(this.value=='جستجوی مدل یا گروه کالا ...') $(this).val('').css('color', '#3c3c3c');" onkeypress="if(event.keyCode==13) return mykeypress(event)" onkeyup="lookUp();" value="جستجوی مدل یا گروه کالا ..." autocomplete="off" style="width: 439px;" ></asp:TextBox>
+<%--                            <input type="text" onblur="if(this.value=='') $(this).val('جستجوی مدل یا گروه کالا ...').css('color', '');" onfocus="if(this.value=='جستجوی مدل یا گروه کالا ...') $(this).val('').css('color', '#3c3c3c');" onkeypress="if(event.keyCode==13) return mykeypress(event)" onkeyup="lookUp();" value="جستجوی مدل یا گروه کالا ..." autocomplete="off" id="SearchBox" style="width: 439px;"> --%>
+                            
+                           <span id="btnSearch"></span>
+                      </div>
+             </div>
+
+         </div>
+
+        <div id="main">
+            <div id="main_right"></div>
+
+            <div id="main_center">
+                <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+               </asp:ContentPlaceHolder>
+            </div>
+
+            <div id="main_left"></div>
+        </div>
+    </div>
+        <div id="footer_up">
+          <div class="footer_up">
+            <div id="footer_up_right"></div>
+
+            <div id="footer_up_center">
+
+            </div>
+
+            <div id="footer_up_left"></div>
+
+            <div id="footer_up_bottom">برخی مشتریان ما</div>
+          </div>
+        </div>
+
+           <div id="footer"></div>
+    </form>
+</body>
+</html>

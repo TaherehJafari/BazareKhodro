@@ -1,0 +1,69 @@
+@font-face {
+    font-family: "Yekan";
+    src: url(../fonts/BYekan.eot);
+    src: url(../fonts/BYekan.eot?#iefix) format("embedded-opentype"), url(../fonts/BYekan.woff) format("woff"), url(../fonts/BYekan.ttf) format("truetype"), url(../fonts/BYekan.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "dorit";
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot);
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot?#iefix) format("embedded-opentype"),url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "BTitr";
+    src: url(../fonts/BTitrBold.eot);
+    src: url(../fonts/BTitrBold.eot?#iefix) format("embedded-opentype"), url(../fonts/BTitrBold.woff) format("woff"), url(../fonts/BTitrBold.ttf) format("truetype"), url(../fonts/BTitrBold.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+
+
+body {
+
+  color: #333333;
+  font: 13px "Yekan",lucida,helvetica,arial,sans-serif;
+  height: 100%;
+  margin: 0;
+  min-height: 650px;
+  padding: 0;
+  text-align: center;
+  width: 100%;
+  background-attachment:fixed;
+  background-size:100%;
+}
+.precentdiv {
+  float: right;
+  width: 100%;
+  margin-top: 7px;
+  margin-bottom: 7px;
+}
+
+.precentbtn {
+float:right;
+margin-top:10px;
+}
+.footer-data {
+  margin-top: 5px;
+
+}
+.footer-data > div {
+
+  background-color:rgba(0,0,0,0) !important;
+  padding:0 5px;
+  width:98% !important;
+}
+
+#grdReagents {
+color:#3d3d3d !important;
+}
+.footer-data span {
+  font-family: yekan;
+  font-size: 12px;
+}
+/*pagesettings end*/

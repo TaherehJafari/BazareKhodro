@@ -1,0 +1,345 @@
+﻿using System;
+using System.Web.UI;
+using System.Data;
+using Portal;
+using System.Configuration;
+using System.Text;
+using System.Web;
+using System.Text.RegularExpressions;
+
+public partial class Admin_BoxSettings : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+
+        if (Session["Admin"] == null)
+        {
+
+
+            StringBuilder sb = new StringBuilder();
+            sb.Append("<script language='javascript'>window.parent.location='Login.aspx'</script>");
+            if (!Page.ClientScript.IsClientScriptBlockRegistered(Page.GetType(), "redirect"))
+                ClientScript.RegisterClientScriptBlock(Page.GetType(), "redirect", sb.ToString());
+            return;
+        }
+        if (!IsPostBack)
+        {
+         //   bindModule();
+            if (Request.QueryString["Id"] != "")
+                BindData();
+
+            TypeModule.Style.Add("display", "none");
+                  BindCombo();    
+        }  
+        BindTree();
+        BindTreeUser();
+
+    }
+
+    public void BindCombo()
+    {
+        drpEmail.DataSource = SettingsPost.SelectRow(2);
+        drpEmail.DataTextField = "UserName";
+        drpEmail.DataValueField = "Id";
+        drpEmail.DataBind();
+    
+    }
+
+
+    public void BindTree()
+    {
+        if (rdTypeModule.SelectedValue == "1" || Request.QueryString["TypeBox"] == "1")
+        {
+            int? Id = null;
+            if (Request.QueryString["Id"] != "")
+                Id = Convert.ToInt32(Request.QueryString["Id"]);
+
+            treeList.DataSource = Send.SelectTable(Convert.ToInt32(rdTypeBox.SelectedValue), null);
+            treeList.DataBind();
+            PlcCustom.Style.Add("display", "Inline");
+            if (Id != null)
+                SelectCheck(treeList.Nodes);
+
+        }
+    }
+
+    public void BindTreeUser()
+    {
+        if (rdUser.SelectedValue == "2")
+        {
+
+
+            trUser.DataSource = Newsletter.SelectAll(null, null, new object[] { });
+            trUser.DataBind();
+            plcUser.Style.Add("display", "Inline");
+       
+
+        }
+    }
+    public void SelectCheck(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes)
+    {
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+
+            //  CheckBox chk1 = treeList.FindDataCellTemplateControl(item.Key, null, "ChbCheck") as CheckBox;
+
+            if (Convert.ToBoolean(item.GetValue("Check").ToString()) == true)
+            {
+                item.Selected = true;
+            }
+
+            if (item.HasChildren)
+            {
+
+                SelectCheck(item.ChildNodes);
+
+            }
+
+        }
+    }
+
+  //  public void bindModule()
+  //  {
+
+      
+
+
+
+  //string TypeId=rdTypeBox.SelectedValue;
+  //if (Request.QueryString["Id"] != "")
+  //    TypeId = Request.QueryString["TypeBox"];
+  //DataTable dtTypeModule = Portal.TbPublic.SelectAll(null, null, new object[] { "Keyword", "TypeModule", "MasterName", ConfigurationManager.AppSettings["Master"].ToString(), "AllValue1", TypeId });
+  //      if (dtTypeModule.Rows.Count > 0)
+  //      {
+  //          rdTypeModule.DataSource = dtTypeModule;
+  //          rdTypeModule.DataTextField = "Name";
+  //          rdTypeModule.DataValueField = "Value";
+  //          rdTypeModule.DataBind();
+  //      }
+  //      else
+  //          TypeModule.Visible = false;
+
+
+  //      if (rdTypeModule.SelectedValue != "")
+  //      {
+  //          if (rdTypeModule.SelectedValue == "1")
+  //              PlcCustom.Style.Add("display", "Inline");
+
+  //          else
+  //          {
+  //              CountModule.Visible = true;
+  //          }
+
+  //      }
+
+  //  }
+
+
+
+
+    public void BindData()
+    {
+        DataTable Dt_BoxSettings = BoxSettings.SelectRow(Convert.ToInt32(Request.QueryString["Id"]));
+        if (Dt_BoxSettings.Rows.Count > 0)
+        {
+            txtTitle.Text = Function.GetNullString(Dt_BoxSettings.Rows[0]["Title"]);
+            rdTypeModule.SelectedValue = Function.GetNullString(Dt_BoxSettings.Rows[0]["TypeModule"]);
+          rdTypeBox.SelectedValue = Function.GetNullString(Dt_BoxSettings.Rows[0]["TypeBox"]);
+    txtCountModule.Text = Function.GetNullString(Dt_BoxSettings.Rows[0]["CountModule"]);
+         
+     
+        }
+
+
+   
+       
+    }
+
+
+
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        //string name = hfImagename.Value;
+
+
+        //DataRow Dr_Save = BoxSettings.InsertRow(txtTitle.Text, Function.GetInteger16Value(rdTypeBox.SelectedValue),Function.GetInteger16Value(Request.QueryString["PlaceId"]), null,Function.GetInteger16Value( rdTypeModule.SelectedValue), Function.GetNullString(name),Function.GetInteger16Value(rdDisplayId.SelectedValue),Function.GetInteger16Value(txtCountModule.Text), new object[] { "Id", Function.GetIntegerValue(Request.QueryString["Id"]) });
+
+        //if (Dr_Save != null)
+        //{
+        //    if (Convert.ToBoolean(Dr_Save[0]))
+        //    {
+       
+        //        ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+        //    }
+
+        //    else
+        //        ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+        //}
+        //else
+        //    ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+    }
+
+
+    protected void rdTypeModule_SelectedIndexChanged(object sender, EventArgs e)
+    {
+      
+        if (rdTypeModule.SelectedValue == "1")
+        {
+           PlcCustom.Style.Add("display", "Inline");
+            CountModule.Visible = false;
+        }
+        else
+        {   
+            PlcCustom.Style.Add("display", "none");
+            CountModule.Visible = true;
+   }
+    }
+    protected void rdTypeBox_SelectedIndexChanged(object sender, EventArgs e)
+    {
+
+        TypeModule.Style.Add("display", "Inline");
+        DataTable dtTypeModule = Portal.TbPublic.SelectAllValue(null, null, new object[] { "Keyword", "TypeModule", "AllValue1", rdTypeBox.SelectedValue });
+        if (dtTypeModule.Rows.Count > 0)
+        {
+            rdTypeModule.DataSource = dtTypeModule;
+            rdTypeModule.DataTextField = "Name";
+            rdTypeModule.DataValueField = "Value";
+            rdTypeModule.DataBind();
+            TypeModule.Visible = true;
+            PlcCustom.Style.Add("display", "none");
+            CountModule.Visible = false;
+        }
+        else
+            TypeModule.Visible = false;
+
+
+    }
+
+    public StringBuilder Selecttext(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes, StringBuilder text)
+    {
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+            if (item.HasChildren)
+            {
+
+                text = Selecttext(item.ChildNodes, text);
+
+            }
+            else
+                if (item.Selected)
+                {
+                    text.Append(item["Descroption"] + "</br>");
+
+                }
+
+
+        }
+        return text;
+    }
+
+
+    public StringBuilder SelectNews(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes, StringBuilder text, int i)
+    {
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+            if (item.HasChildren)
+            {
+
+                text = SelectNews(item.ChildNodes, text,i);
+
+            }
+            else
+                if (item.Selected)
+                {
+                    i+=1;
+                    text.Append("<tr style='background-color:" + (i % 2 == 0 ? "#B5D8F8" : "#0589C7") + ";'>");
+                    text.Append("<td style='direction:rtl;' rowspan='1' colspan='1' >");
+
+                    text.Append("<font size='2' face='tahoma'>");
+
+                    text.Append("<a href='" + HttpUtility.UrlDecode(GetRouteUrl("News", new { Title = getText(item["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), Id =item.Key })) + "' target='_blank' style='color:" + (i % 2 == 0 ? "#000000" : "#FFFFFF") + ";text-decoration:none;' shape='rect' rel='nofollow' >" + item["Title"] + "</a>");
+                    text.Append("</font></td><tr>");
+                
+
+                }
+
+
+        }
+        return text;
+    }
+
+
+    protected void btnshow_Click(object sender, EventArgs e)
+    {
+         StringBuilder table = new StringBuilder();
+       
+           
+        if (rdTypeModule.SelectedValue == "2")
+        {    
+        
+            DataTable dt = Send.SelectTable(Convert.ToInt32(rdTypeBox.SelectedValue),Function.GetIntegerValue(txtCountModule.Text));
+            if (dt.Rows.Count > 0)
+            {  
+                table.Append("<table width='100%' cellspacing='0' cellpadding='5' align='center'>");
+                table.Append("<tbody>");
+       
+                for (int i = 0; i < dt.Rows.Count; i++)
+			{
+                table.Append("<tr style='background-color:" + (i % 2 == 0 ? "#B5D8F8" : "#0589C7") + ";'>");
+                table.Append("<td style='direction:rtl;' rowspan='1' colspan='1' >");
+                 table.Append("<font size='2' face='tahoma'>");
+                 table.Append("<a href='" + HttpUtility.UrlDecode(GetRouteUrl("News", new { Title = getText(dt.Rows[i]["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), Id = dt.Rows[i]["Id"] })) + "' target='_blank' style='color:" + (i % 2 == 0 ? "#000000" : "#FFFFFF") + ";text-decoration:none;' shape='rect' rel='nofollow' >" + dt.Rows[i]["Title"] + "</a>");
+                 table.Append("</font></td><tr>");
+			}
+              table.Append("</tbody></table>");
+        table.Append("</P>");
+       
+            }
+
+        
+        }
+        if (rdTypeModule.SelectedValue == "1")
+        {
+            if (rdTypeBox.SelectedValue == "5")
+            {
+                table.Append("<table width='100%' cellspacing='0' cellpadding='5' align='center'>");
+                table.Append("<tbody>");
+                SelectNews(treeList.Nodes, table, 0);
+                table.Append("</tbody></table>");
+                table.Append("</P>");
+            }
+            if (rdTypeBox.SelectedValue == "1")
+            {
+                Selecttext(treeList.Nodes, table);
+                table.Append("</P>");
+            }
+        }
+   
+
+        txtDescription.Html =txtDescription.Html+ table.ToString();
+
+        plctext.Style.Add("display", "Inline");
+        pnlUser.Style.Add("display", "Inline");
+    }
+        public string getText(string html)
+    {
+        Regex r = new Regex(@"[\?\!\:\؟\;\,\،\-\.\\\/\)\(\@\~\|\^\*\&\%\#]", RegexOptions.IgnoreCase); return r.Replace(html, " ");
+    }
+    protected void rdUser_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        if (rdUser.SelectedValue == "2")
+        { 
+       plcUser.Style.Add("display", "Inline");
+        }
+        else
+            plcUser.Style.Add("display", "none");
+
+    }
+}

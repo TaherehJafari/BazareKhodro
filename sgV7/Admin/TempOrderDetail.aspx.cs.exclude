@@ -1,0 +1,49 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Admin_TempOrderDetail : System.Web.UI.Page
+{
+    public bool ChecKUser()
+    {
+        if (Session["Admin"] == null)
+        {
+            Response.Redirect("Login.aspx", false);
+            return false;
+        }
+        else
+            return true;
+    }
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        ScriptManager sm = ScriptManager.GetCurrent(this.Page);
+
+        if (!ChecKUser())
+            return;
+        if (!IsPostBack)
+        {
+            Bindgrid(false);
+        }
+    }
+
+
+
+    public void Bindgrid(bool Paging = true)
+    {
+        DataTable dtOrder = new DataTable();
+
+
+        dtOrder = TempOrder.SelectRow(Convert.ToInt32(Session["UserId"].ToString()));
+        grdOrderDetail.DataSource = dtOrder;
+        grdOrderDetail.DataBind();
+
+    }
+
+
+
+}

@@ -1,0 +1,322 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp139Master.master.cs" Inherits="Temp139Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/MenuMultiColum.ascx" TagPrefix="Image" TagName="MenuMultiColum" %>
+<%@ Register Src="~/Module/Statistics.ascx" TagPrefix="Image" TagName="Statistics" %>
+
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Temp139/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp139/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp139/scripts/date.js")%>' type="text/javascript"></script>
+    <%--<script src='<%# ResolveUrl("~/Themes/Public/scripts-main/persian-date-0.1.8.min.js")%>' type="text/javascript"></script>--%>
+    <script src='<%# ResolveUrl("~/Themes/Temp139/scripts/livicons-1.3.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp139/scripts/raphael.js")%>' type="text/javascript"></script>
+
+
+    <script>
+
+
+        $(document).ready(function () {
+            function datetim() {
+                var now = $(".thistime").text();
+
+                var hours = now.substring(0, 2);
+                //alert(hours);
+                // var tm = " AM";
+
+                //if (hours == 12) { tm = " PM"; }
+
+                //if (hours < 12) { tm = " AM"; }
+
+                //if (hours > 12) { hours = hours - 12; tm = " عصر"; }
+
+                //if (hours == 0) { tm = " صبح"; hours = 12; }
+
+                var minutes = now.substring(3, 5);
+
+                var seconds = now.substring(6, 8);
+                seconds++;
+                if (seconds >= 60) {
+                    minutes++;
+                    if (minutes <= 9)
+                        minutes = "0" + minutes;
+                    seconds = "00";
+                }
+                else
+                    if (seconds <= 9)
+                        seconds = "0" + seconds;
+                var timeValue = hours + ":" + minutes + ":" + seconds;
+                //timeValue =  minutes;
+                //timeValue +=  seconds;
+
+                $(".thistime").text(timeValue);
+
+                if (minutes >= 59)
+                { date(); }
+                else
+                    setTimeout(datetim, 1000);
+
+
+            }
+            function date() {
+                $.ajax({
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    url: "/WebService/date.asmx/datetime",
+                    data: "{}",
+                    dataType: "json",
+                    success: function (data) {
+                        var myArr = JSON.parse(data.d);
+                        // alert(myArr[0].time);
+                        $(".thistime").text(myArr[0].time);
+                        $(".thisDate").text(myArr[0].date);
+
+                        datetim();
+                        // setTimeout(date, 500);
+
+                    },
+                    error: function (result) {
+                        //  alert("Error");
+                    }
+                });
+            }
+            date();
+
+        });
+    </script>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="container-fluid noPad">
+            <header>
+                <div class="container-fluid noPad">
+                    <div id="header_top" runat="server">
+                        <ul class="my_header_links col-md-12 col-sm-12 col-xs-12">
+                            <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                <li id="lblName1" style="color: #fff; display: none">
+                                    <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                    <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                </li>
+                                <li style="background-color: #cdcdcd;">
+                                    <asp:Image ID="Image2" Height="15" Style="margin: 5px 5px 0 -5px;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="سبد خرید" runat="server" />
+                                    <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                        <span>سبد خرید
+                                            <label style="font-weight: bold;">
+                                                <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                            </label>
+                                        </span>
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:Label ID="lblCredit" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                                </li>
+                            </div>
+                            <div id="divRegister" runat="server">
+                                <li class="last registeric">
+                                    <span class="picreg"></span>
+                                    <asp:HyperLink ID="lbllogin" Text="<%$Resources:Resource, login %>" NavigateUrl="login.aspx" runat="server" Style="padding: 5px 0 5px 20px;">                          
+                                    </asp:HyperLink>
+                                </li>
+                                <li class="loginic">
+                                    <span class="piclog"></span>
+                                    <asp:HyperLink ID="lblReg" Text="<%$Resources:Resource, register %>" runat="server" NavigateUrl="register.aspx" class="top-link-checkout" Style="padding: 5px 0 5px 20px;">                                                                    
+                                    </asp:HyperLink>
+                                </li>
+                            </div>
+                            <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                                <li>
+                                    <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink3" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <a href="formlist.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <a href="formpayment.aspx">
+                                        <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                    <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                    </asp:HyperLink>
+
+                                </li>
+                                <li>
+                                    <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                </li>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="col-md-12 col-sm-12 col-xs-12 noPad bg-black">
+                        <div class="container">
+                            <div class="col-md-6 col-sm-7 col-xs-4 header-img noPad">
+                                <Image:Image runat="server" ID="Image" PublicId="24" />
+                            </div>
+                            <div class="col-md-3 col-sm-2 col-xs-4 text-left pdt-2">
+                                <%-- <asp:Label ID="lblDate" runat="server" Text=""></asp:Label>--%>
+                                <span class="timee">
+                                    <asp:Label runat="server" ID="lblDate" CssClass="thisDate"></asp:Label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <asp:Label runat="server" ID="lbltime" CssClass="thistime"></asp:Label>
+                                </span>
+                            </div>
+
+                            <div class="col-md-3 col-sm-3 col-xs-4 social">
+                                <Image:Image runat="server" ID="Image3" PublicId="52" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 col-sm-12 col-xs-12 bg-yellow">
+                        <div class="container noPad">
+                            <div class="col-md-3 col-sm-4 col-xs-4 logo">
+                                <Image:Image runat="server" ID="Image1" PublicId="5" />
+                            </div>
+                            <div class="col-md-9 col-sm-8 col-xs-8 header_top1 ">
+                                <menu:MenuMultiResponsive runat="server" ID="MenuMultiResponsive2" PublicId="2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="col-md-12 noPad">
+                <div id="Master" runat="server">
+                    <div id="Wrraper">
+
+                        <div class="container-fluid fix-h noPad">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <div class="col-md-10 col-md-offset-1 col-sm-12 col-xs-12 noPad">
+                    <div class="col-md-5 col-sm-12 col-xs-12">
+                        <div class="col-md-12 col-sm-12 col-xs-12 br-right">
+                            <span class="livicon addresssic" data-n="location" data-s="40" data-c="#da780d" data-hc="false"></span>
+                            <h5>آدرس :</h5>
+                            <Info:Info runat="server" ID="Info5" PublicId="34" />
+                        </div>
+                        <div class="col-md-6 col-sm-6 col-xs-12 br-right">
+                            <span class="livicon addresssic" data-n="phone" data-s="40" data-c="#da780d" data-hc="false"></span>
+                            <h5>شماره تماس :</h5>
+                            <Info:Info runat="server" ID="Info1" PublicId="28" />
+                        </div>
+                        <div class="col-md-6 col-sm-6 col-xs-12 br-right">
+                            <span class="livicon addresssic" data-n="mail" data-s="35" data-c="#da780d" data-hc="false"></span>
+                            <h5>پست الکترونیک:</h5>
+                            <Info:Info runat="server" ID="Info3" PublicId="29" />
+                        </div>
+                    </div>
+                    <div class="col-md-7 col-sm-12 col-xs-12 noPad">
+                        <div class="col-md-9">
+                            <div class="col-md-12 col-sm-12 col-xs-12 noPad hidden-xs">
+                                <Image:MenuMultiColum runat="server" ID="MenuMultiColum" PublicId="3" HaveParent="false" RepeatCount="8" />
+                            </div>
+                            <div class="col-md-12 col-sm-12 col-xs-12 noPad">
+                                <!--	<img id='jzpeoeukfukzapfu' style='cursor:pointer' onclick='window.open("http://logo.samandehi.ir/Verify.aspx?id=7865&p=jyoemcsigvkadshw", "Popup","toolbar=no, scrollbars=no, location=no, statusbar=no, menubar=no, resizable=0, width=450, height=630, top=30")' alt='logo-samandehi' src='http://logo.samandehi.ir/logo.aspx?id=7865&p=yndtaqgwwlbqujyn'/>
+				<img id="xlapgwmdhwlasgui" style="cursor:pointer" onclick="window.open(&quot;http://trustseal.enamad.ir/Verify.aspx?id=3940&amp;p=fuixjzpgodshdrfs&quot;, &quot;Popup&quot;,&quot;toolbar=no, location=no, statusbar=no, menubar=no, scrollbars=1, resizable=0, width=580, height=600, top=30&quot;)" alt="" src="http://trustseal.enamad.ir/logo.aspx?id=3940&amp;p=vjymzpfvaodsgthv">   -->
+
+
+                                <a target="_blank" href="https://logo.samandehi.ir/Verify.aspx?id=7865&p=jyoemcsigvkadshw">
+                                    <img src="/Upload/Info/logo-samandehi.png" alt="" style="cursor: pointer; max-width: 100%" id="jzpeoeukfukzapfu" />
+                                </a>
+
+                                <%-- <img id="xlapgwmdhwlasgui" style="cursor: pointer" onclick="window.open(&quot;https://trustseal.enamad.ir/Verify.aspx?id=3940&amp;p=fuixjzpgodshdrfs&quot;, &quot;Popup&quot;,&quot;toolbar=no, location=no, statusbar=no, menubar=no, scrollbars=1, resizable=0, width=580, height=600, top=30&quot;)" alt=""  />--%>
+                                <img src="/Upload/Info/star1.png" style="cursor: pointer; max-width: 100%" />
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-4 pdl-25">
+                            <Image:Statistics runat="server" ID="Statistics" />
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="col-md-12 col-sm-12 col-xs-12 noPad info-footer">
+                <Info:Info runat="server" ID="Info2" PublicId="2" />
+            </div>
+        </div>
+
+        <%--  <script type="text/javascript">
+             $(window).load(function () {
+
+
+
+                 $("#jzpeoeukfukzapfu").click(function () {
+                     window.open("https://logo.samandehi.ir/Verify.aspx?id=7865&p=jyoemcsigvkadshw", "Popup", "toolbar=no, scrollbars=no, location=no, statusbar=no, menubar=no, resizable=0, width=450, height=630, top=30");
+
+                 });
+
+                 $("#jzpeoeukfukzapfu").attr('src', 'https://logo.samandehi.ir/logo.aspx?id=7865&p=yndtaqgwwlbqujyn');
+
+
+                 $("#xlapgwmdhwlasgui").attr('src', 'https://trustseal.enamad.ir/logo.aspx?id=3940&p=vjymzpfvaodsgthv');
+
+
+                 $("#xlapgwmdhwlasgui").click(function () {
+                     window.open('https://trustseal.enamad.ir/Verify.aspx?id=3940&p=fuixjzpgodshdrfs', 'Popup', 'toolbar=no, location=no, statusbar=no, menubar=no, scrollbars=1, resizable=0, width=580, height=600, top=30');
+
+                 });
+
+             });
+
+        </script>--%>
+        <%--<script type="text/javascript">
+            $(window).load(function () { $("#jzpeoeukfukzapfu").click(function () { window.open("http://logo.samandehi.ir/Verify.aspx?id=7865&p=jyoemcsigvkadshw", "Popup", "toolbar=no, scrollbars=no, location=no, statusbar=no, menubar=no, resizable=0, width=450, height=630, top=30") }), $("#jzpeoeukfukzapfu").attr("src", "http://logo.samandehi.ir/logo.aspx?id=7865&p=yndtaqgwwlbqujyn"), $("#xlapgwmdhwlasgui").attr("src", "http://trustseal.enamad.ir/logo.aspx?id=3940&p=vjymzpfvaodsgthv"), $("#xlapgwmdhwlasgui").click(function () { window.open("http://trustseal.enamad.ir/Verify.aspx?id=3940&p=fuixjzpgodshdrfs", "Popup", "toolbar=no, location=no, statusbar=no, menubar=no, scrollbars=1, resizable=0, width=580, height=600, top=30") }) });
+        </script>--%>
+    </form>
+</body>
+
+
+
+
+</html>

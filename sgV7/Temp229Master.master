@@ -1,0 +1,141 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp229Master.master.cs" Inherits="Temp229Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="Image" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/MunuParentChildVertical.ascx" TagPrefix="Image" TagName="MunuParentChildVertical" %>
+
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <%--<link rel="stylesheet" href="Themes/Temp229/assets/styles/bootstrap.min.css">--%>
+    <link href="Themes/Public/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="Themes/Temp229/assets/styles/style.css" />
+    <link rel="stylesheet" href="Themes/Temp229/assets/styles/all.min.css" />
+    <link rel="stylesheet" href="Themes/Temp229/assets/styles/swiper-bundle.min.css" />
+
+    <%--<script src='<%# ResolveUrl("~/Themes/Temp229/assets/scripts/jquery.min.js")%>' type="text/javascript"></script>--%>
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <%--<script src='<%# ResolveUrl("~/Themes/Temp229/assets/scripts/bootstrap.min.js")%>' type="text/javascript"></script>--%>
+      <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/bootstrap.rtl.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp229/assets/scripts/script.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp229/assets/scripts/all.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp229/assets/scripts/swiper-bundle.min.js")%>' type="text/javascript"></script>
+
+    <style>
+
+</style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+<body style="direction: rtl;">
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <header>
+            <div class="self-container">
+                <nav class="header-nav">
+                    <div class="phone-menu hidedesktop">
+                        <a href="javascript:void(0)" class="phone-menu-toggler">
+                            <i class="fa fa-list"></i>
+                        </a>
+                    </div>
+
+                    <div class="logo-container">
+                        <span>
+                            <Image:Image runat="server" ID="Image" PublicId="5" Cssclass="logoimg" />
+                            <%--<img src="Themes/Temp229/assets/images/logo.png" alt="" width="150">--%>
+                        </span>
+                    </div>
+
+                    <div class="header-menu-container">
+                        <%--<ul>
+                        <li>
+                            <a href="">
+                                صفحه اصلی
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="">
+                                درباره‌ی ما
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="">
+                                تماس با ما
+                            </a>
+                        </li>
+
+                        <li class="hidedesktop">
+                            <a href="">
+                                ورود / ثبت نام
+                            </a>
+                        </li>
+
+                        <li class="hidedesktop">
+                            <a href="">
+                                پیگیری خرید
+                            </a>
+                        </li>
+                    </ul>--%>
+                        <Image:MunuParentChildVertical runat="server" ID="MunuParentChildVertical" PublicId="2" />
+                        <%--<Image:MenuMultipurpose runat="server" ID="MenuMultipurpose" PublicId="2" UlClass="" />--%>
+                    </div>
+
+                    <div class="header-second-menu-container hidephone">
+                        <ul>
+                            <li id="divLoginRegister" runat="server">
+                               
+                                <asp:HyperLink ID="hyloginRegister" NavigateUrl="~/LoginRegister.aspx" runat="server">ورود / ثبت نام</asp:HyperLink>
+                            </li>
+
+                           
+                            <li>
+                                <asp:HyperLink ID="hypeygiri" NavigateUrl="~/TicketStatus.aspx" runat="server">پیگیری خرید</asp:HyperLink>
+                               
+                            </li>
+                        </ul>
+                         <div id="divUserInfo" runat="server" visible="false" style="margin-top: 12px;">
+                                <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton>
+                            </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolderHeader" runat="server"> </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+            </asp:ContentPlaceHolder>
+             <asp:ContentPlaceHolder ID="ContentPlaceHolder4" runat="server">
+            </asp:ContentPlaceHolder>
+            <!------------------ concerts-list end------------------>
+        </main>
+        <!------------------ footer start------------------>
+        <footer>
+            <Info:Info runat="server" ID="Info2" PublicId="2" />
+        </footer>
+        <!------------------ footer end------------------>
+    </form>
+</body>
+
+
+</html>

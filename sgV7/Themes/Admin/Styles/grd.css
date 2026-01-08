@@ -1,0 +1,75 @@
+﻿   .myGrid
+      {
+            width: 100%;
+            margin: 0px 0 0px 0px;
+            border: solid 1px #525252;
+            border-collapse: collapse;
+            text-align:center;
+            font-size:11px;
+      }
+
+      .myGrid td
+      {
+            padding: 2px;
+            border: solid 1px #c1c1c1;
+            color: Black;
+            font-family: Tahoma;
+            font-size: 11px;text-align:center;
+      }
+#melklist .myGrid th {
+      width:5%;
+}
+      .myGrid th
+      {
+            color: #fff;
+            background: url(../Image/grid_header.png) repeat-x top; 
+            font-family: Tahoma;
+            font-size: 0.9em;
+            width:18%;
+            text-align:center;
+      }
+
+      .myGrid .alt
+      {
+            background: #fcfcfc url(../Image/grid_alternate.png) repeat-x top;
+      }
+
+      .myGrid .pager
+      {
+            background: url(../Image/grid_pager.png) repeat-x top;
+      }
+
+      .myGrid .pager table
+      {
+            margin: 5px 0;
+      }
+
+      .myGrid .pager td
+      {
+            border-width: 0;
+            padding: 0 6px; 
+            font-weight: bold;
+            line-height: 12px;
+      }
+
+      .myGrid .pager a
+      {
+            color: #fff;
+            text-decoration: none;
+      }
+
+      .myGrid .pager a:hover
+      {
+            color: #424242;
+            text-decoration: none;
+      }
+
+      .myGrid .mouseover
+      {
+            background: url(../Image/grid_mouseover.png) repeat-x top;
+      }
+
+      .myGrid .mouseout
+      {
+            background: #fcfcfc url(Themes/Admin/Image/grid_mouseout.png) repeat-x top;
+      }

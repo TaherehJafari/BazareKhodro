@@ -1,0 +1,108 @@
+@font-face {
+    font-family: "Yekan";
+    src: url(../fonts/BYekan.eot);
+    src: url(../fonts/BYekan.eot?#iefix) format("embedded-opentype"), url(../fonts/BYekan.woff) format("woff"), url(../fonts/BYekan.ttf) format("truetype"), url(../fonts/BYekan.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "dorit";
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot);
+    src: url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.eot?#iefix) format("embedded-opentype"),url(../fonts/724bba0f218e4740e1ce2e37ebc80ef3c29612072011931.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal
+}
+
+@font-face {
+    font-family: "BTitr";
+    src: url(../fonts/BTitrBold.eot);
+    src: url(../fonts/BTitrBold.eot?#iefix) format("embedded-opentype"), url(../fonts/BTitrBold.woff) format("woff"), url(../fonts/BTitrBold.ttf) format("truetype"), url(../fonts/BTitrBold.svg#BYekan) format("svg");
+    font-weight: normal;
+    font-style: normal
+}
+
+
+
+.dxtlNode_Aqua td.dxtl, .dxtlAltNode_Aqua td.dxtl, .dxtlSelectedNode_Aqua td.dxtl, 
+.dxtlFocusedNode_Aqua td.dxtl, .dxtlEditFormDisplayNode_Aqua td.dxtl, 
+.dxtlCommandCell_Aqua , #ContentPlaceHolder1_grdImage > tbody > tr > td ,
+ #ContentPlaceHolder1_grdBlogPosts > tbody > tr > td , #ContentPlaceHolder1_grdInfo > tbody > tr > td ,
+ #ContentPlaceHolder1_grdRss > tbody > tr > td , #ContentPlaceHolder1_grdBoxSettings > tbody > tr > td , 
+#ContentPlaceHolder1_grdFileUpload > tbody > tr > td , #ContentPlaceHolder1_grdLinks > tbody > tr > td ,
+ #ContentPlaceHolder1_grdSend > tbody > tr > td , #ContentPlaceHolder1_grdSend > tbody > tr > td ,
+#ContentPlaceHolder1_grdComment > tbody > tr > td , #ContentPlaceHolder1_grdContactUs > tbody > tr > td ,
+#ContentPlaceHolder1_grdDimension > tbody > tr > td , #ContentPlaceHolder1_grdEmail > tbody > tr > td ,
+#ContentPlaceHolder1_treeList > tbody > tr > td , #ContentPlaceHolder1_grdTicket > tbody > tr > td ,
+#ContentPlaceHolder1_grdMelk > tbody > tr > td , #ContentPlaceHolder1_grdOnlinePayment > tbody > tr > td ,
+#ContentPlaceHolder1_grdMalekProfile > tbody > tr > td  , #ContentPlaceHolder1_grdMelk > tbody > tr > td ,
+#ContentPlaceHolder1_grdMelkAttributes > tbody > tr > td , #ContentPlaceHolder1_grdMelk > tbody > tr > td ,
+#ContentPlaceHolder1_grdNewsletter > tbody > tr > td , #ContentPlaceHolder1_grdSms > tbody > tr > td ,
+#ContentPlaceHolder1_grdShopUser > tbody > tr > td , #ContentPlaceHolder1_grdCredit > tbody > tr > td , 
+#ContentPlaceHolder1_grdDiscount > tbody > tr > td , #ContentPlaceHolder1_grdProduct > tbody > tr > td , 
+#ContentPlaceHolder1_grdComment > tbody > tr > td , #ContentPlaceHolder1_grdProductOrder > tbody > tr > td ,
+#ContentPlaceHolder1_grdShopUser > tbody > tr > td , #ContentPlaceHolder1_grdShopUser > tbody > tr > td , 
+#ContentPlaceHolder1_grdPoll > tbody > tr > td , #ContentPlaceHolder1_grdOrder > tbody > tr > td ,
+#ContentPlaceHolder1_grdOrder > tbody > tr > td , #ContentPlaceHolder1_grdOnlinePayment > tbody > tr > td ,
+#ContentPlaceHolder1_grdOrderCart > tbody > tr > td , #ContentPlaceHolder1_grdPageIndex > tbody > tr > td ,
+#ContentPlaceHolder1_grdPollDetail > tbody > tr > td , #ContentPlaceHolder1_grdNews > tbody > tr > td ,
+
+#ContentPlaceHolder1_grdBankInfo > tbody > tr > td , #ContentPlaceHolder1_grdProductOff > tbody > tr > td
+
+,#ContentPlaceHolder1_grdTransfer > tbody > tr > td , 
+.table-data > tbody > tr > td 
+{
+  border: 1px solid #ddd !important;
+  font-family:'B Yekan' !important;
+font-size:13px !important;
+}
+
+
+#ContentPlaceHolder1_grdSmsInfo > tbody > tr > td:first-child {
+width:20px !important;
+}
+
+#ContentPlaceHolder1_grdSmsInfo > tbody > tr > td {
+color:#706e6e !important;
+}
+#ContentPlaceHolder1_Panel1 .pagertext {
+display:none !important;
+}
+
+.table-data Label {
+color:#333 !important;
+}
+
+.showinindex {
+  width: 110px !important;
+  padding-right: 10px;
+}
+.HeadGrid input {
+position:relative;
+right:10px;
+}
+
+.editor .Label {
+  position:relative;
+  right:-15px;
+  float: right !important;
+  PADDING: 0 !important;
+}
+
+
+.regemail Label {
+  color: #fff;
+  width: auto;
+  min-width: 75px;
+  text-align: right;
+}
+
+.table-data > tbody > tr > td:nth-child(7) , .table-data > tbody > tr > th:nth-child(7)
+,.table-data > tbody > tr > td:nth-child(6) , .table-data > tbody > tr > th:nth-child(6)
+ {
+  background: red;
+  display: none;
+}
+.table-data > tbody > tr > td:nth-child(3) input {
+float:none !important;
+}

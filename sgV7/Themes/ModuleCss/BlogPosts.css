@@ -1,0 +1,12 @@
+﻿.img-post{width:100%}.post-title{color:#212121;font-size:24px}.post-title h3{margin-top:0;font-size:16px;color:#095190}.lbl-date{float:left}.post-main{border-bottom:1px dotted #ccc;margin-bottom:5px}.listCategory{margin-top:20px;margin-bottom:20px}.pdR-10{padding:0 10px}.post-main{width:100%;padding:5px;display:block;float:right}marquee .post-main{float:none}.link-post{display:block;width:100%}.lblNewsSummaryTitle{display:block;font-size:15px}.listPost a{color:#333}.listPost a:hover{color:#428bca}.listPost .post-main{border-bottom:1px dotted #adacac}.mt-15{margin:15px 0}#TB_window{border:2px solid #bbb;border-radius:8px;margin-top:10px;margin-bottom:10px;padding:15px}.BlogPost-main{margin-top:20px;margin-bottom:20px;background:#f7f7f7;padding:0 15px 15px 15px;border:1px solid #e2e2e2;border-radius:8px}.keyword a{background:#e2e2e2;padding:2px 5px;color:#333;border-right:2px solid #aaa;font-size:12px;margin:2px;margin-bottom:5px;display:inline-block}.keyword a:hover{text-decoration:none;background-color:#888;color:#fff}.keyword h4{margin:3px 0;font-size:11px}.mt-10{margin-top:10px}
+.BlogPost-pg .main-box {
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom:15px;
+    margin-top: 20px;
+    padding: 10px 0;
+}
+.div-heart{
+    display: inline-block;
+}

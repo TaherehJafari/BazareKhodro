@@ -1,0 +1,183 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp110Master.master.cs" Inherits="Temp110Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Box.ascx" TagPrefix="Box" TagName="Box" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%@ Register Src="~/Module/FavoriteList.ascx" TagPrefix="Image" TagName="FavoriteList" %>
+
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <style>
+	h3 a span{    color: #267876;}
+	.panel-heading h3{      color: #d5ad18;}
+	
+	</style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+     <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+    <link href="Themes/Temp110/css/style.css" rel="stylesheet" />
+
+    <script src='<%# ResolveUrl("/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("/Themes/Temp110/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("/Themes/Temp110/scripts/date.js")%>' type="text/javascript"></script>
+
+
+
+
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="index">
+    <form id="form1" runat="server">
+          <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="home">
+            <%-- shop start--%>
+            <div id="header_top" runat="server" class="container-fluid" style="background: #fff;">
+                <ul class="my_header_links">
+                    <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                        <li id="lblName1">
+                            <asp:HyperLink ID="lblNa" runat="server">
+                                <asp:Image runat="server" ID="gg" ImageUrl="Themes/Public/Paging/images/user.gif" Style="margin: 2px 0 0 0; float: left;" Height="15" />
+
+                            </asp:HyperLink>
+                            <asp:Label ID="lblName" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt"></asp:Label>
+                            <asp:Label ID="Label2" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt" Text=" خوش آمدید."></asp:Label>
+                        </li>
+                        <li>
+                            <asp:Image ID="Image2" Height="15" Style="margin: 2px 0 0 0; float: left;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="سبد خرید" runat="server" />
+                            <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+
+                                <span>
+                                    <label style="font-weight: bold;">
+                                        <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                    </label>
+                                    سبـدخریـد
+                                </span>
+                            </asp:HyperLink>
+                        </li>
+                        <%-- <li>
+                        <asp:Image ID="Image3" ImageUrl="~/Themes/Public/shop/Images/Bar_Code_Reader-128.png" runat="server" />
+                        <asp:LinkButton runat="server" ID="lblFollowCode" Text="پیگیری سفارش خرید" OnClick="lblFollowCode_Click">                                  
+                        </asp:LinkButton>
+                    </li>--%>
+                    </div>
+                    <div id="divRegister" runat="server" visible="false" style="display: inline-block;">
+                        <li class="loginic">
+                            <span class="piclog"></span>
+                            <asp:HyperLink ID="lblReg" Text="عضویت" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                            </asp:HyperLink>
+                        </li>
+                        <li class="last registeric">
+                            <span class="picreg"></span>
+                            <asp:HyperLink ID="lbllogin" Text="ورود" NavigateUrl="login.aspx" runat="server">                          
+                            </asp:HyperLink>
+                        </li>
+                    </div>
+                    <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                        <li>
+                            <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="ویرایش پروفایل" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="تغییر رمز عبور" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblShop" Text="لیست خرید" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="HyperLink1" Text="ارسال تیکت" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                            <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfCreateLink" Text="ایجاد لینک" NavigateUrl="CreateLink.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfMyCredit" Text="حساب کاربری من" NavigateUrl="MyCredit.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+
+                        </li>
+                        <li>
+                            <asp:LinkButton runat="server" ID="lbExit" Text="خروج" OnClick="lbExit_Click"></asp:LinkButton><br />
+                        </li>
+                    </div>
+                </ul>
+
+            </div>
+            <%-- shop end--%>
+            <div class="container-fluid noPad">
+                <header>
+                     <div class="container-fluid">
+                       <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+                       <div class="col-md-6 col-md-offset-1">
+                            <menu:MenuMultiResponsive runat="server" ID="MenuMultiResponsive" PublicId="2" />
+                        </div>
+                        <div class="col-md-2 col-md-offset-1 col-xs-6 logo">
+                            <Image:Image runat="server" ID="Image" PublicId="5" />
+                        </div>
+						<div class="col-md-2 col-xs-6" >
+							<div class="col-md-12 noPad">
+								<a href="http://en.tirdaykala.com" style="position: absolute;left: -15px;z-index: 10;top: -12px;">
+									<img src="/Themes/Temp110/images/english-navid.png" class="img-responsive" />
+								</a>
+							</div>
+							<div class="col-md-12 noPad">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+							</div>
+                        </div>
+                    </div>
+                </header>
+                <div class="col-md-12 noPad">
+                    <div id="Master" runat="server">
+                        <div id="Wrraper">
+                            <div class="container-fluid noPad fix-h">
+                               
+                                    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                                    </asp:ContentPlaceHolder>
+
+                                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                    </asp:ContentPlaceHolder>
+
+                                    <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                                    </asp:ContentPlaceHolder>
+                                </div>
+                           
+                        </div>
+                    </div>
+                </div>
+	
+
+                <footer>
+                    <div class="container noPad">
+			
+                        <Box:Box runat="server" ID="Box" PlaceId="4" />
+					
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </form>
+<script>
+ $("#ctl00_Box_ctl03_txtEmailModule").attr("placeholder","تلفن همراه");
+ $('#ctl00_Box_11420').parent().removeClass('col-md-4');
+ $('#ctl00_Box_11420').parent().addClass('col-md-3');
+ $('#ctl00_Box_15612').parent().removeClass('col-md-4');
+ $('#ctl00_Box_15612').parent().addClass('col-md-3');
+
+ </script>
+</body>
+</html>

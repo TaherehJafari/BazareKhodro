@@ -1,0 +1,2607 @@
+﻿@font-face {
+    font-family: iransans;
+    src: url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.eot?#iefix) format('embedded-opentype'), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.woff) format('woff'), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.ttf) format('truetype')
+}
+
+
+body {
+    position: relative;
+    min-height: 100%;
+    width: 100%;
+    font-family: iransans;
+    color: #222;
+    line-height: 1.6em;
+    font-size: 14px;
+    margin-top: 85px;
+}
+
+.form-build .main {
+    min-height: 460px;
+}
+
+html {
+    height: 100%;
+}
+
+#header_top a:hover,
+.header_top ul li a:hover,
+footer a:hover {
+    text-decoration: none
+}
+
+.title-page h1 {
+    font-size: 14px;
+    margin: 0;
+    display: inline-block;
+}
+
+.zoomContainer,
+.zoominner img {
+    max-width: 400px !important
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.noPad {
+    padding: 0
+}
+
+a {
+    cursor: pointer;
+    color: #00a3ac;
+}
+
+.slider-home #slider, .slider-home #slider img {
+    height: 420px !important;
+    margin-bottom: 0;
+}
+
+.theme-default .nivoSlider {
+    background: none !important;
+}
+
+.fix-h {
+    /* min-height: 600px;*/
+}
+
+.zoomLens,
+.zoominner img {
+    cursor: zoom-in
+}
+
+.theme-default .nivo-controlNav {
+    z-index: 9;
+    display: none
+}
+
+.spicial,
+.spn-title {
+    display: inline-block
+}
+
+
+.h-20,
+.info-footer,
+.off-color,
+.product_titlepr {
+    text-align: center
+}
+
+
+.h-20,
+.off-color,
+.sp2,
+.zoominner img {
+    height: auto !important
+}
+
+.sp-file {
+    font-size: 12px
+}
+
+.header_top ul li {
+    font-size: 13px;
+}
+
+    .header_top ul li p {
+        margin-bottom: 3px;
+        color: #fff;
+    }
+
+.zoominner img {
+    max-height: 300px !important;
+    min-height: 250px;
+    width: auto !important;
+    border: 0 !important
+}
+
+.product-detail-page {
+    border-radius: 0 !important
+}
+
+.spn-title {
+    padding: 5px 0
+}
+
+.sp-file {
+    color: #757575;
+    padding: 0 8px
+}
+
+.my_header_links {
+    padding-right: 0;
+    margin-bottom: 0;
+    list-style: none
+}
+
+.header_top {
+    padding: 0;
+    background: #03a0ab;
+}
+
+.divRegister {
+    padding: 0 15px;
+    display: none;
+}
+
+.header_top ul li a {
+    padding: 4px 3px 2px !important;
+    color: #fff !important;
+    font-size: 13px;
+    transition: all ease 0.5s;
+}
+
+/*.bg-white {
+    background: #333;
+}
+.bg-white nav.navbar.bootsnav {
+    background-color: #333;
+    border-bottom: solid 0px #e0e0e0;
+}
+.bg-white nav.navbar.bootsnav ul.nav > li > a {
+    color: #ffffff;
+}
+.bg-white .fa-bars, .bg-white .fa-times {
+    color: #fff;
+}
+.bg-white nav.navbar.bootsnav .navbar-toggle {
+    background-color: #333 !important;
+}*/
+.bg-white .container {
+    width: 100%;
+    padding: 0;
+}
+
+.bg-white nav.navbar.bootsnav {
+    border-bottom: solid 0px #e0e0e0;
+    background-color: transparent;
+}
+
+.navbar {
+    min-height: 30px !important;
+    border: 0px !important;
+}
+
+footer {
+    width: 100%;
+    float: right;
+    font-size: 14px;
+    background: #e1e1e1;
+}
+
+.info-footer {
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+    background-color: #424242;
+}
+
+    .info-footer a {
+        color: #fff;
+    }
+
+hr {
+    margin-top: 4px;
+    margin-bottom: 5px
+}
+
+.my_header_links ul li a {
+    font-size: 13px;
+    padding: 6px 10px !important
+}
+
+#header_top a {
+    color: #7a7a7a !important
+}
+
+
+.product_titlepr {
+    background: 0 0 !important;
+    padding: 0 10px !important;
+    color: #153d6c !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+}
+
+.prodt-tit {
+    padding-top: 0 !important;
+    padding-bottom: 2px !important;
+}
+
+/*.ProductDetail-pg {
+    margin: 20px auto
+}*/
+
+.product_details {
+    width: 100%;
+    padding: 2px 0 !important;
+    color: #5a5a5a !important;
+}
+
+.product-link {
+    -webkit-transition: .3s ease-in-out;
+    transition: .3s ease-in-out;
+}
+
+.tab-content .product_details {
+    background: 0 0 !important
+}
+
+.blk-reg,
+.icon-credit {
+    display: none
+}
+
+#header_top ul li a {
+    padding: 2px 3px 0 !important;
+    font-size: 12px
+}
+
+.divRegister li a {
+    font-size: 12px !important
+}
+
+
+.panel-primary .panel-heading {
+    background-color: #00a3ac !important;
+    border-color: #00a3ac !important;
+    padding: 10px 15px !important;
+    color: #fff;
+}
+
+.panel-primary {
+    border-color: #00a3ac
+}
+
+marquee {
+    height: 336px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.titr-pg {
+    background: none !important;
+    background-size: 100% 100% !important;
+    height: 30px;
+    font-size: 19px;
+    text-shadow: 0 0 0 !important;
+    text-align: right !important;
+    overflow: hidden;
+    /*position: absolute;
+    top: -75px;*/
+    width: 100%;
+    color: #089dad !important;
+}
+
+    .titr-pg h1 {
+        font-size: 19px !important;
+        width: 99.5%;
+    }
+
+        .titr-pg h1 span:before, h3.titr-pg:before {
+            content: "\2022";
+            color: #089dad;
+            font-weight: bold;
+            display: inline-block;
+            width: 25px;
+            font-size: 40px;
+            vertical-align: text-top;
+        }
+
+        .titr-pg h1 span:after, h3.titr-pg:after {
+            content: "";
+            display: inline-block;
+            height: 0.5em;
+            vertical-align: text-bottom;
+            width: 92%;
+            margin-right: 1%;
+            margin-left: -92%;
+            border-top: 1px solid #089dad;
+        }
+
+.title-Menu h1 span {
+    text-align: inherit !important;
+    overflow: hidden;
+}
+
+.cat-product .product_title {
+    background-color: #35bde3 !important;
+    color: #fff !important
+}
+
+.cat-product {
+    border: 1px solid #35bde3 !important
+}
+
+.Menutree ul li a {
+    color: #222 !important
+}
+
+.Sitemap .Sp {
+    margin: 5px 2px !important;
+    color: red;
+    display: none;
+}
+
+.product .details {
+    background: 0 0 !important;
+    padding: 0 6px 0px !important
+}
+
+.flex {
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;
+}
+
+.div-price {
+    padding-bottom: 5px;
+    width: 100%
+}
+
+.off-percent.off1 {
+    background: #fd636b;
+    margin-bottom: 2px
+}
+
+
+.tab-title2 {
+    background: #333 !important;
+    padding: 7px 5px
+}
+
+.tabs li {
+    border-right: solid 1px #fe0000 !important
+}
+
+    .tabs li.tabs-selected a.tabs-inner {
+        background: #fe0000 !important
+    }
+
+
+.img-radio {
+    max-width: 22px !important;
+    max-height: 23px !important
+}
+
+.pd-15 {
+    padding: 15px
+}
+
+.pgwSlider,
+.pgwSlider .ps-current img {
+    height: 300px !important
+}
+
+.listitems .product {
+    padding: 0 5px
+}
+
+.Sitemap h1 a,
+.Sitemap h2 a {
+    color: #222
+}
+
+/*.product-hide {
+    margin-bottom: 10px;
+}*/
+
+.sp {
+    left: 12px !important;
+    top: 27px !important;
+}
+
+.row {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.txt-over {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.nivo-caption {
+    width: 50% !important;
+    background: none !important;
+    opacity: 1 !important;
+    /*text-align: center;*/
+    font-size: 32px;
+    top: 0;
+    bottom: 0;
+    left: auto !important;
+    right: 6%;
+    margin: auto;
+    height: 30%;
+    -webkit-flex-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.1em;
+    padding-top: 25px !important;
+    font-family: iransans !important;
+    line-height: 1.5em;
+    float: right !important;
+    text-align: right !important;
+}
+
+.sp2 {
+    width: auto !important;
+    height: auto !important;
+    border-top: 0px solid #e51212 !important;
+    border-right: 0px solid transparent !important;
+    position: absolute;
+    right: 8px;
+    left: initial !important;
+    z-index: 1;
+    background: #00a3ac;
+    transform: rotate(0deg) !important;
+    top: 8px !important;
+}
+
+.spicial {
+    position: relative !important;
+    top: 0 !important;
+    z-index: 9 !important;
+    transform: initial !important;
+    text-shadow: 0px 0px 0px #0b0b0b !important;
+    padding: 3px 6px !important;
+    display: inline-block;
+    margin-right: 5px;
+    color: #fff !important;
+    font-size: 16px !important;
+    left: 3px !important;
+}
+
+.color-tb {
+    margin-top: 0px !important;
+}
+
+.sp .spicial {
+    color: red !important;
+    font-size: 20px !important;
+}
+
+.off-percent.off1 {
+    background: none !important;
+    margin-bottom: 0px !important;
+    color: #00a3ac !important;
+}
+
+.off-color {
+    color: #00a3ac !important;
+    top: 0 !important
+}
+
+.bg-gray {
+    background-color: #eee;
+    padding: 5px;
+}
+
+.bg-darkgray {
+    padding: 0;
+    padding: 0;
+    background: #153d6c;
+}
+
+.img-head img {
+    display: inline-block;
+    padding: 2px;
+}
+
+.img-head a {
+    color: #fff;
+    transition: all ease-in 0.3s;
+}
+
+    .img-head a:hover {
+        color: #00a3ac
+    }
+
+.pdb-15 {
+    padding-bottom: 15px;
+}
+
+div.cartButton {
+    color: #fb0000 !important;
+    top: 0;
+    display: none;
+}
+
+.black {
+    min-height: 150px;
+    background: linear-gradient(to bottom, #1b2a49 0%, #1b2a49 50%, #153d6c 51%, #153d6c 100%);
+}
+
+.Plctopmenu {
+    z-index: 5;
+    box-shadow: 0 3px 4px 0 rgba(0,0,0,.28);
+}
+
+.bg-main {
+    /*background: #153d6c;*/
+    position: relative;
+    min-height: 1000px;
+}
+
+.top-img {
+    position: relative;
+    top: -6vw;
+}
+
+.block1 {
+    background: #153d6c;
+    border: 8px solid #1b2a49;
+    border-radius: 15%;
+    z-index: 6;
+    transition: all ease-in 0.3s;
+    color: #fff;
+    /*width: 135px;*/
+    max-width: 95%;
+    font-size: 1vw;
+    line-height: 1.3em;
+    display: block;
+    margin: 0 auto 5px auto;
+    text-align: center;
+    float: none;
+    padding: 7% 5px 5% 5px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0
+}
+
+.logo img {
+    max-width: 60px;
+    padding: 5px 0;
+    float: left;
+}
+
+.block1 img {
+    margin: 0 auto;
+    margin-bottom: 5px;
+    max-width: 45%;
+}
+
+.block1:hover {
+    background: #1b2a49;
+    border: 8px solid #153d6c;
+    box-shadow: inset 0 0 0 2px #00a3ac;
+    color: #fff;
+}
+
+.title-page {
+    color: #fff;
+    list-style: none;
+    font-size: 14px;
+    position: relative;
+    top: 24px;
+}
+
+    .title-page::before {
+        content: "\2022";
+        color: #00a3ac;
+        font-weight: bold;
+        display: inline-block;
+        width: 15px;
+        font-size: 40px;
+        vertical-align: text-bottom;
+    }
+
+.img-head {
+    color: #fff;
+    position: relative;
+    top: 18px;
+}
+
+.pink {
+    border-top: 1px solid #00a3ac;
+}
+
+.flip-clock-divider .flip-clock-label {
+    color: white !important;
+    font-family: iransans !important;
+}
+
+.Image-timer {
+    border-radius: 3em;
+    margin: 1.5%;
+    width: 97% !important;
+    /*  border: 1px solid #fff;
+    padding: 20px; */
+    max-height: 400px;
+}
+
+.link-black {
+    background: #1b2a49;
+    border-radius: 3em;
+}
+
+.carousel-control.right, .carousel-control.left {
+    background-image: none;
+}
+
+.carousel-control.right {
+    right: -10% !important;
+    color: #00a3ac !important;
+    opacity: 1 !important;
+}
+
+.carousel-control.left {
+    left: -10% !important;
+    color: #00a3ac !important;
+    opacity: 1 !important;
+    width: 12% !important;
+}
+
+.item {
+    border-bottom: 0px !important;
+}
+
+.ptb-2 {
+    padding-top: 1.5%;
+    padding-bottom: 1.5%;
+}
+
+.flip-clock-wrapper ul li a div div.inn {
+    color: #fff !important;
+    text-shadow: 0 1px 2px #1b2a49;
+    background-color: #00a3ac !important;
+    font-size: 34px !important;
+}
+
+.flip-clock-dot {
+    background: #00a3ac !important;
+}
+
+.timer-baner {
+    bottom: 1% !important;
+    right: 3% !important;
+    font-family: sans-serif;
+}
+
+.flip-clock-wrapper ul {
+    width: 40px !important;
+    height: 41px !important;
+}
+
+    .flip-clock-wrapper ul li {
+        line-height: 40px !important;
+    }
+
+.flip-clock-dot.top {
+    top: 20px !important;
+}
+
+.flip-clock-dot.bottom {
+    bottom: 43px !important;
+}
+
+.main-box1 .concert-cat {
+    display: none;
+}
+
+/*.main-box1 .body-box {
+    background: #b3b7bb;
+    padding: 2% 2%;
+    border-radius: 2em;
+    margin-bottom: 20px;
+}*/
+
+.concertEvent .thumbnail {
+    border-radius: 2em 2em 2em 2em;
+    padding: 0px;
+    background: #1b2a49 !important;
+    border-bottom: 0;
+    border: 1px solid #fff !important;
+}
+
+.list-concert-img {
+    /*border-radius: 2em 2em 0 0;*/
+    border-radius: 1em;
+    padding: 4px;
+}
+
+.detail-list-concert {
+    border-radius: 2em;
+    border: 1px solid #fff;
+    position: relative !important;
+    /* min-height: 75px;*/
+    background: #171717;
+    transition: all cubic-bezier(0.5, 0.25, 0.25, 1) 0.5s;
+    width: 100.5%;
+    bottom: -1px;
+}
+
+.Hall-pg .detail-list-concert {
+    border-radius: 0 !important;
+    border: 0px solid #fff !important;
+    background: #ffffff !important;
+    width: 100% !important;
+    bottom: 0px !important;
+    position: static !important;
+}
+
+.title-concert::after {
+    height: 0px !important;
+    background: none !important;
+}
+
+.block-sans {
+    font-size: 13px;
+}
+
+/*.spnSans {
+    position: absolute;
+    top: 0px;
+    height: 100%;
+    background: #00a3ac;
+    border-radius: 0 5em 5em 0;
+    right: 0;
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+    width: 25%;
+    color: #1b2a49;
+    font-weight: bold;
+    border: 1px solid #fff;
+    transition: all cubic-bezier(0.5, 0.25, 0.25, 1) 0.5s;
+}*/
+
+.endTime {
+    background: #171717 !important;
+    margin: 0 !important;
+    color: #ff8200 !important;
+    display: inline-block !important;
+    font-size: 11px !important;
+    border-radius: 50%;
+    transition: all cubic-bezier(0.5, 0.25, 0.25, 1) 0.5s;
+    padding: 0 !important;
+    line-height: 1.2em;
+}
+
+/*.title-concert, .block-sans, .endTime {
+    width: 76%;
+    margin-right: 25% !important;
+}*/
+
+.title-concert {
+    color: #00a3ac !important;
+    font-size: 15px !important;
+    font-weight: bold;
+}
+
+.soldOut {
+    background-image: url('../images/soldout.png');
+    top: -15px !important;
+    left: -27px !important;
+    width: 125px;
+}
+
+.comming-soon-Rate {
+    color: transparent !important;
+    border-right: 0px solid #00a3ac !important;
+    background-image: url(../images/commingSoon.png);
+    top: -20px !important;
+    left: 1px !important;
+    position: absolute;
+    height: 100px;
+    width: 100px;
+}
+
+.main-box1 .title-box {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+    .main-box1 .title-box span {
+        color: #153d6c;
+    }
+
+    .main-box1 .title-box:after {
+        content: "";
+        display: inline-block;
+        height: 0.5em;
+        vertical-align: bottom;
+        width: 100%;
+        margin-right: 1%;
+        margin-left: -100%;
+        border-top: 1px solid #00a3ac;
+    }
+
+    .main-box1 .title-box:before {
+        content: "\2022";
+        color: #00a3ac;
+        font-weight: bold;
+        display: inline-block;
+        width: 35px;
+        font-size: 50px;
+        vertical-align: text-bottom;
+    }
+
+/*nav.navbar.bootsnav .navbar-toggle {
+    color: #fff !important;
+    position: absolute !important;
+}*/
+
+.fullPage {
+    margin-top: 30px !important;
+    width: 85.333333%;
+    padding: 0;
+}
+
+.ContactUs-pg {
+    margin-top: 40px !important;
+}
+
+.img-TicketRate {
+    border-radius: 45px 45px 0 0;
+}
+
+.TicketRate .img-TicketRate, .TicketRate {
+    border-radius: 0 !important
+}
+
+    .TicketRate .detail-list-concert {
+        border-top: 0px solid #fff;
+    }
+
+.concert-cat {
+    color: #02a2b1 !important;
+    border-bottom: 0 !important;
+    /*position: absolute;
+    top: -60px;
+    width: 95.8%;*/
+    overflow: hidden;
+    font-size: 19px !important;
+    text-shadow: 0 0px 0px rgba(0,0,0,.3) !important;
+}
+
+.BlogPost-main, .ListConcert, .listReserv, .News-main, .RSS-NEWS, .listNews, .listPost, .main-film, .main-gallery, .ticket-main, .Menu-pg, .ContactUs, .ListHall, .login, .register-main {
+    background: #dadada !important;
+    border: 0 solid !important;
+    border-radius: 3em !important;
+    margin-bottom: 15px;
+    min-height: 520px !important;
+}
+
+.Reserv-pg .listReserv {
+    color: #222;
+}
+
+.Reserv-pg .h4-Title {
+    color: #fff;
+}
+
+.ListConcert, .ListHall {
+    padding: 15px;
+}
+
+.concert-title a {
+    color: #00a3ac !important;
+}
+
+.concert-title {
+    color: #00a3ac !important;
+    border-bottom: 0 !important;
+    /*position: absolute;
+    top: -77px;*/
+    width: 113%;
+    overflow: hidden;
+    font-size: 19px !important;
+    text-shadow: 0 0px 0px rgba(0,0,0,.3) !important;
+}
+
+    .concert-title:before {
+        content: "\2022";
+        color: #00a3ac;
+        font-weight: bold;
+        display: inline-block;
+        width: 25px;
+        font-size: 50px;
+        vertical-align: text-top;
+        line-height: 0.9em;
+    }
+
+    .concert-title:after {
+        content: "";
+        display: inline-block;
+        height: 0.5em;
+        vertical-align: text-bottom;
+        width: 92%;
+        margin-right: 1%;
+        margin-left: -92%;
+        border-top: 1px solid #00a3ac;
+    }
+
+.baner-concert {
+    position: relative;
+    bottom: 60px;
+    /*padding: 20px;
+    padding: 20px !important;
+    background: #153d6c;*/
+    border-radius: 3em;
+    margin-top: 20px;
+}
+
+.galery-cinema .baner-concert {
+    position: relative;
+    bottom: 0px;
+    border-radius: 0em;
+    margin-top: 0px;
+}
+
+.baner-concert .theme-default {
+    box-shadow: 0 0 0 0;
+    border-radius: 3em;
+    /* padding: 20px;
+    background-color: #153d6c !important;
+    border: 1px solid #fff;*/
+}
+
+    .baner-concert .theme-default .nivoSlider {
+        margin-bottom: 0 !important;
+        border-radius: 3em;
+    }
+
+        .baner-concert .theme-default .nivoSlider .nivo-main-image {
+            border-radius: 3em;
+        }
+
+.table-responsive, .panel-default {
+    color: #1b2a49;
+}
+
+.concertEvent {
+    padding-right: 17px !important;
+    padding-left: 17px !important;
+}
+
+.listReserv {
+    margin-top: 0 !important;
+    padding: 20px 15px !important;
+    min-height: 420px;
+}
+
+    .listReserv h3 {
+        margin-top: 0;
+        border-bottom: 2px solid #4e4e4e;
+        padding: 10px;
+    }
+
+.top-icons {
+    font-size: 30px;
+    padding-right: 10%;
+    display: inline-block;
+}
+
+.bottom-icons {
+    font-size: 35px;
+    padding: 6px 0;
+    color: #1b2a49;
+    display: block;
+    text-align: center;
+}
+
+    .bottom-icons:hover {
+        color: #fff;
+    }
+
+.bg-pink {
+    background: #00a3ac;
+    padding-top: 7% !important;
+}
+
+.footer-link ul {
+    padding: 0;
+    list-style: none;
+}
+
+    .footer-link ul li a {
+        color: #fff !important;
+        display: block;
+        font-size: 13px;
+    }
+
+        .footer-link ul li a:before {
+            content: "\2022";
+            font-weight: bold;
+            display: inline-block;
+            width: 15px;
+            font-size: 25px;
+            vertical-align: text-bottom;
+        }
+
+        .footer-link ul li a:hover {
+            color: #00a3ac !important;
+        }
+
+    .footer-link ul li:not(:last-child) {
+        border-bottom: 1px solid #00a3ac;
+    }
+
+    .footer-link ul li {
+        padding: 5px 0;
+    }
+
+.top-footer .info-txt {
+    /*display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center;*/
+    padding-top: 15px;
+}
+
+.footer-link {
+    padding: 10px 10px 10px 0;
+}
+
+
+.glyphicon-chevron-right, .glyphicon-chevron-left {
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    line-height: 1;
+}
+
+    .glyphicon-chevron-left:before {
+        content: "\f054";
+        font-size: 3vw;
+    }
+
+    .glyphicon-chevron-right:before {
+        content: "\f053";
+        font-size: 3vw;
+    }
+
+.concertEvent:hover .detail-list-concert {
+    background-color: #153d6c !important;
+    color: #fff;
+}
+
+    .concertEvent:hover .detail-list-concert .endTime {
+        background-color: #153d6c !important;
+    }
+
+.concertEvent:hover .title-concert, .concertEvent:hover .block-sans2:after {
+    color: #fff !important;
+}
+
+.fa-phone-square {
+    transform: rotate(90deg);
+}
+
+.col-md-2.bg-pink {
+    width: 13% !important;
+}
+
+.logo-footer {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10px;
+}
+
+.onvan {
+    display: none;
+}
+
+ul.help {
+    list-style: none;
+    padding-top: 30px;
+    position: relative;
+    padding-right: 55px;
+}
+
+    ul.help li {
+        padding-bottom: 10px;
+    }
+
+        ul.help li::before {
+            content: "\2022";
+            color: #00a3ac;
+            font-weight: bold;
+            display: inline-block;
+            width: 17px;
+            margin-right: -1em;
+            font-size: 30px;
+            vertical-align: text-bottom;
+        }
+
+.help .glyphicon-earphone {
+    position: absolute;
+    top: 20px;
+    right: -12px;
+    font-size: 17px;
+    border: 1px solid #00a3ac;
+    padding: 6px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.help .telegram1 {
+    position: absolute;
+    top: 88px;
+    right: -12px;
+    font-size: 18px;
+    border: 1px solid #00a3ac;
+    padding: 6px 8px 6px 6px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.help .telegram2 {
+    position: absolute;
+    top: 151px;
+    right: -12px;
+    font-size: 18px;
+    border: 1px solid #00a3ac;
+    padding: 6px 8px 6px 6px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.help .fa-instagram {
+    position: absolute;
+    top: 217px;
+    right: -12px;
+    font-size: 18px;
+    border: 1px solid #00a3ac;
+    padding: 6px 8px 6px 6px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+    .help .glyphicon-earphone:hover, .help .telegram1:hover, .help .telegram2:hover, .help .fa-instagram:hover {
+        background-color: #00a3ac;
+    }
+
+#contactFrame {
+    display: none;
+}
+
+.concert-cat:before {
+    content: "\2022";
+    color: #02a2b1;
+    font-weight: bold;
+    display: inline-block;
+    width: 25px;
+    font-size: 40px;
+    vertical-align: text-top;
+}
+
+.concert-cat:after {
+    content: "";
+    display: inline-block;
+    height: 0.5em;
+    vertical-align: text-bottom;
+    width: 92%;
+    margin-right: 1%;
+    margin-left: -92%;
+    border-top: 1px solid #02a2b1;
+}
+
+.listReserv .bg-danger {
+    background: #153d6c;
+}
+
+.spnSans {
+    display: inline-block;
+}
+
+.block-sans2:after {
+    content: "\002F";
+    color: #00a3ac
+}
+
+.paymentp {
+    margin-top: 0 !important;
+}
+
+
+
+/*.listReserv .text-center {
+    text-align: right;
+}*/
+
+.listReserv .form-inline p:before {
+    content: "\2022";
+    color: #00a3ac;
+    font-weight: bold;
+    display: inline-block;
+    width: 15px;
+    font-size: 40px;
+    vertical-align: text-bottom;
+    line-height: 0.4em;
+    margin-left: 6px;
+}
+
+.txt-chapta:before {
+    content: none !important;
+}
+
+.txt-chapta {
+    color: #e25923;
+    margin-top: 15px;
+}
+
+.listReserv input.form-control {
+    background-color: #e6e7e9;
+}
+
+.form-build {
+    margin-top: 0 !important;
+    background: #153d6c !important;
+    padding: 0px 15px 15px 15px;
+    border: 0px !important;
+    border-radius: 3em !important;
+}
+
+    .form-build .main {
+        padding: 15px;
+        background: #153d6c !important;
+        border: 0px !important;
+        margin: 20px auto;
+        color: #fff;
+    }
+
+    .form-build h3 {
+        color: #1b2a49000 !important;
+        position: absolute;
+        top: -90px;
+        width: 100%;
+        overflow: hidden;
+        font-size: 19px !important;
+    }
+
+        .form-build h3:before {
+            content: "\2022";
+            color: #00a3ac;
+            font-weight: bold;
+            display: inline-block;
+            width: 20px;
+            font-size: 40px;
+            vertical-align: text-top;
+        }
+
+        .form-build h3:after {
+            content: "";
+            display: inline-block;
+            height: 0.5em;
+            vertical-align: text-bottom;
+            width: 92%;
+            margin-right: 1%;
+            margin-left: -92%;
+            border-top: 1px solid #00a3ac;
+        }
+
+    .form-build .w-label:before {
+        content: "\2022";
+        color: #00a3ac;
+        font-weight: bold;
+        display: inline-block;
+        width: 15px;
+        font-size: 40px;
+        vertical-align: text-bottom;
+        line-height: 0.4em;
+        margin-left: 6px;
+    }
+
+    .form-build .form-inline:nth-child(4) .w-label:before {
+        content: none !important;
+    }
+
+    .form-build .form-control {
+        background-color: #e6e7e9;
+    }
+
+    .form-build textarea {
+        height: 15em;
+        width: 50% !important
+    }
+
+/*.formbtn .btn-success {
+    background-image: url(/Themes/Concert/images/null.png) !important;
+    border: 0;
+    background-size: 100% 100%;
+    width: 130px;
+    height: 52px;
+    padding-right: 37px !important;
+    color: #00a3ac;
+    margin-right: 105px;
+    text-align: right;
+}*/
+
+/*.formbtn .btn-success:hover {
+        background-image: url('/Themes/Concert/images/null-hover.png') !important;
+        background-color: transparent;
+        background-size: 100% 100%;
+        width: 130px;
+        height: 52px;
+        padding-right: 37px !important;
+        color: #fff;
+    }*/
+
+.Refresh {
+    background: url(/Themes/Concert/images/refresh.png) !important;
+    background-size: 100% 100%;
+    width: 35px !important;
+    height: 35px !important;
+    border: 0;
+}
+
+.btn.active:focus, .btn:active:focus, .btn:focus {
+    outline: none;
+}
+
+/*.modal-content {
+    border-radius: 3em 3.2em 0 0;
+}*/
+
+/*#BasketTicket .panel-body, #SubmitForm .panel-body {
+    background: #153d6c !important;
+    color: #fff !important;
+}*/
+
+#BasketTicket, #SubmitForm {
+    border: 0 !important;
+}
+
+#SubmitForm {
+    padding: 0;
+}
+
+/*#btnedit {
+    background-image: url(../images/null1.png) !important;
+    border: 0;
+    background-size: 100% 100%;
+    width: 130px;
+    height: 52px;
+    text-align: right;
+    padding-right: 29px !important;
+    padding-top: 0;
+    color: #00a3ac;
+}*/
+
+/*#btnedit:hover {
+        background-image: url(/Themes/Concert/images/null-hover.png) !important;
+        background-color: transparent;
+        background-size: 100% 100%;
+        width: 130px;
+        height: 52px;
+        color: #fff;
+    }*/
+
+/*#BasketTicket {
+    border-bottom: 1px solid #f52e5d !important;
+    background: #153d6c;
+}*/
+
+#BtnSubmit {
+    margin-right: 0 !important;
+    /*padding-top: 0;*/
+}
+
+.gridHeader {
+    background-color: #00a3ac !important;
+    color: #fff;
+}
+
+/*.listReserv .col-md-4.form-group .btn-success {
+    background-image: url('/Themes/Concert/images/null.png') !important;
+    border: 0;
+    background-size: 100% 100%;
+    width: 130px;
+    height: 52px;
+    padding-right: 18px !important;
+    color: #00a3ac;
+    margin-right: 85px;
+    text-align: right;
+    padding-top: 3px !important;
+}*/
+
+/*.listReserv .col-md-4.form-group .btn-success:hover {
+        background-image: url('/Themes/Concert/images/null-hover.png') !important;
+        background-color: transparent;
+        background-size: 100% 100%;
+        width: 130px;
+        height: 52px;
+        padding-right: 18px !important;
+        color: #fff;
+    }*/
+
+/*#BtnShowDiscount {
+    background-image: url('../images/null1.png') !important;
+    border: 0;
+    background-size: 100% 100%;
+    width: 139px;
+    height: 52px;
+    text-align: right;
+    padding-right: 12px !important;
+    margin-right: 0;
+    padding-top: 0px;
+    margin-top: 15px !important;
+    color: #00a3ac;
+}*/
+
+/*#BtnShowDiscount:hover {
+        background-image: url(/Themes/Concert/images/null-hover.png) !important;
+        border: 0;
+        background-size: 100% 100%;
+        color: #fff;
+        background-color: transparent;
+        padding-top: 0px;
+        padding-top: 3px;
+    }*/
+
+a:focus {
+    outline: none;
+    outline: none;
+    outline-offset: -2px;
+}
+
+/*#Eventday {
+    border-bottom: 1px solid #ef2f5a;
+}*/
+
+.h4-Title2 span:after {
+    content: "\2022";
+    color: #00a3ac;
+    font-weight: bold;
+    display: inline-block;
+    width: 30px;
+    font-size: 50px;
+    vertical-align: text-bottom;
+    line-height: 0.4;
+}
+
+video:focus, audio:focus {
+    outline: none;
+}
+
+.txt-eng {
+    text-align: left;
+    color: #00a3ac;
+    padding-left: 27px;
+    font-family: auto;
+    font-size: 16px;
+}
+
+.meno {
+    position: relative;
+    top: -45px;
+    padding: 0;
+}
+
+.parent-img {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    display: inline-block;
+}
+
+.p-before:before {
+    content: "\2022";
+    color: #00a3ac;
+    font-weight: bold;
+    display: inline-block;
+    width: 15px;
+    font-size: 40px;
+    vertical-align: text-bottom;
+    line-height: 0.4em;
+    margin-left: 6px;
+}
+
+.btn.active, .btn:active {
+    outline: 0;
+    -webkit-box-shadow: inset 0 0px 0px rgba(0,0,0,.125) !important;
+    box-shadow: inset 0 0px 0px rgba(0,0,0,.125) !important;
+}
+
+.title-page {
+    padding-left: 0;
+}
+
+.finall {
+    margin-top: 0 !important;
+    background: #153d6c !important;
+    border: 0px !important;
+    border-radius: 3em !important;
+    color: #fff !important;
+    box-shadow: 0 0 0 0 !important;
+    font-size: 14px !important;
+}
+
+    .finall p:before {
+        content: "\2022";
+        color: #00a3ac;
+        font-weight: bold;
+        display: inline-block;
+        width: 15px;
+        font-size: 40px;
+        vertical-align: text-bottom;
+        line-height: 0.4em;
+        margin-left: 6px;
+    }
+
+    .finall p img {
+        display: none;
+    }
+
+.bank-pg .alert-danger {
+    color: #00a3ac !important;
+    background-color: #153d6c !important;
+    border-color: #153d6c !important;
+    border-radius: 2em;
+    padding: 30px !important;
+}
+
+.bank-pg .btn-primary {
+    background-image: url(/Themes/Concert/images/LEFT2.png) !important;
+    width: 120px;
+    height: 46px;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    text-align: right;
+    padding-right: 15px;
+    font-size: 13px;
+    padding-top: 12px;
+    color: #ed2f59;
+}
+
+    .bank-pg .btn-primary:hover {
+        background-image: url(/Themes/Concert/images/LEFT-hover2.png) !important;
+        background-color: transparent !important;
+        border-color: transparent !important;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        color: #fff;
+    }
+
+.bank-pg .btn-success:first-child {
+    background-image: url(/Themes/Concert/images/LEFT2.png) !important;
+    width: 162px;
+    height: 45px;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    text-align: right;
+    padding-right: 7px;
+    font-size: 12px;
+    color: #ed2f59;
+}
+
+    .bank-pg .btn-success:first-child:hover {
+        background-image: url(/Themes/Concert/images/LEFT-hover2.png) !important;
+        background-color: transparent !important;
+        border-color: transparent !important;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        color: #fff;
+    }
+
+.main-box1 .main-box {
+    padding: 0;
+}
+
+.list-group-width {
+    color: #1b2a49;
+}
+
+.list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover {
+    background-color: #00a3ac !important;
+    border-color: #00a3ac !important;
+}
+
+.location {
+    color: #fff !important;
+    background: #153d6c !important
+}
+
+.modal-header {
+    color: #1b2a49;
+}
+
+.border-dash .btn-success {
+    color: #fff;
+    background-color: #153d6c;
+    border-color: #153d6c;
+}
+
+.google-img iframe {
+    border-radius: 15px;
+}
+
+.concertEventDay {
+    color: #1b2a49;
+}
+
+.listSans .btn-success:hover {
+    background-color: #00a3ac !important;
+    border-color: #00a3ac !important;
+}
+
+.MounthName {
+    color: #00a3ac !important;
+}
+
+.h4-Title span:before, .Salon:before {
+    color: #00a3ac !important;
+}
+
+/*.listSans .list-group-width {
+    background-image: url('../images/calender1.png') !important;
+}*/
+
+.detail-list-concert, .endTime {
+    background: #1b2a49 !important;
+}
+
+/*.btn-back {
+    background-image: url(../images/back1.png) !important;
+}*/
+
+.table .info th {
+    background-color: #153d6c !important;
+    color: #fff;
+}
+
+/*.th-first {
+    background: url('../images/th11.png') !important;
+    background-size: 100% 100% !important;
+}*/
+
+/*.th-second {
+    background: url('../images/th22.png') !important;
+    background-size: 100% 100% !important;
+}
+
+.th-third {
+    background: url('../images/th33.png') !important;
+    background-size: 100% 100% !important;
+}*/
+
+.static-txt p:before {
+    color: #e25923 !important;
+}
+
+.scroll-wrapper .m-imagemap {
+    border-bottom: 1px solid #e25923 !important;
+}
+
+/*.fullPage .listReserv .form-group .btn-danger, .fullPage .listReserv .form-group .btn-danger:hover {
+    background-image: url('../images/back11.png') !important;
+    background-size: 100% 100% !important;
+}*/
+
+/*.fullPage .listReserv .form-group .btn-success, .fullPage .listReserv .form-group .btn-success:hover {
+    background-image: url('../images/peygiry1.png') !important;
+    background-size: 100% 100% !important;
+}*/
+
+/*.fullPage .listReserv .form-group .btn-danger:hover, .fullPage .listReserv .form-group .btn-success:hover {
+        top: -2px !important;
+    }*/
+
+/*.fullPage .listReserv .col-md-4.form-group .btn-success {
+    background-image: url('../images/null1.png') !important;
+    background-size: 100% 100% !important;
+}*/
+.icon-menu {
+    padding-left: 5px;
+}
+
+.flex .container {
+    width: 100%;
+}
+
+.btn-peygiry {
+    color: #989898;
+    background-color: #ffffff;
+    border: 1px solid #d2d2d2;
+    font-size: 13px;
+    transition: all .25s;
+    max-width: 100%;
+    padding: 6%;
+}
+
+    .btn-peygiry:hover {
+        color: #00a3ac;
+        border: 1px solid #00a3ac;
+    }
+
+.brL {
+    border-left: 1px solid #bdbdbd;
+}
+
+.fa-phone {
+    color: #bdbdbd;
+    font-size: 14px;
+    transform: rotate(90deg);
+}
+
+.searchTop {
+    height: 50%;
+    position: absolute;
+    background: rgba(0,0,0,0.5);
+    bottom: 0;
+    z-index: 10;
+}
+
+.slider-home {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.search-home .form-inline {
+    background: #fff;
+    padding: 15px 5px;
+    border-radius: 40px;
+    border: 5px solid rgba(0,0,0,0.5);
+}
+
+.mt-5 {
+    margin-top: 5%;
+}
+
+.btn-pink {
+    color: #fff;
+    background-color: #02a0ae !important;
+    border-color: #02a0ae !important;
+    border-radius: 40px;
+}
+
+    .btn-pink:hover {
+        color: #02a0ae !important;
+        background-color: #fff !important;
+        border-color: #02a0ae !important;
+        border-radius: 40px;
+    }
+
+.keyword-search:hover {
+    border: 2px solid #02a0ae !important;
+    color: #02a0ae !important;
+}
+
+.categery-img {
+    position: absolute;
+    top: -18%;
+    text-align: center;
+}
+
+    .categery-img a {
+        color: #fff;
+        font-size: 13px;
+        transition: all ease 0.5s;
+    }
+
+    .categery-img img {
+        width: 75px;
+        height: 75px;
+        margin: 0 auto;
+        border-radius: 50%;
+        padding: 5px;
+        background-color: rgba(255,255,255,0.5);
+        transition: all ease 0.5s;
+    }
+
+    .categery-img a:hover img {
+        border: 5px solid #02a0ae;
+        padding: 0;
+    }
+
+    .categery-img a:hover {
+        color: #02a0ae;
+    }
+
+.navbar-fixed-top {
+    left: initial;
+    right: initial;
+}
+
+header {
+    width: 100%;
+    background: #fff;
+}
+
+.info-logo {
+    font-size: 12px;
+}
+
+.site-footer {
+    padding-right: 1em;
+}
+
+    .site-footer li a {
+        color: #646464;
+    }
+
+        .site-footer li a:hover {
+            color: #00a3ac;
+        }
+
+    .site-footer li {
+        color: #029fb2;
+        font-size: .9em;
+        font-weight: 300;
+        line-height: 2;
+    }
+
+.according .accordion {
+    background-color: #fff;
+    color: #444;
+    cursor: pointer;
+    padding: 17px 20px !important;
+    width: 100%;
+    border: none;
+    outline: 0;
+    font-size: 15px;
+    transition: .4s;
+    border-radius: 3px;
+    box-shadow: 0 -1px 1px 0 rgba(0,0,0,.05), 0 1px 5px 0 rgba(0,0,0,.15);
+    background-color: #fff;
+}
+
+.according .panel {
+    padding: 0 15px;
+    background-color: #fff;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .2s ease-out;
+    margin-bottom: 10px !important;
+    border-radius: 0 0 3px 3px;
+    box-shadow: 0 -1px 1px 0 rgba(0,0,0,.05), 0 1px 5px 0 rgba(0,0,0,.15);
+}
+
+.according .accordion:hover, .according .active {
+    background-color: #fff !important;
+    color: #444 !important;
+}
+
+    .according .accordion:hover:after, .according .active:after {
+        color: #444 !important;
+    }
+
+.fa-question-circle {
+    font-size: 2em;
+    vertical-align: bottom;
+    padding-left: 10px;
+    color: #00a2b7;
+}
+
+.sampleCodeDetail {
+    background-color: #20396a;
+    border-radius: 10px;
+    overflow: hidden;
+    direction: ltr;
+    text-align: left;
+}
+
+    .sampleCodeDetail code {
+        width: 100%;
+        display: block;
+        color: #ccc;
+        direction: ltr;
+        text-align: left;
+        font-size: 19px;
+        padding: 20px 10px;
+        margin: 0;
+        background: #20396a;
+    }
+
+    .sampleCodeDetail pre {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        direction: ltr;
+        text-align: left;
+        margin: 0;
+        color: #ccc;
+        padding: 0;
+        background-color: #20396a;
+        border: 0px solid #ccc;
+        border-radius: 0;
+        font-size: 16px;
+        line-height: 1.5em;
+    }
+
+    .sampleCodeDetail code .codeKW {
+        color: rgb(204, 153, 204);
+    }
+
+    .sampleCodeDetail code .codeStr {
+        color: rgb(153, 204, 153);
+    }
+
+    .sampleCodeDetail code .codeVar {
+        color: rgb(249,145,87);
+    }
+
+.webServiceDetail {
+    background-color: #fff;
+    box-shadow: 0 0 0px rgba(0, 0, 0, .16), 0px 0px 13px rgba(0, 0, 0, .1);
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.webServiceImg {
+    width: 100%;
+    padding: 10px 20px;
+}
+
+    .webServiceImg img {
+        width: 100%;
+    }
+
+.webServiceTxt {
+    padding: 10px 20px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.025);
+}
+
+    .webServiceTxt h3 {
+        font-size: 20px;
+        line-height: 33px;
+        color: #fc7832;
+    }
+
+    .webServiceTxt p {
+        font-size: 14px;
+    }
+
+.pricing-table {
+    background-color: #f1f1f1;
+    padding: 0 0 15px 0;
+    text-align: center;
+}
+
+.pricing-table {
+    position: relative;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+
+.column-1 .pricing-table__heading {
+    background-color: #038387;
+    padding: 1px 15px 19px 15px;
+    text-align: center;
+}
+
+.column-1 .pricing-table__price {
+    background-color: #00B7C3;
+    padding: 15px 0 23px 0;
+    text-align: center;
+}
+
+.column-1 .pricing-feature.item-included .item-bullet {
+    font-size: 14px;
+    width: 14px;
+    color: #038387;
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.column-1 .pricing-table__action .pricing-table-button {
+    background-color: #038387;
+    padding: 15px 30px 15px 30px;
+    border-radius: 0 0 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.column-2 .pricing-table__heading {
+    background-color: #6B69D6;
+    padding: 1px 15px 19px 15px;
+    text-align: center;
+}
+
+.column-2 .pricing-table__price {
+    background-color: #8E8CD8;
+    padding: 15px 0 23px 0;
+    text-align: center;
+}
+
+.column-2 .pricing-feature.item-included .item-bullet {
+    font-size: 14px;
+    width: 14px;
+    color: #6B69D6;
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.column-2 .pricing-table__action .pricing-table-button {
+    background-color: #6B69D6;
+    padding: 15px 30px 15px 30px;
+    border-radius: 0 0 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.column-3 .pricing-table__heading {
+    background-color: #BF0077;
+    padding: 1px 15px 19px 15px;
+    text-align: center;
+}
+
+.column-3 .pricing-table__price {
+    background-color: #C239B3;
+    padding: 15px 0 23px 0;
+    text-align: center;
+}
+
+.column-3 .pricing-feature.item-included .item-bullet {
+    font-size: 14px;
+    width: 14px;
+    color: #BF0077;
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.column-3 .pricing-table__action .pricing-table-button {
+    background-color: #BF0077;
+    padding: 15px 30px 15px 30px;
+    border-radius: 0 0 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.column-4 .pricing-table__heading {
+    background-color: #F7630C;
+    padding: 1px 15px 19px 15px;
+    text-align: center;
+}
+
+.column-4 .pricing-table__price {
+    background-color: #FF8C00;
+    padding: 15px 0 23px 0;
+    text-align: center;
+}
+
+.column-4 .pricing-feature.item-included .item-bullet {
+    font-size: 14px;
+    width: 14px;
+    color: #F7630C;
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.column-4 .pricing-table__action .pricing-table-button {
+    background-color: #F7630C;
+    padding: 15px 30px 15px 30px;
+    border-radius: 0 0 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.pricing-table__title {
+    color: #fff;
+    font-size: 26px;
+    font-weight: 300;
+    text-transform: none;
+}
+
+.pricing-table .pricing-table__title {
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.pricing-table__price-val {
+    font-size: 3vw;
+    line-height: 1.2em;
+    color: #fff;
+}
+
+.pricing-table__price-suffix {
+    font-size: 14px;
+    font-weight: 400;
+    font-style: italic;
+    color: #fff;
+    vertical-align: baseline;
+    display: block;
+}
+
+.pricing-table__features {
+    padding: 15px;
+    text-align: right;
+}
+
+.pricing-feature.item-included {
+    color: #777;
+}
+
+.pricing-feature.item-excluded {
+    color: #777;
+}
+
+.pricing-feature__inner {
+    display: -webkit-inline-box;
+    display: -webkit-inline-flex;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.pricing-feature.item-excluded .item-bullet {
+    font-size: 14px;
+    width: 14px;
+    color: #b9b9b9;
+    margin-left: 7px;
+    margin-right: 0;
+}
+
+.pricing-feature.item-excluded .pricing-feature__text {
+    text-decoration: line-through;
+}
+
+.pricing-table__action {
+    padding: 20px 0 0 0;
+}
+
+    .pricing-table__action .pricing-table-button:hover {
+        background-color: #777;
+    }
+
+.pricing-feature {
+    margin-bottom: 12px;
+}
+
+.pricing-table > * {
+    width: 100%;
+}
+
+.pricing-feature:before {
+    border-top-style: solid;
+    border-top-color: #ccc;
+    border-top-width: 1px;
+    margin-bottom: 12px;
+}
+
+.pricing-feature:not(:first-child):before {
+    content: "";
+    display: block;
+    height: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pricing-table__action-after a {
+    color: #333;
+}
+
+.title-h4 {
+    border-bottom: 1px solid;
+    padding-bottom: 5px;
+}
+
+.top-footer a {
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding-right: 10px;
+}
+
+.bottom-txt {
+    position: absolute;
+    bottom: 10px;
+    right: 0;
+    left: 0;
+}
+
+.top-txt {
+    margin-bottom: 45px;
+}
+
+.link-download {
+    display: block;
+    background: #FFC107;
+    color: #737373;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 85%;
+    margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 1024px) {
+    .navbar-nav > li:not(:first-child) {
+        border-right: 1px solid #bdbdbd !important;
+    }
+
+    nav.navbar.bootsnav ul.nav > li > a {
+        padding: 0.2vw 0.2vw !important;
+        color: #989898 !important;
+        background-color: transparent;
+        margin: 2px 0.2vw 2px 0.2vw !important;
+        font-size: 14px;
+        font-weight: normal !important;
+    }
+
+        nav.navbar.bootsnav ul.nav > li > a:hover {
+            color: #00a3ac !important;
+            border-radius: 8px;
+        }
+}
+
+@media(max-width:1024px) {
+    /*nav.navbar.bootsnav ul.nav > li > a {
+        padding: 0.3vw 0.3vw !important;
+        color: #989898 !important;
+        background-color: transparent;
+        margin: 2px 0.1vw 2px 0.1vw !important;
+        font-size: 0.9vw;
+    }*/
+
+    .timer-baner {
+        bottom: 1% !important;
+        right: -5% !important;
+        font-family: sans-serif;
+        transform: scale(0.6);
+    }
+
+    .block-sans, .endTime {
+        font-size: 9px !important;
+    }
+
+    .title-concert {
+        font-size: 14px !important;
+    }
+
+    .block1 {
+        height: 100px;
+        padding-top: 13%;
+        font-size: 11px;
+    }
+
+        .block1 img {
+            max-width: 30px;
+        }
+}
+
+@media (max-width: 992px) {
+    nav.navbar.bootsnav .navbar-toggle {
+        margin-top: 0px !important;
+        background-color: transparent !important;
+        margin-right: 748px !important;
+        margin-left: 0 !important
+    }
+}
+
+@media (max-width: 768px) {
+    .listSans .list-group-width {
+        height: 185px !important;
+    }
+
+    .main-box1 .title-box {
+        font-size: 16px;
+    }
+
+        .main-box1 .title-box:before {
+            width: 24px;
+        }
+
+    nav .navbar.bootsnav.navbar-mobile ul.nav > li > a {
+        color: #333 !important;
+    }
+
+    .black {
+        min-height: 60px;
+        background: linear-gradient(to bottom, #1b2a49 0%, #1b2a49 50%, #153d6c 51%, #153d6c 100%);
+        z-index: 5;
+    }
+
+    .Plctopmenu {
+        height: auto !important;
+        z-index: 5
+    }
+
+
+    .top-img {
+        position: static;
+        bottom: 0;
+    }
+
+    .bg-main {
+        position: relative;
+    }
+
+    .flex {
+        min-height: 80px;
+    }
+
+    .col-sm-3.bg-pink {
+        width: 25% !important;
+    }
+
+
+
+    .fullPage {
+        width: 100%;
+    }
+
+    hr.pink {
+        display: none;
+    }
+}
+
+@media(max-width:425px) {
+    .comming-soon-Rate {
+        height: 55px;
+        width: 55px;
+        top: -7px !important;
+        left: 10px !important;
+        background-size: 100% 100%;
+    }
+
+    .soldOut {
+        background-image: url(../images/soldout.png);
+        width: 55px;
+        background-size: contain;
+        top: 0 !important;
+        left: 9px !important;
+    }
+
+    /*.spnSans {
+        width: 30%;
+    }
+
+    .title-concert, .block-sans {
+        width: 70%;
+        margin-right: 30% !important;
+    }
+
+    .endTime {
+        width: 61%;
+        margin-right: 30% !important;
+    }*/
+
+    .block-sans, .endTime {
+        line-height: 11px !important;
+        font-size: 11px !important;
+    }
+
+    .zoomContainer, .zoominner img {
+        height: 200px !important
+    }
+
+    #header_top ul li a {
+        font-size: 8px
+    }
+
+    .Sitemap h1,
+    .Sitemap h2 {
+        font-size: 13px !important
+    }
+
+    ul.domtabs li {
+        font-size: 11px !important
+    }
+
+    .slider-home #slider, .slider-home #slider img {
+        height: 200px !important;
+    }
+
+    .nivo-caption {
+        font-size: 18px !important;
+        width: 100% !important;
+    }
+
+    .img-radio {
+        max-width: 15px !important;
+        max-height: 15px !important;
+    }
+
+    .pd-15 {
+        padding: 10px;
+    }
+
+    .pr-mod .carousel {
+        padding: 0 7px !important;
+    }
+
+    .header_top ul li a {
+        padding: 0px 3px 2px !important;
+        font-size: 12px !important;
+    }
+
+    .block1 {
+        height: 135px;
+        padding-top: 6%;
+        font-size: 12px;
+        width: 135px;
+        margin: 0 auto !important;
+        display: block;
+        float: none;
+    }
+
+        .block1 img {
+            width: 50px;
+        }
+
+    .img-head img {
+        float: left;
+    }
+
+    .flex {
+        min-height: 60px;
+    }
+
+    .col-xs-2.bg-pink {
+        width: 16.66666667% !important;
+    }
+
+    .Image-timer {
+        border-radius: 2em;
+        padding: 7px;
+    }
+
+    .link-black {
+        border-radius: 2em;
+    }
+
+    .top-icons {
+        font-size: 22px;
+        padding-right: 6%;
+    }
+
+    .title-page {
+        font-size: 10px;
+        padding: 0;
+        top: 20px;
+    }
+
+        .title-page::before {
+            position: relative;
+            top: 10px;
+        }
+
+    .main-box1 .body-box {
+        padding: 2% 0%;
+        border-radius: 2em;
+    }
+
+    .concertEvent .thumbnail {
+        border-radius: 3em 3em 3em 3em;
+    }
+
+    .list-concert-img {
+        border-radius: 3em 3em 0 0;
+    }
+
+    .detail-list-concert {
+        border-radius: 3em;
+    }
+
+    .spnSans {
+        border-radius: 0 2em 2em 0;
+    }
+
+    .baner-concert .theme-default, .baner-concert {
+        border-radius: 2em;
+        padding: 10px !important;
+    }
+
+        .baner-concert .theme-default .nivoSlider, .baner-concert .theme-default .nivoSlider .nivo-main-image {
+            border-radius: 2em;
+        }
+
+    .BlogPost-main, .ListConcert, .listReserv, .News-main, .RSS-NEWS, .listNews, .listPost, .main-film, .main-gallery, .ticket-main, .Menu-pg, .ContactUs {
+        border-radius: 2em !important;
+    }
+
+    .form-build textarea {
+        width: 100% !important
+    }
+
+    .Refresh {
+        margin-left: 0 !important;
+        margin-right: 2px !important;
+    }
+
+    .icon-color {
+        vertical-align: initial !important;
+    }
+
+    .concert-title {
+        top: -70px;
+        font-size: 13px !important;
+    }
+
+    .parent-img {
+        padding-top: 84% !important;
+    }
+
+    .top-img {
+        top: -20px !important;
+        position: relative;
+    }
+
+    .help .telegram2 {
+        top: 172px;
+    }
+
+    .help .fa-instagram {
+        top: 259px;
+    }
+
+    .fix-h {
+        min-height: 1100px !important;
+    }
+}

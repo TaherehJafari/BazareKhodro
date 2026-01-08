@@ -1,0 +1,29 @@
+﻿.title-sample {
+    background: #005690;
+    padding:8px;
+    color: #fff;
+    border-radius: 5px;
+    -o-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -khtml-border-radius: 5px;
+    border: 1px solid #4ba1db;
+    min-height: 23px;
+    box-shadow: 1px 1px 1px #eee;
+    -o-box-shadow: 1px 1px 1px #eee;
+    -moz-box-shadow: 1px 1px 1px #eee;
+    -ms-box-shadow: 1px 1px 1px #eee;
+    -webkit-box-shadow: 1px 1px 1px #eee;
+    -khtml-box-shadow: 1px 1px 1px #eee;
+    position: relative;
+    text-align: initial;
+}
+.title-sample h4{
+    margin:0;
+}
+.content-sample{
+    padding:5px;
+    text-align: initial;
+}
+

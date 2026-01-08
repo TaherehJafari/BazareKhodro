@@ -1,0 +1,1483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccsecDenaid" xml:space="preserve">
+    <value>شما دسترسی به این صفحه ندارید </value>
+  </data>
+  <data name="ActiveForm" xml:space="preserve">
+    <value>زمان فعالسازی فرم  {0}  از تاریخ {1}  {2}  می باشد</value>
+  </data>
+  <data name="AddBasket" xml:space="preserve">
+    <value>اضافه به سبد کالا</value>
+  </data>
+  <data name="Ascending" xml:space="preserve">
+    <value>صعودی</value>
+  </data>
+  <data name="AttachedFile" xml:space="preserve">
+    <value>فایل ضمیمه</value>
+  </data>
+  <data name="AvailableProduct" xml:space="preserve">
+    <value>در صورتی که کالا موجود شد اطلاع دهید</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>بازگشت</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>انصراف</value>
+  </data>
+  <data name="CaptchaError" xml:space="preserve">
+    <value>تصویر امنیتی وارد شده اشتباه است</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>تغییر رمز عبور</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>دیدگاه ها</value>
+  </data>
+  <data name="Confirmpassword" xml:space="preserve">
+    <value>تکرار رمز صحیح نیست</value>
+  </data>
+  <data name="CreateDate" xml:space="preserve">
+    <value>تاریخ ایجاد</value>
+  </data>
+  <data name="Creator" xml:space="preserve">
+    <value>ایجاد کننده</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>روز</value>
+  </data>
+  <data name="DeActiveForm" xml:space="preserve">
+    <value> فرم  {0}  از تاریخ {1}  {2}  غیر فعال می باشد</value>
+  </data>
+  <data name="DeactiveUserName" xml:space="preserve">
+    <value>نام کاربری شما غیرفعال می باشد</value>
+  </data>
+  <data name="Descending" xml:space="preserve">
+    <value>نزولی</value>
+  </data>
+  <data name="Discount" xml:space="preserve">
+    <value>تخفیف</value>
+  </data>
+  <data name="doesNotHaveProduct" xml:space="preserve">
+    <value>ندارد</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>دانلود</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ایمیل</value>
+  </data>
+  <data name="End" xml:space="preserve">
+    <value>آخر</value>
+  </data>
+  <data name="EndOfDiscount" xml:space="preserve">
+    <value>تمام شد</value>
+  </data>
+  <data name="EnterMobileOrEmail" xml:space="preserve">
+    <value>ایمیل یا موبایل خود را وارد کنید</value>
+  </data>
+  <data name="EnterNumberForm" xml:space="preserve">
+    <value>مقدار وارد شده باید بین  {0} و {1}  باشد</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>سایز فایل مجاز نیست</value>
+  </data>
+  <data name="FormatMessage" xml:space="preserve">
+    <value>فرمت وارد شده اشتباه است</value>
+  </data>
+  <data name="FormatMessageForm" xml:space="preserve">
+    <value>فرمت وارد شده برای  فیلد  {0}  صحیح نمی باشد</value>
+  </data>
+  <data name="GetPass" xml:space="preserve">
+    <value>جهت مشاهده متن، رمز عبور را وارد کنید</value>
+  </data>
+  <data name="HasProduct" xml:space="preserve">
+    <value>دارد</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>ساعت</value>
+  </data>
+  <data name="IncorrectPass" xml:space="preserve">
+    <value>پسورد شما صحیح نمی باشد</value>
+  </data>
+  <data name="InvalidUserOrPass" xml:space="preserve">
+    <value>رمز عبور یا شناسه کاربری صحیح نمی باشد</value>
+  </data>
+  <data name="keywords" xml:space="preserve">
+    <value>برچسب ها</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>نام خانوادگی</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>ورود</value>
+  </data>
+  <data name="MaximumValueForm" xml:space="preserve">
+    <value>حداکثر مقدار مجاز{0} می باشد</value>
+  </data>
+  <data name="MinimomOrder" xml:space="preserve">
+    <value>حداقل تعداد کالا جهت سفارش {0}  می باشد و سفارش شما تا {1} روز دیگر اماده تحویل است</value>
+  </data>
+  <data name="MinimumValueForm" xml:space="preserve">
+    <value>حداقل مقدار مجاز{0} می باشد</value>
+  </data>
+  <data name="Mobile" xml:space="preserve">
+    <value>موبایل</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>نام</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>رمز عبور جدید</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>اخبار</value>
+  </data>
+  <data name="NewsTopics" xml:space="preserve">
+    <value>موضوعات خبری</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>بعدی</value>
+  </data>
+  <data name="NoProduct" xml:space="preserve">
+    <value>کالا موجود نیست</value>
+  </data>
+  <data name="NumberValid" xml:space="preserve">
+    <value>فقط عدد وارد شود</value>
+  </data>
+  <data name="NumberValidForm" xml:space="preserve">
+    <value>در فیلد {0}  فقط عدد وارد کنید</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>رمز عبور قبلی</value>
+  </data>
+  <data name="Online" xml:space="preserve">
+    <value>افراد آنلاین</value>
+  </data>
+  <data name="OpinionProduct" xml:space="preserve">
+    <value>نظر شما درباره این محصول چیست؟</value>
+  </data>
+  <data name="OpinionText" xml:space="preserve">
+    <value>نظر شما درباره این مطلب</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>سفارش</value>
+  </data>
+  <data name="OrderBy" xml:space="preserve">
+    <value>مرتب سازی بر اساس</value>
+  </data>
+  <data name="OrderProduct" xml:space="preserve">
+    <value>کالا موجود نیست، در صورتی که مایلید سفارش دهید</value>
+  </data>
+  <data name="Part" xml:space="preserve">
+    <value>بخش</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>رمز عبور</value>
+  </data>
+  <data name="PasswordSuccessfullyRegistered" xml:space="preserve">
+    <value>رمز عبور جدید با موفقیت ثبت شد</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>قبل</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>قیمت</value>
+  </data>
+  <data name="ProductDetail" xml:space="preserve">
+    <value>جزئیات کالا</value>
+  </data>
+  <data name="Ratings" xml:space="preserve">
+    <value>نظر دهی</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>ادامه مطلب</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>عضویت</value>
+  </data>
+  <data name="RegisterForm" xml:space="preserve">
+    <value>کاربر گرامی شما به این قسمت دسترسی ندارید.لطفا وارد سیستم شوید یا ثبت نام نمائید</value>
+  </data>
+  <data name="RegistrationWasSuccessful" xml:space="preserve">
+    <value>ثبت با موفقیت انجام شد</value>
+  </data>
+  <data name="RelatedProducts" xml:space="preserve">
+    <value>محصولات مرتبط</value>
+  </data>
+  <data name="RepeatNew" xml:space="preserve">
+    <value>تکرار رمز عبور جدید</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>نتایج</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>ثبت</value>
+  </data>
+  <data name="SaveRecordForm" xml:space="preserve">
+    <value>مقداری برای ثبت یافت نشد</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>جست و جو</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>انتخاب کنید</value>
+  </data>
+  <data name="SelectFile" xml:space="preserve">
+    <value>فایل انتخاب شود</value>
+  </data>
+  <data name="ShowAvailableProduct" xml:space="preserve">
+    <value>فقط نمایش کالاهای موجود</value>
+  </data>
+  <data name="Special" xml:space="preserve">
+    <value>ویژه</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>شروع</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>دسته بندی</value>
+  </data>
+  <data name="SummaryStatistics" xml:space="preserve">
+    <value>خلاصه آمار سایت</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>توضیحات</value>
+  </data>
+  <data name="ThePasswordNotCorrect" xml:space="preserve">
+    <value>رمز عبور وارد شده صحیح نیست</value>
+  </data>
+  <data name="TotalVisitor" xml:space="preserve">
+    <value>بازدید کل</value>
+  </data>
+  <data name="TrackingCode" xml:space="preserve">
+    <value>کد رهگیری</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>شناسه کاربری</value>
+  </data>
+  <data name="Validextension" xml:space="preserve">
+    <value>پسوند فایل مجاز نیست</value>
+  </data>
+  <data name="ViewProduct" xml:space="preserve">
+    <value>مشخصات کالا</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>مشاهده</value>
+  </data>
+  <data name="VisitorsToday" xml:space="preserve">
+    <value>بازدید امروز</value>
+  </data>
+  <data name="VisitorsYesterday" xml:space="preserve">
+    <value>بازدید دیروز</value>
+  </data>
+  <data name="BlogPosts" xml:space="preserve">
+    <value>پست مطالب</value>
+  </data>
+  <data name="ErrorDelete" xml:space="preserve">
+    <value>خطا : حذف انجام نشد</value>
+  </data>
+  <data name="ErrorRegistration" xml:space="preserve">
+    <value>خطا در ثبت اطلاعات</value>
+  </data>
+  <data name="Filename" xml:space="preserve">
+    <value>نام فایل</value>
+  </data>
+  <data name="MainQuestion" xml:space="preserve">
+    <value>سوال اصلی</value>
+  </data>
+  <data name="NoInformation" xml:space="preserve">
+    <value>هیچ اطلاعاتی ثبت نشده است</value>
+  </data>
+  <data name="PostComment" xml:space="preserve">
+    <value>ارسال نظر</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>اولویت</value>
+  </data>
+  <data name="PrivateQuestions" xml:space="preserve">
+    <value>سوال خصوصی</value>
+  </data>
+  <data name="Read" xml:space="preserve">
+    <value>خوانده شده</value>
+  </data>
+  <data name="RemovalSuccessful" xml:space="preserve">
+    <value>حذف با موفقیت انجام شد</value>
+  </data>
+  <data name="Response" xml:space="preserve">
+    <value>پاسخ</value>
+  </data>
+  <data name="SendFile" xml:space="preserve">
+    <value>ارسال فایل</value>
+  </data>
+  <data name="status" xml:space="preserve">
+    <value>وضعیت</value>
+  </data>
+  <data name="SuccessfullyTracking" xml:space="preserve">
+    <value>ثبت اطلاعات شما با موفقیت انجام شد کد رهگیری شما {0} می باشد</value>
+  </data>
+  <data name="Unread" xml:space="preserve">
+    <value>خوانده نشده</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>پاسخ</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>عنوان</value>
+  </data>
+  <data name="Accountnumber" xml:space="preserve">
+    <value>شماره حساب</value>
+  </data>
+  <data name="Adress" xml:space="preserve">
+    <value>آدرس</value>
+  </data>
+  <data name="Basket" xml:space="preserve">
+    <value>سبـدخریـد</value>
+  </data>
+  <data name="City" xml:space="preserve">
+    <value>شهر</value>
+  </data>
+  <data name="ConfirmPass" xml:space="preserve">
+    <value>تکرار رمزعبور</value>
+  </data>
+  <data name="CreateLink" xml:space="preserve">
+    <value>ایجاد لینک</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>ویرایش پروفایل</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="Groupsproducts" xml:space="preserve">
+    <value>گروه محصولات</value>
+  </data>
+  <data name="MobilePhone" xml:space="preserve">
+    <value>موبایل</value>
+  </data>
+  <data name="MyAccount" xml:space="preserve">
+    <value>حساب کاربری من</value>
+  </data>
+  <data name="NotFindGroupCategory" xml:space="preserve">
+    <value>موردی در میان گروه های کالا یافت نشد</value>
+  </data>
+  <data name="NotFoundNews" xml:space="preserve">
+    <value>خبری یافت نشد</value>
+  </data>
+  <data name="Phonenumber" xml:space="preserve">
+    <value>شماره تماس</value>
+  </data>
+  <data name="Postalcode" xml:space="preserve">
+    <value>کد پستی</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>محصولات</value>
+  </data>
+  <data name="Productnofound" xml:space="preserve">
+    <value>کالایی یافت نشد</value>
+  </data>
+  <data name="Province" xml:space="preserve">
+    <value>استان</value>
+  </data>
+  <data name="ReagentsID" xml:space="preserve">
+    <value>شناسه معرف</value>
+  </data>
+  <data name="Registrationcode" xml:space="preserve">
+    <value>کد ثبت نام</value>
+  </data>
+  <data name="Selectone" xml:space="preserve">
+    <value>انتخاب کنید</value>
+  </data>
+  <data name="Shopinglist" xml:space="preserve">
+    <value>لیست خرید</value>
+  </data>
+  <data name="SubmitTicket" xml:space="preserve">
+    <value>ارسال تیکت</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>خوش آمدید</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>تماس با ما</value>
+  </data>
+  <data name="IncorrectLink" xml:space="preserve">
+    <value>کاربر گرامی لینک وارد شده صحیح نیست</value>
+  </data>
+  <data name="Links" xml:space="preserve">
+    <value>پیوند ها</value>
+  </data>
+  <data name="NumberofVotes" xml:space="preserve">
+    <value>تعداد رای</value>
+  </data>
+  <data name="PhotoGallery" xml:space="preserve">
+    <value>گالری تصاویر</value>
+  </data>
+  <data name="ReagentstobeEntered" xml:space="preserve">
+    <value>معرف وارد شود</value>
+  </data>
+  <data name="Recordonthepage" xml:space="preserve">
+    <value>رکورد در صفحه</value>
+  </data>
+  <data name="Rss" xml:space="preserve">
+    <value>خبرخوان</value>
+  </data>
+  <data name="Survey" xml:space="preserve">
+    <value>نظرسنجی</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>ویدیو‌ها</value>
+  </data>
+  <data name="FrequentlyAskedQuestions" xml:space="preserve">
+    <value>سوالات متداول</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>از</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>صفحه</value>
+  </data>
+  <data name="ActiveQuestions" xml:space="preserve">
+    <value>سوالات فعال</value>
+  </data>
+  <data name="Groupsofgoods" xml:space="preserve">
+    <value>گروه محصولات</value>
+  </data>
+  <data name="Menu" xml:space="preserve">
+    <value>منو</value>
+  </data>
+  <data name="NotFindCategory" xml:space="preserve">
+    <value>موردی در میان گروه های کالا یافت نشد</value>
+  </data>
+  <data name="NotFindmenu" xml:space="preserve">
+    <value>موردی در میان منو یافت نشد</value>
+  </data>
+  <data name="NotFindNews" xml:space="preserve">
+    <value>موردی در میان خبرها یافت نشد</value>
+  </data>
+  <data name="NotFindProduct" xml:space="preserve">
+    <value>موردی در میان کالا ها یافت نشد</value>
+  </data>
+  <data name="OrderMinProduct" xml:space="preserve">
+    <value>کاربر گرامی حداقل تعدادسفارش برای این کالا {0}  می باشد  </value>
+  </data>
+  <data name="Soon" xml:space="preserve">
+    <value>بزودی</value>
+  </data>
+  <data name="ComingSoon" xml:space="preserve">
+    <value>به زودی</value>
+  </data>
+  <data name="FormatTime" xml:space="preserve">
+    <value>فرمت زمان  باید به صورت ساعت:دقیقه باشد</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>ویرایش</value>
+  </data>
+  <data name="EnterNumber" xml:space="preserve">
+    <value>مقدار مجاز{0} رقم  می باشد</value>
+  </data>
+  <data name="Form" xml:space="preserve">
+    <value>فرم</value>
+  </data>
+  <data name="String1" xml:space="preserve">
+    <value>کد پیگیری</value>
+  </data>
+  <data name="BillOfForms" xml:space="preserve">
+    <value>صورتحساب فرم ها</value>
+  </data>
+  <data name="InternetShop" xml:space="preserve">
+    <value>فروشگاه اینترنتی</value>
+  </data>
+  <data name="ListOfForms" xml:space="preserve">
+    <value>لیست فرم ها</value>
+  </data>
+  <data name="MemberInNewsletters" xml:space="preserve">
+    <value>عضویت در خبرنامه</value>
+  </data>
+  <data name="OnlineShopMagazine" xml:space="preserve">
+    <value>مجله اینترنتی فروشگاه</value>
+  </data>
+  <data name="OurCredit" xml:space="preserve">
+    <value>موجودی شما</value>
+  </data>
+  <data name="SendTicket" xml:space="preserve">
+    <value>ارسال تیکت</value>
+  </data>
+  <data name="SiteMap" xml:space="preserve">
+    <value>نقشه سایت</value>
+  </data>
+  <data name="TransactionList" xml:space="preserve">
+    <value>لیست تراکنش ها</value>
+  </data>
+  <data name="NotFoundItem" xml:space="preserve">
+    <value>موردی یافت نشد</value>
+  </data>
+  <data name="DuplicateRecordForm" xml:space="preserve">
+    <value>مقدار وارد شده برای فیلد  {0} تکراری است</value>
+  </data>
+  <data name="ChangeProfile" xml:space="preserve">
+    <value>تغیر مشخصات</value>
+  </data>
+  <data name="KeywordReleted" xml:space="preserve">
+    <value>برچسب های مرتبط</value>
+  </data>
+  <data name="Events" xml:space="preserve">
+    <value>برنامه ها</value>
+  </data>
+  <data name="EventsCat" xml:space="preserve">
+    <value>دسته بندی برنامه ها</value>
+  </data>
+  <data name="buttoncheck" xml:space="preserve">
+    <value>چک کردن</value>
+  </data>
+  <data name="NationalCode" xml:space="preserve">
+    <value>کد ملی</value>
+  </data>
+  <data name="LevelTitle" xml:space="preserve">
+    <value>عنوان سطح</value>
+  </data>
+  <data name="LevelUp" xml:space="preserve">
+    <value>ارتقاء سطح عضویت</value>
+  </data>
+  <data name="MembershipFee" xml:space="preserve">
+    <value>هزینه عضویت</value>
+  </data>
+  <data name="SelectBank" xml:space="preserve">
+    <value>انتخاب بانک</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>پسندیدم</value>
+  </data>
+  <data name="VisitCount" xml:space="preserve">
+    <value>تعداد بازدید</value>
+  </data>
+  <data name="ShareOnFacebook" xml:space="preserve">
+    <value>ارسال در فیس بوک</value>
+  </data>
+  <data name="ShareOnGooglePlus" xml:space="preserve">
+    <value>ارسال در گوگل پلاس</value>
+  </data>
+  <data name="ShareOnTelegram" xml:space="preserve">
+    <value>ارسال در تلگرام</value>
+  </data>
+  <data name="ShareOnTwitter" xml:space="preserve">
+    <value>ارسال در توئیتر</value>
+  </data>
+  <data name="GenerateShareScript" xml:space="preserve">
+    <value>تولید کد</value>
+  </data>
+  <data name="SharingInSocialMedia" xml:space="preserve">
+    <value>دریافت کد مربوط به ارسال محتوا در رسانه های ارتباط جمعی</value>
+  </data>
+  <data name="FreeConsultation" xml:space="preserve">
+    <value>دریافت کد مربوط به مشاوره رایگان تلفنی</value>
+  </data>
+  <data name="BrithDay" xml:space="preserve">
+    <value>تاریخ تولد</value>
+  </data>
+  <data name="Captcha" xml:space="preserve">
+    <value>تصویر امنیتی</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>توضیحات</value>
+  </data>
+  <data name="FieldRequeired" xml:space="preserve">
+    <value>فیلد اجباری است</value>
+  </data>
+  <data name="IntroductionMehthod" xml:space="preserve">
+    <value>نحوه آشنایی</value>
+  </data>
+  <data name="MembershipLevels" xml:space="preserve">
+    <value>سطوح عضویت</value>
+  </data>
+  <data name="PasswordType" xml:space="preserve">
+    <value>نوع رمز عبور</value>
+  </data>
+  <data name="PrimeryRegistration" xml:space="preserve">
+    <value>ثبت نام اولیه</value>
+  </data>
+  <data name="SecondaryRegistration" xml:space="preserve">
+    <value>موارد تکمیلی</value>
+  </data>
+  <data name="SendToEmail" xml:space="preserve">
+    <value>ارسال به ایمیل کاربر</value>
+  </data>
+  <data name="SendToMobile" xml:space="preserve">
+    <value>ارسال به موبایل کاربر</value>
+  </data>
+  <data name="TypeByUser" xml:space="preserve">
+    <value>توسط کاربر وارد شود</value>
+  </data>
+  <data name="UserNameType" xml:space="preserve">
+    <value>نوع نام کاربری</value>
+  </data>
+  <data name="ShowOrder" xml:space="preserve">
+    <value>ترتیب نمایش</value>
+  </data>
+  <data name="UserTitle" xml:space="preserve">
+    <value>عنوان قابل نمایش به کاربر</value>
+  </data>
+  <data name="FieldTitle" xml:space="preserve">
+    <value>عنوان فیلد</value>
+  </data>
+  <data name="EnterRecivedPass" xml:space="preserve">
+    <value>لطفا رمزعبور ارسال شده را وارد نمایید</value>
+  </data>
+  <data name="ProductPrice" xml:space="preserve">
+    <value>قیمت خود کالا</value>
+  </data>
+  <data name="ProductPriceDecrease" xml:space="preserve">
+    <value>افزودن به قیمت کالا</value>
+  </data>
+  <data name="ProductPriceIncrease" xml:space="preserve">
+    <value>کسر از قیمت کالا</value>
+  </data>
+  <data name="PropertyPrice" xml:space="preserve">
+    <value>قیمت با این ویژگی</value>
+  </data>
+  <data name="ConferenceFollowUp" xml:space="preserve">
+    <value>پیگیری درخواست های مشاوره</value>
+  </data>
+  <data name="ConferenceRequest" xml:space="preserve">
+    <value>درخواست مشاوره</value>
+  </data>
+  <data name="MegaMenu" xml:space="preserve">
+    <value>مگا منو</value>
+  </data>
+  <data name="ParentChildMenu" xml:space="preserve">
+    <value>منو آبشاری</value>
+  </data>
+  <data name="GalleryFilm" xml:space="preserve">
+    <value>فیلم ها</value>
+  </data>
+  <data name="ReagentEmail" xml:space="preserve">
+    <value>ایمیل معرف را وارد نمایید</value>
+  </data>
+  <data name="Producer" xml:space="preserve">
+    <value>فروشنده</value>
+  </data>
+  <data name="NotAvailableWithProp" xml:space="preserve">
+    <value>کالا با این مشخصات موجود نمیباشد</value>
+  </data>
+  <data name="MainTheme" xml:space="preserve">
+    <value>تم اصلی سایت</value>
+  </data>
+  <data name="PreparatorTheme" xml:space="preserve">
+    <value>تم تهیه کننده</value>
+  </data>
+  <data name="ProducerTheme" xml:space="preserve">
+    <value>تم توزیع کننده</value>
+  </data>
+  <data name="DenyedRequest" xml:space="preserve">
+    <value>رد درخواست</value>
+  </data>
+  <data name="NotChecked" xml:space="preserve">
+    <value>بررسی نشده</value>
+  </data>
+  <data name="Payed" xml:space="preserve">
+    <value>پرداخت شده</value>
+  </data>
+  <data name="ApplyDiscount" xml:space="preserve">
+    <value>ثبت کد تخفیف</value>
+  </data>
+  <data name="ProductsCategorization" xml:space="preserve">
+    <value>دسته بندی محصولات</value>
+  </data>
+  <data name="ReplyToComment" xml:space="preserve">
+    <value>پاسخ به نظر</value>
+  </data>
+  <data name="SubmitComment" xml:space="preserve">
+    <value>ثبت نظر</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>مقایسه</value>
+  </data>
+  <data name="MaxToCompare" xml:space="preserve">
+    <value>انتخاب حداکثر 4 کالا</value>
+  </data>
+  <data name="Object" xml:space="preserve">
+    <value>کالا</value>
+  </data>
+  <data name="MoreProducts" xml:space="preserve">
+    <value>محصولات بیشتر</value>
+  </data>
+  <data name="AddToCompare" xml:space="preserve">
+    <value>افزودن کالا به لیست مقایسه</value>
+  </data>
+  <data name="ViewAndBuyProduct" xml:space="preserve">
+    <value>مشاهده و  خرید محصول</value>
+  </data>
+  <data name="UserPanel" xml:space="preserve">
+    <value>پنل کاربری</value>
+  </data>
+  <data name="Friday" xml:space="preserve">
+    <value>جمعه</value>
+  </data>
+  <data name="Monday" xml:space="preserve">
+    <value>دوشنبه</value>
+  </data>
+  <data name="Saturday" xml:space="preserve">
+    <value>شنبه</value>
+  </data>
+  <data name="Sunday" xml:space="preserve">
+    <value>یک شنبه</value>
+  </data>
+  <data name="Thursday" xml:space="preserve">
+    <value>پنج شنبه</value>
+  </data>
+  <data name="Tuesday" xml:space="preserve">
+    <value>سه شنبه</value>
+  </data>
+  <data name="Wednesday" xml:space="preserve">
+    <value>چهارشنبه</value>
+  </data>
+  <data name="MyAdvertises" xml:space="preserve">
+    <value>آگهی های من</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>فقط فوری ها</value>
+  </data>
+  <data name="HasImage" xml:space="preserve">
+    <value>فقط عکس دار ها</value>
+  </data>
+  <data name="AdvertiseCategory" xml:space="preserve">
+    <value>دسته بندی آگهی ها</value>
+  </data>
+  <data name="NotFindAdvertise" xml:space="preserve">
+    <value>موردی در میان آگهی ها یافت نشد</value>
+  </data>
+  <data name="VisitRequest" xml:space="preserve">
+    <value>درخواست بازدید</value>
+  </data>
+  <data name="SelectPlace" xml:space="preserve">
+    <value>مکان مورد نظر</value>
+  </data>
+  <data name="MyDashboard" xml:space="preserve">
+    <value>پنل کاربری من</value>
+  </data>
+  <data name="Acticle" xml:space="preserve">
+    <value>مقالات</value>
+  </data>
+  <data name="Shop" xml:space="preserve">
+    <value>فروشگاه</value>
+  </data>
+  <data name="CounselingCenters" xml:space="preserve">
+    <value>مشاورین</value>
+  </data>
+  <data name="IsPrivate" xml:space="preserve">
+    <value>به صورت خصوصی برای مدیر نمایش داده شود</value>
+  </data>
+  <data name="Advertisment" xml:space="preserve">
+    <value>آگهی ها</value>
+  </data>
+  <data name="BlogPost" xml:space="preserve">
+    <value>پست مطالب</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>گروه محصولات</value>
+  </data>
+  <data name="GalleryImage" xml:space="preserve">
+    <value>گالری تصاویر</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>اطلاعات متنی</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>لینک</value>
+  </data>
+  <data name="Poll" xml:space="preserve">
+    <value>نظرسنجی</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>تیکت ها</value>
+  </data>
+  <data name="Concert" xml:space="preserve">
+    <value>کنسرت</value>
+  </data>
+  <data name="Sessions" xml:space="preserve">
+    <value>جلسات</value>
+  </data>
+  <data name="Norecords" xml:space="preserve">
+    <value>هیچ رکوردی برای نمایش یافت نشد</value>
+  </data>
+  <data name="BuyTicketDes" xml:space="preserve">
+    <value>اگر بلیت را برای فرد دیگری تهیه مینمایید، مشخصات ایشان را وارد کنید.</value>
+  </data>
+  <data name="BuyTicketForMyself" xml:space="preserve">
+    <value>خرید بلیت برای خودم</value>
+  </data>
+  <data name="BuyTicketForSomeOne" xml:space="preserve">
+    <value>خرید بلیت برای شخص دیگری</value>
+  </data>
+  <data name="BuyTicketsOnline" xml:space="preserve">
+    <value>خرید اینترنتی بلیت</value>
+  </data>
+  <data name="CaptchaDes" xml:space="preserve">
+    <value>در صورت ناخوانا بودن روی تصویر کلیک کنید.</value>
+  </data>
+  <data name="ChairNumber" xml:space="preserve">
+    <value>شماره صندلی</value>
+  </data>
+  <data name="ChairType" xml:space="preserve">
+    <value>نوع صندلی</value>
+  </data>
+  <data name="CheckDiscountCode" xml:space="preserve">
+    <value>بررسی کد تخفیف</value>
+  </data>
+  <data name="ConfirmAndPay" xml:space="preserve">
+    <value>تایید و پرداخت</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>ثبت و ادامه</value>
+  </data>
+  <data name="CountTicket" xml:space="preserve">
+    <value>تعداد بلیت</value>
+  </data>
+  <data name="DiscountCode" xml:space="preserve">
+    <value>کد تخفیف</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>نمایش</value>
+  </data>
+  <data name="Entry" xml:space="preserve">
+    <value>ورود</value>
+  </data>
+  <data name="EventNotActive" xml:space="preserve">
+    <value>برنامه غیر فعال می باشد</value>
+  </data>
+  <data name="GetTicket" xml:space="preserve">
+    <value>دریافت بلیت</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>گروهی</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>در حال بارگزاری ...</value>
+  </data>
+  <data name="PaymentMethod" xml:space="preserve">
+    <value>روش پرداخت</value>
+  </data>
+  <data name="Place" xml:space="preserve">
+    <value>غرفه</value>
+  </data>
+  <data name="PositionImage" xml:space="preserve">
+    <value>تصویر جایگاه</value>
+  </data>
+  <data name="Reserve" xml:space="preserve">
+    <value>رزرو</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>بازگشت</value>
+  </data>
+  <data name="Row" xml:space="preserve">
+    <value>ردیف</value>
+  </data>
+  <data name="SalseFinish" xml:space="preserve">
+    <value>فروش این برنامه به پایان رسیده است</value>
+  </data>
+  <data name="SelectChairDes" xml:space="preserve">
+    <value>برای دیدن مشخصات صندلی، ماوس را بر روی آن نگه دارید.
+برای انتخاب صندلی و خرید آن، بر روی آن کلیک کنید و برای حذف آن از سبد خرید، میتوانید دوباره روی آن صندلی، کلیک نمایید.</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>نمایش</value>
+  </data>
+  <data name="ShowSeatPosition" xml:space="preserve">
+    <value>نمایش جایگاه صندلی</value>
+  </data>
+  <data name="SignIn" xml:space="preserve">
+    <value>عضو  هستید؟</value>
+  </data>
+  <data name="SigningIn" xml:space="preserve">
+    <value>ورود</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>تازه وارد هستید؟</value>
+  </data>
+  <data name="SignUpDes" xml:space="preserve">
+    <value>برای تکمیل عملیات خود ثبت نام کنید</value>
+  </data>
+  <data name="SingInDes" xml:space="preserve">
+    <value>برای تکمیل عملیات خود وارد شوید</value>
+  </data>
+  <data name="Single" xml:space="preserve">
+    <value>تکی</value>
+  </data>
+  <data name="Sold" xml:space="preserve">
+    <value>فروخته شده</value>
+  </data>
+  <data name="TicketPrices" xml:space="preserve">
+    <value>قیمت بلیت ها</value>
+  </data>
+  <data name="TicketPrintingMethod" xml:space="preserve">
+    <value>روش چاپ بلیت</value>
+  </data>
+  <data name="TicketType" xml:space="preserve">
+    <value>نوع بلیت</value>
+  </data>
+  <data name="YourChoice" xml:space="preserve">
+    <value>انتخاب شما</value>
+  </data>
+  <data name="YourTicket" xml:space="preserve">
+    <value>بلیت شما</value>
+  </data>
+  <data name="BasketIsEmpty" xml:space="preserve">
+    <value>سبد خرید خالی است. لطفا صندلی را انتخاب کنید.</value>
+  </data>
+  <data name="CheckFortmat" xml:space="preserve">
+    <value> {0}  وارد شده معتبر نمی باشد  </value>
+  </data>
+  <data name="Factor" xml:space="preserve">
+    <value>شماره فاکتور</value>
+  </data>
+  <data name="FilingInfo" xml:space="preserve">
+    <value>پر کردن اطلاعات ستاره دار الزامی می باشد</value>
+  </data>
+  <data name="FollowonlinetTicket" xml:space="preserve">
+    <value>پیگیری خرید اینترنتی بلیت</value>
+  </data>
+  <data name="CreditPayment" xml:space="preserve">
+    <value>پرداخت اعتباری</value>
+  </data>
+  <data name="PaymentByOrderRegistration" xml:space="preserve">
+    <value>پرداخت به صورت ثبت سفارش</value>
+  </data>
+  <data name="PaymentByReceipt" xml:space="preserve">
+    <value>پرداخت با فیش</value>
+  </data>
+  <data name="PaymentWithDiscountCode" xml:space="preserve">
+    <value>پرداخت با کد تخفیف</value>
+  </data>
+  <data name="TemporaryReservation" xml:space="preserve">
+    <value>رزرو موقت</value>
+  </data>
+  <data name="Chair" xml:space="preserve">
+    <value>صندلی</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>تاریخ</value>
+  </data>
+  <data name="FishDescription" xml:space="preserve">
+    <value>در پرداخت از طریق فیش بانکی ، پس از ثبت شماره فیش  و تائید توسط مدیریت ، خرید شما نهایی می شود .</value>
+  </data>
+  <data name="MaxCountTicketDes" xml:space="preserve">
+    <value>در هر خرید فقط امکان انتخاب {0} صندلی وجود دارد.</value>
+  </data>
+  <data name="OnlineDescription" xml:space="preserve">
+    <value>در خرید به صورت آنلاین ،  شما 15 دقیقه پس از انتخاب صندلی برای تایید خرید فرصت دارید .</value>
+  </data>
+  <data name="Priceof" xml:space="preserve">
+    <value>قیمت از</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>ساعت</value>
+  </data>
+  <data name="UpTo" xml:space="preserve">
+    <value>تا</value>
+  </data>
+  <data name="ChairsPurchasedByManagement" xml:space="preserve">
+    <value>صندلی های رزرو شده توسط مدیریت</value>
+  </data>
+  <data name="EndOfTicketSales" xml:space="preserve">
+    <value>پایان بلیت فروشی</value>
+  </data>
+  <data name="Inaccessible" xml:space="preserve">
+    <value>غیر قابل دسترس</value>
+  </data>
+  <data name="Ineligible" xml:space="preserve">
+    <value>غیر قابل خرید</value>
+  </data>
+  <data name="TheChairSelectBySomeoneElse" xml:space="preserve">
+    <value>صندلی خریداری شما توسط شخص دیگر خریداری شده است</value>
+  </data>
+  <data name="TheSansIsNotActive" xml:space="preserve">
+    <value>سانس مورد نظر فعال نمی باشد</value>
+  </data>
+  <data name="TicketsSold" xml:space="preserve">
+    <value>بلیت ها ی این سانس فروخته شد</value>
+  </data>
+  <data name="NoPlaceAvailable" xml:space="preserve">
+    <value>جایگاه موجود نیست</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>موجود نیست</value>
+  </data>
+  <data name="StockCount" xml:space="preserve">
+    <value>تعداد موجود</value>
+  </data>
+  <data name="CaptchaRequired" xml:space="preserve">
+    <value>کد امنیتی بالا را تایپ نمایید</value>
+  </data>
+  <data name="ContactManage" xml:space="preserve">
+    <value>لطفا با مدیریت تماس بگیرید</value>
+  </data>
+  <data name="ErrorSendingPassMessage" xml:space="preserve">
+    <value>خطا در ارسال رمز عبور به آدرس ایمیل</value>
+  </data>
+  <data name="EventList" xml:space="preserve">
+    <value>لیست برنامه ها</value>
+  </data>
+  <data name="ForgetPassDes" xml:space="preserve">
+    <value>رمز عبور به آدرس ایمیل یا تلفن همراه شما ارسال خواهد شد</value>
+  </data>
+  <data name="ForgetPassword" xml:space="preserve">
+    <value>فراموشی رمز عبور</value>
+  </data>
+  <data name="GetPassword" xml:space="preserve">
+    <value>دریافت رمز عبور</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>لیست</value>
+  </data>
+  <data name="NotPossibleSendMessage" xml:space="preserve">
+    <value>کاربر گرامی ،امکان ارسال پیامک وجود ندارد. لطفا با مدیر سایت تماس حاصل فرمایید</value>
+  </data>
+  <data name="PasswordChange" xml:space="preserve">
+    <value>خطا تغییر رمز عبور</value>
+  </data>
+  <data name="SearchDes" xml:space="preserve">
+    <value>مطلب مورد نظر خود را اینجا پیدا کنید</value>
+  </data>
+  <data name="SendPassMessage" xml:space="preserve">
+    <value>کاربر گرامی ،رمز عبور شما به آدرس ایمیلتان ارسال شد</value>
+  </data>
+  <data name="SendPassMessageMobile" xml:space="preserve">
+    <value>کاربر گرامی ،رمز عبور شما بر روی تلفن همراه تان ارسال شد</value>
+  </data>
+  <data name="SendPassword" xml:space="preserve">
+    <value>ارسال رمز عبور</value>
+  </data>
+  <data name="ToJoinTheSite" xml:space="preserve">
+    <value>برای عضویت در سایت {0}  خود را وارد نمایید تا رمز عبور برای شما ارسال شود</value>
+  </data>
+  <data name="UserNameInvalid" xml:space="preserve">
+    <value>نام کاربری وارد شده صحیح نمی باشد</value>
+  </data>
+  <data name="UserNameRequired" xml:space="preserve">
+    <value>نام کاربری خود را وارد کنید</value>
+  </data>
+  <data name="Attributes" xml:space="preserve">
+    <value>ویژگی ها</value>
+  </data>
+  <data name="SubscribetoTelegram" xml:space="preserve">
+    <value>اشتراک در تلگرام</value>
+  </data>
+  <data name="SubscribetoWhatsApp" xml:space="preserve">
+    <value>اشتراک در واتس اپ</value>
+  </data>
+  <data name="PaymentError" xml:space="preserve">
+    <value>پرداخت از درگاه انجام نشد</value>
+  </data>
+  <data name="PaymentMessage" xml:space="preserve">
+    <value>پرداخت از درگاه</value>
+  </data>
+  <data name="BankTransactionNumber" xml:space="preserve">
+    <value>شماره تراکنش بانک </value>
+  </data>
+  <data name="Buytickets" xml:space="preserve">
+    <value>خرید بلیت</value>
+  </data>
+  <data name="CancelTicketForProgram" xml:space="preserve">
+    <value>بلیت های کنسل شده برای برنامه ها</value>
+  </data>
+  <data name="CancelTicketPageTitle" xml:space="preserve">
+    <value>مدیریت غرفه های کنسل شده</value>
+  </data>
+  <data name="EventType" xml:space="preserve">
+    <value>نوع رویداد</value>
+  </data>
+  <data name="Hall" xml:space="preserve">
+    <value>سالن برگزاری</value>
+  </data>
+  <data name="Programmanagement" xml:space="preserve">
+    <value>مدیریت غرفه ها</value>
+  </data>
+  <data name="ProgramManageMsg1" xml:space="preserve">
+    <value>کاربر گرامی عملیات حذف و ویرایش، برای کلیه امکانات غرفه هایی که، زمان شروع بلیت فروشی آنها منقضی شده باشد وجود ندارد</value>
+  </data>
+  <data name="ProgramManageMsg2" xml:space="preserve">
+    <value>کاربر گرامی از قسمت وضعیت غرفه ،می توانید وضعیت غرفه را فعال و یا غیرفعال کنید</value>
+  </data>
+  <data name="ProgramManageMsg3" xml:space="preserve">
+    <value>حداکثر تعداد بلیط هایی که می توان خریداری کرد</value>
+  </data>
+  <data name="Showpage" xml:space="preserve">
+    <value>نمایش صفحه</value>
+  </data>
+  <data name="TicketSalesEndTime" xml:space="preserve">
+    <value>زمان اتمام بلیت فروشی</value>
+  </data>
+  <data name="TicketSalesStartTime" xml:space="preserve">
+    <value>زمان شروع بلیت فروشی</value>
+  </data>
+  <data name="BlockTitle" xml:space="preserve">
+    <value>عنوان جایگاه</value>
+  </data>
+  <data name="CanceledTicketForCounseling" xml:space="preserve">
+    <value>مشاهده جلسات کنسل شده برای مراکز مشاوره</value>
+  </data>
+  <data name="CanceledTicketForEntertainmentCenter" xml:space="preserve">
+    <value>مشاهده بلیت های کنسل شده برای مراکز تفریحی</value>
+  </data>
+  <data name="CanceledTicketForEvent" xml:space="preserve">
+    <value>مشاهده رزروهای کنسل شده </value>
+  </data>
+  <data name="CanceledTicketForGarden" xml:space="preserve">
+    <value>مشاهده بلیت های کنسل شده برای باغ های بانوان</value>
+  </data>
+  <data name="CanceledTicketForMeetingRoom" xml:space="preserve">
+    <value>مشاهده جلسات کنسل شده برای سالن های اجتماعات</value>
+  </data>
+  <data name="CanceledTicketForNightAppointment" xml:space="preserve">
+    <value>مشاهده بلیت های کنسل شده برای میعاد شبانه</value>
+  </data>
+  <data name="CanceledTicketForSportHall" xml:space="preserve">
+    <value>مشاهده بلیت های کنسل شده برای سالن های ورزشی</value>
+  </data>
+  <data name="EventTilte" xml:space="preserve">
+    <value>عنوان </value>
+  </data>
+  <data name="SansTitle" xml:space="preserve">
+    <value>عنوان سانس</value>
+  </data>
+  <data name="Refund" xml:space="preserve">
+    <value>استرداد وجه</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="CanceCount" xml:space="preserve">
+    <value>تعداد کنسلی</value>
+  </data>
+  <data name="Cancelcancellation" xml:space="preserve">
+    <value>انصراف از کنسل</value>
+  </data>
+  <data name="CancellationDate" xml:space="preserve">
+    <value>تاریخ کنسل شدن</value>
+  </data>
+  <data name="Cancellationselectedcancellation" xml:space="preserve">
+    <value>انصراف فاکتورهای انتخابی برای کنسل کردن</value>
+  </data>
+  <data name="CancellationTime" xml:space="preserve">
+    <value>زمان کنسل شدن</value>
+  </data>
+  <data name="Cancelselectedinvoices" xml:space="preserve">
+    <value>کنسل کردن فاکتورهای انتخابی</value>
+  </data>
+  <data name="CancelTicket" xml:space="preserve">
+    <value>کنسل کردن بلیت</value>
+  </data>
+  <data name="ClickIcon" xml:space="preserve">
+    <value>برای انتخاب روی آیکون کلیک نمایید</value>
+  </data>
+  <data name="CustomerName" xml:space="preserve">
+    <value>نام خریدار</value>
+  </data>
+  <data name="Descriptionofinvoicecancellation" xml:space="preserve">
+    <value>توضیحات کنسل کردن فاکتور</value>
+  </data>
+  <data name="HasRefund" xml:space="preserve">
+    <value>برگشت وجه دارد</value>
+  </data>
+  <data name="NoRefund" xml:space="preserve">
+    <value>برگشت وجه ندارد</value>
+  </data>
+  <data name="NumberOfCancellations" xml:space="preserve">
+    <value>تعداد کنسلی ها</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>مشاهده</value>
+  </data>
+  <data name="Noseatselectedforcancellation" xml:space="preserve">
+    <value>هیچ صندلی برای کنسل شدن انتخاب نشده است</value>
+  </data>
+  <data name="GeneralReportOfSales" xml:space="preserve">
+    <value>گزارش کلی مراکز فروش برای</value>
+  </data>
+  <data name="PriceReportSales" xml:space="preserve">
+    <value>گزارش قیمت - مراکز فروش برای</value>
+  </data>
+  <data name="RunTimeReportPrice" xml:space="preserve">
+    <value>گزارش زمان اجرا - قیمت - مراکز فروش برای</value>
+  </data>
+  <data name="RuntimeReportSales" xml:space="preserve">
+    <value>گزارش زمان اجرا - مراکز فروش برای</value>
+  </data>
+  <data name="UserPurchaseReport" xml:space="preserve">
+    <value>گزارش خرید کاربر</value>
+  </data>
+  <data name="CanceledTicketForCreativeHouse" xml:space="preserve">
+    <value>مشاهده بلیت های کنسل شده برای خانه خلاقیت</value>
+  </data>
+  <data name="ExcludingDiscounts" xml:space="preserve">
+    <value>بدون احتساب تخفیف</value>
+  </data>
+  <data name="IncludingDiscount" xml:space="preserve">
+    <value>با احتساب تخفیف</value>
+  </data>
+  <data name="ReportFor" xml:space="preserve">
+    <value>گزارش برای</value>
+  </data>
+  <data name="Sum" xml:space="preserve">
+    <value>مجموع</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>مالیات</value>
+  </data>
+  <data name="SumOrder" xml:space="preserve">
+    <value>مجموع</value>
+  </data>
+  <data name="WithDiscount" xml:space="preserve">
+    <value>با احتساب تخفیف</value>
+  </data>
+  <data name="CompanyAddress" xml:space="preserve">
+    <value>آدرس شرکت</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>نام شرکت</value>
+  </data>
+  <data name="CompanyPhone" xml:space="preserve">
+    <value>شماره تماس شرکت</value>
+  </data>
+  <data name="EnglishCompanyName" xml:space="preserve">
+    <value>نام شرکت به انگلیسی</value>
+  </data>
+  <data name="EnglishFamily" xml:space="preserve">
+    <value>نام خانوادگی به انگلیسی</value>
+  </data>
+  <data name="EnglishName" xml:space="preserve">
+    <value>نام به انگلیسی</value>
+  </data>
+  <data name="PositionInTheCompany" xml:space="preserve">
+    <value>سمت در شرکت</value>
+  </data>
+  <data name="Sex" xml:space="preserve">
+    <value>جنسیت</value>
+  </data>
+  <data name="ChildCountUnder5" xml:space="preserve">
+    <value>تعداد کودکان زیر 5 سال</value>
+  </data>
+  <data name="ColorOfCar" xml:space="preserve">
+    <value>رنگ</value>
+  </data>
+  <data name="CompanyOfCar" xml:space="preserve">
+    <value>شرکت ساخت</value>
+  </data>
+  <data name="ImageOfCarKart" xml:space="preserve">
+    <value>بارگذاری کارت خودرو</value>
+  </data>
+  <data name="ModelOfCar" xml:space="preserve">
+    <value>مدل ساخت</value>
+  </data>
+  <data name="NameOfCar" xml:space="preserve">
+    <value>نام خودرو</value>
+  </data>
+  <data name="NumberOfCar" xml:space="preserve">
+    <value>شماره خودرو</value>
+  </data>
+  <data name="PriceOfCar" xml:space="preserve">
+    <value>قیمت پیشنهادی</value>
+  </data>
+  <data name="SystemOfCar" xml:space="preserve">
+    <value>سیستم</value>
+  </data>
+  <data name="TipOfCar" xml:space="preserve">
+    <value>تیپ</value>
+  </data>
+  <data name="TypeOfCar" xml:space="preserve">
+    <value>نوع خودرو</value>
+  </data>
+  <data name="TypeOfSokht" xml:space="preserve">
+    <value>نوع سوخت</value>
+  </data>
+  <data name="Eisozo" xml:space="preserve">
+    <value>ایسوزو</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>سایر</value>
+  </data>
+  <data name="VanetArisan" xml:space="preserve">
+    <value>وانت آریسان</value>
+  </data>
+  <data name="VanetDatson" xml:space="preserve">
+    <value>وانت داتسون</value>
+  </data>
+  <data name="VanetKapra" xml:space="preserve">
+    <value>وانت کاپرا</value>
+  </data>
+  <data name="Vanetkara" xml:space="preserve">
+    <value>وانت کارا</value>
+  </data>
+  <data name="VanetL90" xml:space="preserve">
+    <value>وانت L90</value>
+  </data>
+  <data name="VanetMazda" xml:space="preserve">
+    <value>وانت مزدا</value>
+  </data>
+  <data name="VanetNeysan" xml:space="preserve">
+    <value>وانت نیسان</value>
+  </data>
+  <data name="VanetPerayd" xml:space="preserve">
+    <value>وانت پراید</value>
+  </data>
+  <data name="VanetPeykan" xml:space="preserve">
+    <value>وانت پیکان</value>
+  </data>
+  <data name="VanetPikap" xml:space="preserve">
+    <value>وانت پیکاپ</value>
+  </data>
+  <data name="VanetToyota" xml:space="preserve">
+    <value>وانت تویوتا</value>
+  </data>
+  <data name="BahmanKhodro" xml:space="preserve">
+    <value>بهمن خودرو</value>
+  </data>
+  <data name="IranKhodro" xml:space="preserve">
+    <value>ایران خودرو</value>
+  </data>
+  <data name="KermanMotor" xml:space="preserve">
+    <value>کرمان موتور</value>
+  </data>
+  <data name="ModiranKhodro" xml:space="preserve">
+    <value>مدیران خودرو</value>
+  </data>
+  <data name="Saypa" xml:space="preserve">
+    <value>سایپا</value>
+  </data>
+  <data name="Savari" xml:space="preserve">
+    <value>سواری</value>
+  </data>
+  <data name="VanetSystem" xml:space="preserve">
+    <value>وانت</value>
+  </data>
+  <data name="Barghi" xml:space="preserve">
+    <value>برقی</value>
+  </data>
+  <data name="Benzin" xml:space="preserve">
+    <value>بنزین</value>
+  </data>
+  <data name="BenzinAndBargh" xml:space="preserve">
+    <value>بنزین و برق</value>
+  </data>
+  <data name="Dogane" xml:space="preserve">
+    <value>دوگانه سوز</value>
+  </data>
+  <data name="Gazoeil" xml:space="preserve">
+    <value>گازوئیل</value>
+  </data>
+</root>

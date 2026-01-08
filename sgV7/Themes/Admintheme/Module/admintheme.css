@@ -1,0 +1,41 @@
+.timediv {
+  float: right;
+  width: 50%;
+  margin-bottom: 5px;
+}
+
+.timediv .labl1 {
+  min-width: 100px;
+  float: right;
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+  padding-right: 0;
+   padding-left: 0;
+}
+
+.Submit {
+text-align:center !important;
+}
+
+.advance .Label {
+  min-width: 137px;
+}
+.txtClassNam , .txtar , .txtStyle {
+width:188px !important;
+}
+
+
+#ContentPlaceHolder1_grdFormBuilderInfo > tbody > tr > td, #ContentPlaceHolder1_grdInfo > tbody > tr > td {
+  border: 1px solid #ddd !important;
+  font-family:'B Yekan' !important;
+font-size:13px !important;
+}
+.domtabs .active , ul.domtabs li:last-child:hover {
+background-position:center !important;
+ transition:all 0 !important;
+}
+              ul.domtabs li:hover{
+           background-position:center !important;
+           transition:all 0 !important;
+}
+

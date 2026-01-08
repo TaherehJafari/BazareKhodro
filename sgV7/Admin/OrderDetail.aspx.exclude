@@ -1,0 +1,47 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="OrderDetail.aspx.cs" Inherits="Admin_OrderDetail" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <link href="../Themes/Admin/Styles/Grid.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+            <form id="form1" runat="server">  
+                    <asp:GridView ID="grdOrderDetail" runat="server" PagerStyle-CssClass="FooterGrid" AllowPaging="true"
+                        PagerSettings-Visible="false" Width="100%"  style="direction:rtl" HeaderStyle-CssClass="HeadGrid" AutoGenerateColumns="False"
+                        DataKeyNames="Id" >
+                        <Columns>
+               
+<asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber" />
+<asp:BoundField DataField="ProductTitle" HeaderText="محصول" />
+<asp:BoundField DataField="Quantity" HeaderText="تعداد" />
+
+                               <asp:TemplateField HeaderText="قیمت واحد" ItemStyle-HorizontalAlign="Center" >
+                          <ItemTemplate    >
+         <asp:Label ID="lblPrice" runat="server" Font-Names="Tahoma"   ViewStateMode="Enabled" EnableViewState="true"
+                                     Text='<%# Bind("Price") %>'></asp:Label> 
+                         <%#Eval("Price").ToString()!="" ? Eval("pricetype"):"-" %>
+                   
+                   </ItemTemplate>
+                   </asp:TemplateField>
+
+                             <asp:TemplateField HeaderText="قیمت کل" ItemStyle-HorizontalAlign="Center" >
+                          <ItemTemplate    >
+         <asp:Label ID="lblPrice" runat="server" Font-Names="Tahoma"   ViewStateMode="Enabled" EnableViewState="true"
+                                     Text='<%# Bind("SumPrice") %>'></asp:Label> 
+                         <%#Eval("SumPrice").ToString()!="" ? Eval("pricetype"):"-" %>
+                   
+                   </ItemTemplate>
+                   </asp:TemplateField>
+                       
+                        </Columns>
+                        <EmptyDataTemplate>
+                            تاکنون هیچ اطلاعاتی ثبت نشده است
+                        </EmptyDataTemplate>
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+                    </asp:GridView>
+
+</form>
+</body>
+    </html>

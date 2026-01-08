@@ -1,0 +1,127 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Data;
+using Portal;
+
+public partial class JustPayment : System.Web.UI.Page
+{
+    //---------------------پرداخت هزینه بابت چه چیزی انجام شدهو توسط چه کسی و چه مبلغی-------------------------
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        BindPayment();
+    }
+    public void BindPayment()
+    {
+        DataTable dtbank = new DataTable();
+        dtbank = Payment.SelectBank(1);
+        
+        drpPayment.DataSource = dtbank;
+        drpPayment.DataBind();
+        drpPayment.Visible = true;
+}
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        DataRow Dr_Save = Portal.JustPayment.InsertRow(txtName.Text, txtlastName.Text, txtNationalcode.Text, Function.GetDoubleValue(txtPrice.Text), Function.GetIntegerValue(drpPayment.SelectedValue), DateTime.Now, new object[] { "Mobile", txtMobile.Text, "whyPayment", txtWhyPayment.Text, "Description", txtDescription.Text, "paymentStatus", 2 });
+        if (Dr_Save != null)
+        {
+            OnlinePayment(0, Convert.ToInt32(drpPayment.SelectedValue), txtPrice.Text,Convert.ToInt32(Dr_Save["Id"].ToString()));
+        }
+    }
+    public void OnlinePayment(int orderId, int Id, string price,int JustPaymentId)
+    {
+        long authority = 0;
+        byte status = 0;
+
+
+        string callbackPage = "";
+        try
+        {
+            var bank = Payment.SelectOne(Id);
+
+            ////////////ParsianPinPaymentRequest////////////
+            if (Convert.ToInt32(bank.Rows[0]["BankId"].ToString()) == 2)
+            {
+
+                com.pec24.www.EShopService ParsianOnlinePay = new com.pec24.www.EShopService();
+
+                if (bank.Rows.Count > 0)
+                {
+                    string pgwPage = "https://www.pec24.com/pecpaymentgateway/";
+                    callbackPage = "http://" + Request.Url.Host + "/Bank.aspx" + "?pr=" + price + "&OrderId=" + orderId + "&BankName=" + bank.Rows[0]["BankId"].ToString()+"JustId="+JustPaymentId;
+                    ParsianOnlinePay.PinPaymentRequest(bank.Rows[0]["Terminal"].ToString(), Convert.ToInt32(price), orderId, callbackPage, ref authority, ref status);
+
+                    if (status == 0)
+                        Response.Redirect(pgwPage + "?au=" + authority.ToString(), true);
+
+                }
+            }
+
+
+
+            ////////MellatbpPayRequest////////////
+            if (Convert.ToInt32(bank.Rows[0]["BankId"].ToString()) == 1)
+            {
+
+
+                if (bank.Rows.Count > 0)
+                {
+
+
+
+                    bankmelat.PaymentGatewayImplService MellatOnlinePay = new bankmelat.PaymentGatewayImplService();
+                    string date = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString().PadLeft(2, '0') + DateTime.Now.Day.ToString().PadLeft(2, '0');
+                    string time = DateTime.Now.Hour.ToString().PadLeft(2, '0') + DateTime.Now.Minute.ToString().PadLeft(2, '0') + DateTime.Now.Second.ToString().PadLeft(2, '0');
+                    callbackPage = "http://" + Request.Url.Host + "/Bank.aspx" + "?pr=" + price + "&OrderId=" + orderId + "&BankName=" + bank.Rows[0]["BankId"].ToString() + "JustId=" + JustPaymentId;
+                    string result;
+                    result = MellatOnlinePay.bpPayRequest(Convert.ToInt64(bank.Rows[0]["Terminal"].ToString())
+                                                    , bank.Rows[0]["User"].ToString()
+                                                    , bank.Rows[0]["Pass"].ToString()
+                                                    , Convert.ToInt64(orderId)
+                                                    , Convert.ToInt64(price)
+                                                    , date
+                                                    , time
+                                                    , "Data"
+                                                    , callbackPage
+                                                    , 0);
+
+
+                    String[] resultArray = result.Split(',');
+
+                    //aa.Text = resultArray[1].ToString();
+                    if (resultArray[0] == "0")
+                    {
+
+                        ScriptManager.RegisterStartupScript(Page, typeof(Page), "dd", "<script language='javascript' type='text/javascript'> postRefId('" + resultArray[1].ToString() + "');</script> ", false);
+
+                    }
+                }
+
+            }
+            //================================bankTejarat======================================
+            if (Convert.ToInt32(bank.Rows[0]["BankId"].ToString()) == 3)
+            {
+                // callbackPage = "http://" + Request.Url.Host + "/Bank.aspx" + "?pr=" + price + "&OrderId=" + orderId + "&BankName=" + bank.Rows[0]["BankId"].ToString();
+                //  revertURL.Value = "http://" + Request.Url.Host + "/Bank.aspx?BankName=4";
+                // Response.Redirect("~/MiddleBankPage.aspx?oid=" + orderId + "&m=" + price, false);
+                callbackPage = "http://" + Request.Url.Host + "/Bank.aspx?BankName=4";
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "dd", "<script language='javascript' type='text/javascript'> postTejId('" + orderId + "," + price + "," + Convert.ToInt64(bank.Rows[0]["Terminal"].ToString()) + "," + callbackPage + "');</script> ", false);
+            }
+
+
+
+
+        }
+        catch (Exception ex)
+        {
+            //Response.Write(ex.Message);
+           // aa.Text = ex.Message;
+        }
+    }
+
+
+}

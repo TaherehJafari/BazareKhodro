@@ -1,0 +1,249 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp108Master.master.cs" Inherits="Temp108Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Image" TagName="Info" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="Image" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Link.ascx" TagPrefix="Image" TagName="Link" %>
+<%@ Register Src="~/Module/Box.ascx" TagPrefix="Image" TagName="Box" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="Image" TagName="SearchShop" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Temp108/css/style.css" rel="stylesheet" />
+    <link href="Themes/Temp108/css/color/green.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>'></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp108/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp108/scripts/date.js")%>' type="text/javascript"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+<body class="index">
+    <form id="form1" runat="server">
+        <div>
+            <img id="hwlagwmdrgvllbrhwmcs" style="cursor: pointer; position: fixed; z-index: 1000; left: 0px; top: 120px;"
+                onclick="window.open(&quot;https://trustseal.enamad.ir/Verify.aspx?id=49578&p=odshjzpgyncrqgwlaqgw&quot;, &quot;Popup&quot;,&quot;toolbar=no, location=no, statusbar=no, menubar=no, scrollbars=1, resizable=0, width=580, height=600, top=30&quot;)"
+                alt=""
+                src="https://trustseal.enamad.ir/logo.aspx?id=49578&p=aodszpfvfujypeukukaq" />
+
+                      <%-- shop start--%>
+            <div id="header_top" runat="server" class="container-fluid">
+                <ul class="my_header_links">
+                    <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                        <li id="lblName1">
+                            <asp:HyperLink ID="lblNa" runat="server">
+                                <asp:Image runat="server" ID="gg" ImageUrl="Themes/Public/Paging/images/user.gif" CssClass="img-user" />
+
+                            </asp:HyperLink>
+                            <asp:Label ID="lblName" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt"></asp:Label>
+                            <asp:Label ID="Label2" runat="server" Font-Names="Tahoma"
+                                Font-Size="9pt" Text=" خوش آمدید."></asp:Label>
+                        </li>
+                        <li>
+                            <asp:Image ID="Image2" Height="15" Style="margin: 4px 0 0 0; float: left;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="سبد خرید" runat="server" />
+                            <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                <span>
+                                    <label style="font-weight: bold;">
+                                        <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                    </label>
+                                    سبـدخریـد
+                                </span>
+                            </asp:HyperLink>
+                        </li>
+                        <%-- <li>
+                        <asp:Image ID="Image3" ImageUrl="~/Themes/Public/shop/Images/Bar_Code_Reader-128.png" runat="server" />
+                        <asp:LinkButton runat="server" ID="lblFollowCode" Text="پیگیری سفارش خرید" OnClick="lblFollowCode_Click">                                  
+                        </asp:LinkButton>
+                    </li>--%>
+                    </div>
+                    <div id="divRegister" runat="server" visible="false" style="display: inline-block;">
+                        <li class="loginic">
+                            <span class="piclog"></span>
+                            <asp:HyperLink ID="lblReg" Text="عضویت" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                            </asp:HyperLink>
+                        </li>
+                        <li class="last registeric">
+                            <span class="picreg"></span>
+                            <asp:HyperLink ID="lbllogin" Text="ورود" NavigateUrl="login.aspx" runat="server">                          
+                            </asp:HyperLink>
+                        </li>
+                    </div>
+                    <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                        <li>
+                            <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="ویرایش پروفایل" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="تغییر رمز عبور" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="lblShop" Text="لیست خرید" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="HyperLink1" Text="ارسال تیکت" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                            <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfCreateLink" Text="ایجاد لینک" NavigateUrl="CreateLink.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+                        </li>
+                        <li>
+                            <asp:HyperLink ID="hfMyCredit" Text="حساب کاربری من" NavigateUrl="MyCredit.aspx" runat="server" Visible="false">
+                            </asp:HyperLink>
+
+                        </li>
+                        <li>
+                            <asp:LinkButton runat="server" ID="lbExit" Text="خروج" OnClick="lbExit_Click"></asp:LinkButton><br />
+                        </li>
+                    </div>
+                </ul>
+
+            </div>
+            <%-- shop end--%>
+            <div class="top-menu container-fluid">
+                <div class="col-md-3 pd-6">
+                    <Image:Image runat="server" ID="Image" PublicId="5" />
+                </div>
+                <div class="col-md-6 arm-txt text-center">
+                    <h3>
+                        <Image:Info runat="server" ID="Info" PublicId="4" />
+                    </h3>
+                </div>
+                <div class="col-md-3 pd-6 head-img">
+                    <Image:Image runat="server" ID="Image1" PublicId="24" />
+                </div>
+            </div>
+            <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                    <div class="col-md-9 col-sm-12 col-xs-12 noPad">
+                        <Image:MenuMultiResponsive runat="server" ID="MenuMultiResponsive" PublicId="2" />
+                    </div>
+                    <div class="col-md-3 col-sm-12 col-xs-12">
+                        <Image:SearchShop runat="server" ID="SearchShop" />
+                    </div>
+                </div>
+            </nav>
+            <div id="Master" runat="server">
+                <div id="Wrraper">
+                    <div class="container-fluid noPad fix-h">
+
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                        </asp:ContentPlaceHolder>
+
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+
+                </div>
+            </div>
+            <footer class="container-fluid pdt-15">
+                <Image:Box runat="server" ID="Box" PlaceId="4" />
+                <div class="col-md-12 text-center footer-info">
+                    <Image:Info runat="server" ID="Info1" PublicId="2" />
+                </div>
+            </footer>
+
+        </div>
+
+        <script type="text/javascript">
+            $(document).ready(function () {
+                function datetim() {
+
+                    var now = $(".thistime").text();
+
+                    var hours = now.substring(0, 2);
+
+
+                    var minutes = now.substring(3, 5);
+
+                    var seconds = now.substring(6, 8);
+                    seconds++;
+                    if (seconds >= 60) {
+                        minutes++;
+                        if (minutes <= 9)
+                            minutes = "0" + minutes;
+                        seconds = "00";
+                    }
+                    else
+                        if (seconds <= 9)
+                            seconds = "0" + seconds;
+                    var timeValue = hours + ":" + minutes + ":" + seconds;
+                    //timeValue =  minutes;
+                    //timeValue +=  seconds;
+
+                    $(".thistime").text(timeValue);
+
+                    if (minutes >= 59)
+                    { date(); }
+                    else
+                        setTimeout(datetim, 1000);
+
+                }
+                function date() {
+
+                    $.ajax({
+                        type: "POST",
+                        contentType: "application/json; charset=utf-8",
+                        url: "/WebService/date.asmx/datetime",
+                        data: "{}",
+                        dataType: "json",
+                        success: function (data) {
+                            var myArr = JSON.parse(data.d);
+                            // alert(myArr[0].time);
+                            $(".thistime").text(myArr[0].time);
+                            $(".thisDate").text(myArr[0].date);
+
+                            datetim();
+                            // setTimeout(date, 500);
+
+                        },
+                        error: function (result) {
+                            //  alert("Error");
+                        }
+                    });
+                }
+                date();
+                $('.box_div_Desc marquee').css('width', '190px');
+
+                $('.nav2 ul li').find('img').css('opacity', '0.6');
+
+
+                $('.nav2 ul li').hover(function () {
+
+                    $(this).find('img').css('opacity', '1');
+                });
+
+                $('.nav2 ul li').mouseleave(function () {
+
+                    $(this).find('img').css('opacity', '0.6');
+                });
+
+                if ($("#categories  div").hasClass("LiteralDivRight")) {
+                    $(".LiteralDivLeft").css('width', '76%');
+                }
+                else {
+                    $(".LiteralDivLeft").css('width', '98%');
+                    $(".LiteralDivLeft #ListPro .product").css('margin', '10px 22px');
+                }
+            });
+        </script>
+    </form>
+</body>
+</html>

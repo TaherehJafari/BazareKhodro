@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetChair" targetNamespace="http://tempuri.org/DataSetChair.xsd" xmlns:mstns="http://tempuri.org/DataSetChair.xsd" xmlns="http://tempuri.org/DataSetChair.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetChair" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="DataSetChair" msprop:Generator_UserDSName="DataSetChair">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Chair" msprop:Generator_TableClassName="ChairDataTable" msprop:Generator_TableVarName="tableChair" msprop:Generator_TablePropName="Chair" msprop:Generator_RowDeletingName="ChairRowDeleting" msprop:Generator_RowChangingName="ChairRowChanging" msprop:Generator_RowEvHandlerName="ChairRowChangeEventHandler" msprop:Generator_RowDeletedName="ChairRowDeleted" msprop:Generator_UserTableName="Chair" msprop:Generator_RowChangedName="ChairRowChanged" msprop:Generator_RowEvArgName="ChairRowChangeEvent" msprop:Generator_RowClassName="ChairRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EventName" msprop:Generator_ColumnVarNameInTable="columnEventName" msprop:Generator_ColumnPropNameInRow="EventName" msprop:Generator_ColumnPropNameInTable="EventNameColumn" msprop:Generator_UserColumnName="EventName" type="xs:string" minOccurs="0" />
+              <xs:element name="TicketFooter" msprop:Generator_ColumnVarNameInTable="columnTicketFooter" msprop:Generator_ColumnPropNameInRow="TicketFooter" msprop:Generator_ColumnPropNameInTable="TicketFooterColumn" msprop:Generator_UserColumnName="TicketFooter" type="xs:string" minOccurs="0" />
+              <xs:element name="HallName" msprop:Generator_ColumnVarNameInTable="columnHallName" msprop:Generator_ColumnPropNameInRow="HallName" msprop:Generator_ColumnPropNameInTable="HallNameColumn" msprop:Generator_UserColumnName="HallName" type="xs:string" minOccurs="0" />
+              <xs:element name="Address" msprop:Generator_ColumnVarNameInTable="columnAddress" msprop:Generator_ColumnPropNameInRow="Address" msprop:Generator_ColumnPropNameInTable="AddressColumn" msprop:Generator_UserColumnName="Address" type="xs:string" minOccurs="0" />
+              <xs:element name="Tell" msprop:Generator_ColumnVarNameInTable="columnTell" msprop:Generator_ColumnPropNameInRow="Tell" msprop:Generator_ColumnPropNameInTable="TellColumn" msprop:Generator_UserColumnName="Tell" type="xs:string" minOccurs="0" />
+              <xs:element name="TicketId" msprop:Generator_ColumnVarNameInTable="columnTicketId" msprop:Generator_ColumnPropNameInRow="TicketId" msprop:Generator_ColumnPropNameInTable="TicketIdColumn" msprop:Generator_UserColumnName="TicketId" type="xs:string" minOccurs="0" />
+              <xs:element name="EventDayName" msprop:Generator_ColumnVarNameInTable="columnEventDayName" msprop:Generator_ColumnPropNameInRow="EventDayName" msprop:Generator_ColumnPropNameInTable="EventDayNameColumn" msprop:Generator_UserColumnName="EventDayName" type="xs:string" minOccurs="0" />
+              <xs:element name="EventDayDate" msprop:Generator_ColumnVarNameInTable="columnEventDayDate" msprop:Generator_ColumnPropNameInRow="EventDayDate" msprop:Generator_ColumnPropNameInTable="EventDayDateColumn" msprop:Generator_UserColumnName="EventDayDate" type="xs:string" minOccurs="0" />
+              <xs:element name="EventDayStartTime" msprop:Generator_ColumnVarNameInTable="columnEventDayStartTime" msprop:Generator_ColumnPropNameInRow="EventDayStartTime" msprop:Generator_ColumnPropNameInTable="EventDayStartTimeColumn" msprop:Generator_UserColumnName="EventDayStartTime" type="xs:string" minOccurs="0" />
+              <xs:element name="BlockName" msprop:Generator_ColumnVarNameInTable="columnBlockName" msprop:Generator_ColumnPropNameInRow="BlockName" msprop:Generator_ColumnPropNameInTable="BlockNameColumn" msprop:Generator_UserColumnName="BlockName" type="xs:string" minOccurs="0" />
+              <xs:element name="PositionName" msprop:Generator_ColumnVarNameInTable="columnPositionName" msprop:Generator_ColumnPropNameInRow="PositionName" msprop:Generator_ColumnPropNameInTable="PositionNameColumn" msprop:Generator_UserColumnName="PositionName" type="xs:string" minOccurs="0" />
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" type="xs:string" minOccurs="0" />
+              <xs:element name="LastName" msprop:Generator_ColumnVarNameInTable="columnLastName" msprop:Generator_ColumnPropNameInRow="LastName" msprop:Generator_ColumnPropNameInTable="LastNameColumn" msprop:Generator_UserColumnName="LastName" type="xs:string" minOccurs="0" />
+              <xs:element name="Mobile" msprop:Generator_ColumnVarNameInTable="columnMobile" msprop:Generator_ColumnPropNameInRow="Mobile" msprop:Generator_ColumnPropNameInTable="MobileColumn" msprop:Generator_UserColumnName="Mobile" type="xs:string" minOccurs="0" />
+              <xs:element name="ChairId" msprop:Generator_ColumnVarNameInTable="columnChairId" msprop:Generator_ColumnPropNameInRow="ChairId" msprop:Generator_ColumnPropNameInTable="ChairIdColumn" msprop:Generator_UserColumnName="ChairId" type="xs:string" minOccurs="0" />
+              <xs:element name="ChairInRadif" msprop:Generator_ColumnVarNameInTable="columnChairInRadif" msprop:Generator_ColumnPropNameInRow="ChairInRadif" msprop:Generator_ColumnPropNameInTable="ChairInRadifColumn" msprop:Generator_UserColumnName="ChairInRadif" type="xs:string" minOccurs="0" />
+              <xs:element name="Radif" msprop:Generator_ColumnVarNameInTable="columnRadif" msprop:Generator_ColumnPropNameInRow="Radif" msprop:Generator_ColumnPropNameInTable="RadifColumn" msprop:Generator_UserColumnName="Radif" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

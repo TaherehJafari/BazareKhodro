@@ -1,0 +1,112 @@
+﻿.gallery-menu {
+    background: #ddd;
+    padding: 0 0 15px 15px;;
+
+}
+.pd-5{
+    padding:0 5px;
+}
+
+.gallery-menu h1 {
+    margin-top: 0;
+    font-size: 56px;
+    color: #ababab;
+    margin-bottom: 11px;
+}
+
+.img-responsive-menu {
+    width: 100%;
+    height: auto;
+}
+
+.link-gly {
+    width: 100%;
+    position: relative;
+    
+    color: #fff;
+    margin-bottom: 15px;
+	display:block;
+}
+
+.noPad {
+    padding: 0;
+}
+
+.hover-link {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    min-height: 91px;
+    padding: 5px;
+    /*display: none;
+	animation: ease-in fadeIn .4s;*/
+	opacity:0;
+	transition:ease-in .3s;
+	-webkit-transition:ease-in .4s;
+	right: 0;
+}
+
+.date-link {
+    /*transform: rotate(90deg);
+    position: absolute;
+    float: right;
+    bottom: 25px;
+    font-size: 30px;
+    right: -11%;
+    color: #b4b3b3;*/
+	font-size: 28px;
+    margin: 0;
+	display:block;
+}
+
+.text-link {
+    position: absolute;
+    font-weight: bold;
+    bottom: 9px;
+    display: block;
+    width: 75%;
+    line-height: 1em;
+}
+.text-link2{
+    /*position: absolute;
+    display: block;
+    width: 75%;
+    font-size: 9pt;
+	top: 25px;*/
+	font-size: 12px;
+    font-weight: normal;
+
+}
+
+.link-gly:hover .hover-link {
+    /*display: block;*/
+	opacity:1;
+    color: #fff;
+}
+.date-sm{
+	/*transform: rotate(90deg);
+    position: absolute;
+    float: right;
+    bottom: 43px;
+    font-size: 13px;
+    right: 8px;
+    color: #b4b3b3;*/
+	font-size: 12px;
+    margin: 0;
+	display:block;
+}
+.div-right{
+    transform: rotate(90deg);
+    position: absolute;
+    float: right;
+    right: -10px;
+    color: #b4b3b3;
+    line-height: 1.5em;
+    top: 19px;
+}
+@media(max-width:425px){
+	.gallery-menu h1{
+		font-size:36px;
+	}
+}

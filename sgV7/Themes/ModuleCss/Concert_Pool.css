@@ -1,0 +1,225 @@
+﻿.EventPage{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    padding: 20px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+.accordion1 {
+    color: #444;
+    cursor: pointer;
+    width: 100%;
+    float: right;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+    border: 1px solid #ddd;
+    padding: .5rem .75rem;
+    background-color: #d2d2d2;
+    border-radius: 5px;
+    position: relative;
+    margin-bottom: 5px;
+}
+.accordion {
+    color: #444;
+    cursor: pointer;
+    width: 100%;
+    float: right;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+    border: 1px solid #ddd;
+    padding: .5rem .75rem;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    position: relative;
+}
+
+.active, .accordion:hover {
+    background-color: #eee;
+}
+
+.accordion:after {
+    content: 'مشاهده سانس ها \002B';
+    color: #e80b15;
+    float: left;
+    position: absolute;
+    left: 10px;
+    top: 7px;
+    font-size: 12px;
+}
+
+.active:after {
+    content: "\2212";
+}
+
+.panel-body {
+    width: 100%;
+    float: right;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    margin-bottom: 6px;
+    padding:0;
+}
+
+.panel-sans {
+    width: 100%;
+    float: right;
+    padding: 11px;
+    border-right: 1px solid #ddd;
+    border-left: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.pool-sans {
+    position: relative;
+    display: block;
+    font-size: 1.7rem;
+    margin: 0 1px 1rem;
+    padding: 1.00rem;
+    text-align: center;
+    background-color: #fefefe;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    -webkit-transition: .2s ease-in-out;
+    transition: .2s ease-in-out;
+    font-weight: 400;
+    letter-spacing: -.02387em;
+}
+.pool-sans-deactive {
+    position: relative;
+    display: block;
+    font-size: 1.7rem;
+    margin: 0 1px 1rem;
+    padding: 1.00rem;
+    text-align: center;
+    background-color: #e4e4e4;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    -webkit-transition: .2s ease-in-out;
+    transition: .2s ease-in-out;
+    font-weight: 400;
+    letter-spacing: -.02387em;
+}
+.ticket-card .time {
+    display: block;
+    font-weight: 500;
+    line-height: 1.3em;
+}
+.ticket-card .sub {
+    line-height: 1.1;
+    font-size: .75em;
+    -webkit-transition: .1s ease-in;
+    transition: .1s ease-in;
+    background: #f3f3f4;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 100%;
+    display: inline-block;
+    min-height: 65px;
+}
+
+
+.soldoutcinema{
+    position:absolute;
+    top:-13px;
+    left:2px;
+    z-index:10;
+}
+.galery-cinema{
+    padding: 10px 15px;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #dadada;
+}
+.img-responsive-cinema{
+    width:100%;
+    height:150px;
+    display:block;
+}
+.pd-thumbcinema{
+    padding:0 1%;
+}
+.darkRed {
+    color: #b11313;
+}
+.div-day {
+    background: #d35292;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 8px;
+}
+
+.start-time {
+    text-align: center;
+    width: 50%;
+    color: #1e8c3b;
+    border-left: 1px solid #ccc;
+    display: table-cell;
+    vertical-align: middle;
+    padding: 25px 0 25px 15px;
+}
+.end-time {
+    padding-right: 8px;
+    text-align: center;
+    width: 50%;
+    color: #e44049;
+    display: table-cell;
+    vertical-align: middle;
+    padding: 25px 15px 25px 0;
+}
+.panel {
+    margin-bottom: 0px;
+}
+del {
+    color: #C00000;
+    font-weight: bold;
+}
+.discount {
+    line-height: 2.3;
+    font-size: .9em;
+    background: #e7e7e7;
+    padding: 5px 0 5px 5px;
+    margin-left: 5px;
+    color: #e75050;
+    font-weight: bold;
+}
+.percent {
+    background: #fdb714;
+    color: #3E3D3D;
+    padding: 5px;
+    line-height: 1.5;
+}
+.row{
+    margin-bottom:8px
+}
+.payment {
+    color: #046304;
+    font-weight: bold;
+}
+.pd-btn{
+    padding:18px 10px;
+}
+.pool-block-sans {
+    padding: 6px 0px;
+}
+.biv-br {
+    border: 1px solid #d2d2d2;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+.title-nested {
+    text-align: right;
+    color: #fff;
+    background: #3080bb;
+    margin-bottom: 10px;
+    padding: 2px 10px;
+    border-radius: 4px;
+}

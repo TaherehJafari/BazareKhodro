@@ -1,0 +1,13 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="BankLoan.aspx.cs" Inherits="BankLoan" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+
+
+    </asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+    <div dir="rtl" align="center" 
+        style="width: 833px; font-family: tahoma; height: 435px;">
+    <asp:Label ID="lbltext" runat="server" Font-Size="Medium" ForeColor="#3333CC" ></asp:Label>
+ <asp:Label ID="lblMessage"  Width="750px"  style="color:Red" Font-Size="Large"    runat="server" Text=" "></asp:Label>
+ </div>
+ </asp:Content>

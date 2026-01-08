@@ -1,0 +1,153 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="CreditAdd.aspx.cs" Inherits="CreditAdd" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="Server">
+    <link href="Themes/Admin/Styles/Amlak.css" rel="stylesheet" />
+</asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" runat="Server">
+    
+        <asp:ScriptManager ID="ScriptManager1" runat="server" >
+                                    </asp:ScriptManager>
+     <script  type="text/javascript">
+         function postRefId(refIdValue) {
+             var form = document.createElement("form");
+             form.setAttribute("method", "POST");
+             form.setAttribute("action", "https://bpm.shaparak.ir/pgwchannel/startpay.mellat");
+             form.setAttribute("target", "_self");
+             var hiddenField = document.createElement("input");
+             hiddenField.setAttribute("name", "RefId");
+             hiddenField.setAttribute("value", refIdValue);
+             form.appendChild(hiddenField);
+             document.body.appendChild(form);
+             form.submit();
+             document.body.removeChild(form);
+         }
+
+         function postTejId(ordValue, paiceValue, merchantId, revertVale) {
+             var form = document.createElement("form");
+             form.setAttribute("method", "POST");
+             form.setAttribute("action", "https://pg.tejaratbank.net/paymentGateway/page");
+             form.setAttribute("target", "_self");
+             var hiddenField = document.createElement("input");
+             hiddenField.setAttribute("name", "amount");
+             hiddenField.setAttribute("value", ordValue);
+
+             var hiddenFieldUrl = document.createElement("input");
+             hiddenFieldUrl.setAttribute("name", "paymentId");
+             hiddenFieldUrl.setAttribute("value", paiceValue);
+
+             var hiddenFieldUrl = document.createElement("input");
+             hiddenFieldUrl.setAttribute("name", "merchantId");
+             hiddenFieldUrl.setAttribute("value", merchantId);
+
+             var hiddenFieldUrl = document.createElement("input");
+             hiddenFieldUrl.setAttribute("name", "revertURL");
+             hiddenFieldUrl.setAttribute("value", revertVale);
+
+             form.appendChild(hiddenField);
+             form.appendChild(hiddenFieldUrl);
+             document.body.appendChild(form);
+             form.submit();
+             document.body.removeChild(form);
+         }
+    </script>
+       <div class="PageTitle" >افزایش اعتبار</div>
+    <div id="CreditAdd">
+        <asp:Panel ID="pnlPayment" GroupingText="نحوه پرداخت سفارش" runat="server" Visible="true">
+            <div class="DivFieldsContainerSection">
+                <div id="Div2" class="DivFieldSection">
+
+                    <div style="width:100%;height:30px; float:right;margin-top:10px;">
+                    <div id="DivDefaultPrice" class="DivFieldSection" runat="server" visible="false">
+                        <div class="CreditValueLable">مبلغ:</div>
+                        <asp:Label ID="lblPrice" runat="server"></asp:Label>
+                        <asp:Label ID="lblUnitPrice" runat="server"></asp:Label>
+                    </div>
+
+                    <div id="DivUserPrice" class="DivFieldSection" runat="server" visible="false">
+                        <div class="CreditValueLable">مبلغ:</div>
+                        <div class="CreditValueFiled">
+                            <asp:TextBox ID="txtPrice" runat="server"></asp:TextBox>
+                              <asp:RequiredFieldValidator runat="server" ValidationGroup="Save1"   ForeColor="Red" ClientIDMode="Static" 
+                             ID="RequiredFieldValidator5" Display="Dynamic" ControlToValidate="txtPrice" ErrorMessage="*"></asp:RequiredFieldValidator>
+                        </div>
+                        <div>
+                            <asp:Label ID="lblUnitPrice1" runat="server"></asp:Label></div>
+                    </div>
+                   </div>
+                    <div class="Label">روش پرداخت: </div>
+                  
+                  <%--  <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>--%>
+                    <%--<asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Conditional">
+                                    <ContentTemplate>--%>
+                    <asp:RadioButtonList ID="rblPayment" runat="server" AutoPostBack="True"
+                        DataTextField="Name" DataValueField="Value" RepeatDirection="Horizontal" RepeatLayout="Table" Width="400px"
+                        OnSelectedIndexChanged="rblPayment_SelectedIndexChanged">
+                    </asp:RadioButtonList>
+                    <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ValidationGroup="SaveInfo" ErrorMessage="*" ForeColor="Red" ControlToValidate="rblPayment"
+                        SetFocusOnError="True" InitialValue=""> </asp:RequiredFieldValidator>
+
+
+                    <div class="DivFieldsContainerSection">
+                        <div id="Div4">
+                            <%--AssociatedUpdatePanelID="UpdatePanel2"--%>
+                            <asp:UpdateProgress ID="updateProgress" runat="server">
+                                <ProgressTemplate>
+                                    <img alt="" width="30" height="30" src="Them/Blue/Admin/Image/ajax-loader.gif" />
+                                </ProgressTemplate>
+                            </asp:UpdateProgress>
+
+
+
+                        </div>
+                    </div>
+
+                    <div id="divFish" class="divFish" runat="server" visible="false">
+                            <div class="RegisterPaymentName">شماره فیش:</div>
+                             <div class="RegisterPaymentNumberFish"> <asp:TextBox ID="txtFish" runat="server"></asp:TextBox></div>
+                    </div>
+
+                    <div id="divceack" runat="server" visible="false">
+                        <div id="Div8" class="DivFieldSection">
+                            <div class="RegisterPaymentName">شماره چک:</div>
+                           <div class="RegisterPaymentValue">  <asp:TextBox ID="txtceack" runat="server"></asp:TextBox></div>
+                        </div>
+
+                        <div id="divSarresidcheck" class="DivFieldSection">
+                            <div class="RegisterPaymentName">تاریخ سررسید چک:</div>
+                          <div class="RegisterPaymentValue">   <asp:TextBox ID="txtDate" runat="server"></asp:TextBox></div>
+                        </div>
+
+
+
+                        <%--  <div id="Div10" class="DivFieldSection">
+       <div  class="Label">بانک:</div>
+                                           <asp:DropDownList ID="drpPaymentCeack" runat="server" DataTextField="Text" 
+                                            DataValueField="bankId" Font-Names="Tahoma" Font-Size="8pt"  Visible="false">
+                                        </asp:DropDownList>
+                                            </div>--%>
+                    </div>
+
+                    <%-- </ContentTemplate>
+                                </asp:UpdatePanel>--%>
+
+                    <div class="registerArea" visible="false" id="divBank" runat="server">
+                        <div class="RegisterPaymentName">نام بانک:</div>
+                        <div class="RegisterPaymentValue">
+                            <asp:DropDownList ID="drpPayment" runat="server" DataTextField="Text"
+                                DataValueField="bankId" Font-Names="Tahoma" Font-Size="8pt">
+                            </asp:DropDownList>
+                        </div>
+                       
+                    </div>
+                     <div class="RegisterPaymentBtn">
+                        <asp:Button ID="btnSubmit"  runat="server" Font-Names="Tahoma" Text="تایید"
+                            ValidationGroup="Save1" CssClass="btnSend" OnClick="btnSubmit_Click" />
+</div>
+                    <asp:Label ID="lblMessage" runat="server"></asp:Label>
+
+                </div>
+            </div>
+        </asp:Panel>
+    </div>
+</asp:Content>

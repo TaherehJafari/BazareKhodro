@@ -1,0 +1,322 @@
+﻿<%@ Page Title="" Language="C#"  AutoEventWireup="true" CodeFile="ShoppingList.aspx.cs" Inherits="ShoppingList" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <link href='<%= ResolveUrl("~/Themes/Public/shop/css/grd.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("~/Themes/Admin/Module/jquery-ui-1.9.1.custom.css")%>' rel="stylesheet" />
+
+
+    <script src='<%=ResolveUrl("~/Themes/Admin/Js/jquery.js")%>' type="text/javascript"></script>   
+     <script src='<%=ResolveUrl("~/Themes/Admin/Module/jquery-ui-1.8.24.custom.min.js")%>' type="text/javascript"></script>
+    <script src='<%=ResolveUrl("~/Themes/Admin/Js/Grid.js")%>' type="text/javascript"></script>
+    
+        <style type="text/css">
+        #TB_window {
+    background: none repeat scroll 0 0 #FFFFFF;
+    border: 4px solid #525252;
+    color: #000000;
+    display: none;
+    text-align: left;
+    z-index: 102;
+}
+#TB_title {
+    background-color: #E8E8E8;
+    height: 27px;
+}
+#TB_ajaxContent {
+    clear: both;
+    line-height: 1.4em;
+    overflow: auto;
+    padding: 2px 15px 15px;
+    text-align: left;
+    background:#fff;
+}
+#TB_ajaxWindowTitle {
+    float: left;
+    margin-bottom: 1px;
+    padding: 7px 0 5px 10px;
+}
+#TB_closeAjaxWindow {
+    float: right;
+    margin-bottom: 1px;
+    padding: 7px 10px 5px 0;
+    text-align: right;
+}
+#TB_window a:link {
+    color: #666666;
+}
+
+
+        
+        .divrtl
+        {
+            text-align: right;
+            width: 120px;
+            float: right;
+            font-family:Tahoma;
+            font-size:10pt;
+        }
+        
+        .table
+        {
+            font-family: Tahoma;
+            font-size: 10pt;
+            width: 100%;
+        }
+        .table tr td
+        {
+            padding-top: 5px;
+        }
+        
+        .Row
+        {
+            width: 800px;
+            clear: both;
+            float: right;
+            padding-top: 5px;
+            font-family: Tahoma;
+            font-size: 10pt;
+            padding-bottom: 5px;
+        }
+    </style> 
+    
+    <script type="text/javascript">
+     function calldetail(Id) {
+            $('#TB_window').hide();
+            var jq = $("#" + Id);
+            var position = jq.offset();
+            var data = $("#GridViewMaster");
+            $("#TB_window").addClass("loadingDetail");
+            $("#TB_window").css('background-color', 'Black');
+
+            $("#LoadImage").show();
+            $("#TB_window").css({ "top": position.top, "left": position.left, "position": "absolute" });
+            var Id = $("#"+Id.toString().replace("btnDetail", "hdID")).val();
+            $("#GridView1").empty();
+            $('#TB_window').show(1000);
+            $.ajax({
+                type: "POST",
+                contentType: "application/json; charset=utf-8",
+                url: "/WebService/WebService.asmx/BindDetailOrder",
+                data: '{"Id":"' + parseInt(Id) + '"}',
+                dataType: "json",
+                success: function (data) {
+                    $("#GridView1").append("<tr valign='middle' align='center' style='color:#CCCCFF;background-color:#003399;font-weight:bold;'><th scope='col'>قیمت</th><th scope='col'>تعداد</th><th scope='col'>محصول</th><th scope='col'>ردیف </th></tr>");
+                    var countAll = 0;
+                    var Price = 0;
+                    for (var i = 0; i < data.d.length; i++) {
+                        if (data.d[i].Price.toString() != "")
+                            //Price = parseInt(data.d[i].Price.replace(',',''));
+                        $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:White;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' ><td valign='middle' align='center' >" + data.d[i].Price + "</td><td valign='middle' align='center'>" + data.d[i].Quantity + "</td><td valign='middle' align='center'>" + data.d[i].ProductTitle + "</td><td valign='middle' align='center'>" + data.d[i].RowNumber + "</td></tr>");
+                        //countAll += parseInt(data.d[i].Quantity);
+
+                    }
+                    //if (Price != 0)
+                    //    $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:#99CCCC;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' >"+"<th valign='middle' align='center' colspan='2' > مبلغ کل:" + Price + "  </th><th valign='middle' align='center' colspan='2' >تعداد کل:" + countAll +"</th></tr>");
+                    //else
+                    //    $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:#99CCCC;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' ><th valign='middle' align='center' colspan='4' >تعداد کل:" + countAll + "</th></tr>");
+                    //         $("#TB_window").css('background-color', '#FFFFFF');
+                    $("#LoadImage").hide();
+                    $("#TB_window").removeClass("loadingDetail");
+
+                    //                        99CCCC
+                },
+                error: function (result) {
+                    alert("Error");
+                }
+            });
+            // });
+     }
+
+     function hideDetail() {
+         $(document).ready(function () {
+
+             $('#TB_window').hide(2000);
+         });
+
+     }
+
+     function callUserdetail(Id) {
+         $('#TB_window').hide();
+         var jq = $("#" + Id);
+         var position = jq.offset();
+         var data = $("#GridViewMaster");
+         $("#TB_window").addClass("loadingDetail");
+         $("#TB_window").css('background-color', 'Black');
+
+         $("#LoadImage").show();
+         $("#TB_window").css({ "top": position.top, "left": position.left, "position": "absolute" });
+         var Id = $("#" + Id.toString().replace("btnUserDetail", "hdUsID")).val();
+         $("#GridView1").empty();
+         $('#TB_window').show(1000);
+         $.ajax({
+             type: "POST",
+             contentType: "application/json; charset=utf-8",
+             url: "/WebService/WebService.asmx/BindDetailUser",
+             data: '{"Id":"' + parseInt(Id) + '"}',
+             dataType: "json",
+             success: function (data) {
+                 $("#GridView1").append("<tr valign='middle' align='center' style='color:#CCCCFF;background-color:#003399;font-weight:bold;'><th scope='col'>آدرس</th><th scope='col'>تلفن</th><th scope='col'>موبایل</th></tr>");
+                 var countAll = 0;
+                 var Price = 0;
+                 for (var i = 0; i < data.d.length; i++) {
+                     //if (data.d[i].Price.toString() != "")
+                         //Price = parseInt(data.d[i].Price.replace(',',''));
+                         $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:White;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' ><td valign='middle' align='center' >" + data.d[i].address + "</td><td valign='middle' align='center'>" + data.d[i].mobile + "</td><td valign='middle' align='center'>" + data.d[i].tell + "</td></tr>");
+                     //countAll += parseInt(data.d[i].Quantity);
+
+                 }
+                 //if (Price != 0)
+                 //    $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:#99CCCC;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' >"+"<th valign='middle' align='center' colspan='2' > مبلغ کل:" + Price + "  </th><th valign='middle' align='center' colspan='2' >تعداد کل:" + countAll +"</th></tr>");
+                 //else
+                 //    $("#GridView1").append("<tr valign='middle' align='center' style='color:#003399;background-color:#99CCCC;border-color:Black;border-width:1px;border-style:solid;font-family:Tahoma;font-size:8pt;' ><th valign='middle' align='center' colspan='4' >تعداد کل:" + countAll + "</th></tr>");
+                 //         $("#TB_window").css('background-color', '#FFFFFF');
+                 $("#LoadImage").hide();
+                 $("#TB_window").removeClass("loadingDetail");
+
+                 //                        99CCCC
+             },
+             error: function (result) {
+                 alert("Error");
+             }
+         });
+         // });
+     }
+  
+
+    </script>
+</asp:Content>
+
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+    <%--<asp:ScriptManager ID="scriptManager1" runat="server"></asp:ScriptManager>--%>
+    <div id="Add" style="overflow: none; display: none">
+    </div>
+    <asp:Label ID="lblalert" runat="server" Font-Names="Tahoma"  
+           Font-Size="9pt" ForeColor="red"></asp:Label>
+    <asp:Panel ID="Panel1" runat="server" Style="direction:rtl">
+       <%--  <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional">
+                <ContentTemplate>--%>
+           
+                        <asp:GridView ID="grdProductOrder" CssClass="GridStyle"  runat="server"  AllowPaging="True" 
+                        PagerSettings-Visible="false" Width="100%"  AutoGenerateColumns="False" 
+                        DataKeyNames="Id,IsRead" CellPadding="4"  GridLines="None" OnRowCommand="grdProductOrder_RowCommand">
+                            <AlternatingRowStyle   />
+                        <Columns>
+                         <%--   <asp:TemplateField ItemStyle-Width="6%">
+                            
+
+<ItemStyle Width="6%"></ItemStyle>
+                            </asp:TemplateField>--%>
+              
+                            <asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber"    />
+<asp:BoundField DataField="TrackingCode" HeaderText="کد پیگیری"  />
+                        
+                             
+
+                                   <asp:TemplateField  HeaderText="نام" >
+                        <ItemTemplate>
+                     <%--       <asp:ImageButton ID="btnCustomerDetail" CommandName="Customer"  CommandArgument='<%# Eval("Id")%>'   runat="server"  ImageUrl="~/Themes/Admin/Image/Grid/detail.png"
+                                Width="15px" Height="15px" ToolTip="مشخصات مشتری"      />--%>
+                           
+                            <div style="text-align:center;">
+                                 <%# Eval("Name")%>
+                             <asp:HiddenField ID="hdUsID" runat="server" Value='<%# Eval("customId")%>'/> 
+                       <input id="btnUserDetail" type="button" class="detail" style="background-image:url(Themes/Public/shop/images/user_blue_edit.png);width:25px;height:25px;" runat="server"  onclick="callUserdetail(this.id);"  value="" />
+                            </div>
+                                 <%--<asp:HiddenField ID="hdUsID" runat="server" Value='<%# Eval("customId")%>'/> 
+                       <input id="btnUserDetail" type="button" class="detail" runat="server"  onclick="callUserdetail(this.id);"  value="" />--%>
+                                  </ItemTemplate>
+                      
+                    </asp:TemplateField>
+
+<%--<asp:BoundField DataField="UserName" HeaderText="کاربر" />--%>
+<asp:BoundField DataField="SendDate" HeaderText="تاریخ سفارش"   />
+<asp:BoundField DataField="CreatDate" HeaderText="تاریخ ثبت" />
+                            <asp:BoundField DataField="PaymentStatuse" HeaderText=" وضعیت پرداخت"  />
+                            
+                            <asp:TemplateField  HeaderText="لیست سفارش" >
+                        <ItemTemplate>
+                                               <asp:HiddenField ID="hdID" runat="server" Value='<%# Eval("Id")%>'/> 
+                                    <input id="btnDetail" type="button" class="detail" style="background-image:url(Themes/Public/shop/images/detail.png);text-align:center;width:24px;height:24px;" runat="server"  onclick="calldetail(this.id);"  value="" />
+                                  </ItemTemplate>
+                      
+                    </asp:TemplateField>
+
+      <asp:TemplateField  HeaderText="فاکتور خرید">
+                        <ItemTemplate>
+                                 <asp:HiddenField ID="hdOrderLine" runat="server" Value='<%# Eval("Id")%>'/> 
+                             <input id="btbOrderLine" type="button" class="detail" style="background-image:url(Themes/Public/shop/images/factor.png);text-align:center;width:24px;height:24px;" runat="server"  onclick="OpenFactor(this.id);"  value="" />
+                              
+                     <%-- <asp:ImageButton ID="btbOrderLine" CommandName="FactorRow"  CommandArgument='<%# Eval("Id")%>' runat="server"  ImageUrl="~/Themes/Admin/Image/Grid/basket.png"
+                                Width="15px" Height="15px" ToolTip="فاکتور خرید"/>--%>
+                                  </ItemTemplate>
+                      
+                    </asp:TemplateField>
+       
+                        </Columns>
+                        <EmptyDataTemplate>
+                            تاکنون هیچ اطلاعاتی ثبت نشده است
+                        </EmptyDataTemplate>
+                            <FooterStyle  />
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+
+<PagerStyle CssClass="FooterGrid" ></PagerStyle>
+                            <RowStyle  />
+                            <SelectedRowStyle  />
+                            <SortedAscendingCellStyle  />
+                            <SortedAscendingHeaderStyle  />
+                            <SortedDescendingCellStyle />
+                            <SortedDescendingHeaderStyle />
+                    </asp:GridView>
+
+    <script type="text/javascript">
+        function OpenFactor(Idb) {
+            var Id = $("#" + Idb.toString().replace("btbOrderLine", "hdOrderLine")).val();
+            $("#Add").empty();
+
+            $("#Add").append('<iframe id="I1"   onload = "setIframeHeight( this.id )"  style="border: 1px dotted #000000; background-color: White;width:750px;min-height:300px; name="I1" src=Factor.aspx?Fac=2&Id=' + Id + '></iframe>');
+            $("#Add").dialog('open');
+        }
+       $(document).ready(function () {
+            $("#Add").dialog({
+                autoOpen: false
+            , width: 800,
+                modal: true
+            });
+      });
+        function pageLoad(sender, args) {
+            if (args.get_isPartialLoad()) {
+                $("#Add").dialog({
+                    autoOpen: false,
+                    width: 800,
+                    modal: true
+                });
+            }
+        }
+</script>
+
+    <%--                </ContentTemplate>
+            </asp:UpdatePanel>--%>
+
+        
+                    <div id="TB_window" style=" width: 430px; display: none;">
+<div id="TB_title">
+<div id="TB_ajaxWindowTitle"></div>
+<div id="TB_closeAjaxWindow"><a id="TB_closeWindowButton"href="javascript:void(0)" onclick="hideDetail()">close</a> </div></div>
+<div style="width:400px;height:145px" id="TB_ajaxContent">
+<p>
+
+    <img alt="" id="LoadImage"  style="display:none;padding-top:50px;padding-left:80px" src="images/loadingAnimation.gif" />
+
+<table id="GridView1"   cellspacing="0" cellpadding="4" border="1" style="direction:ltr;White;border-color:#3366CC;border-width:1px;border-style:None;width:100%;border-collapse:collapse;" id="Table1" rules="all">
+	</table>
+
+</p>
+
+
+</div>
+</div>
+        </asp:Panel>
+ 
+</asp:Content>
+

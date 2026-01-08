@@ -1,0 +1,30 @@
+﻿#header_top ul li, .header_top ul li {
+    display: inline-block
+}
+
+    #header_top ul li a, .header_top ul li a {
+        padding: 4px 10px;
+        display: inline-block
+    }
+
+.img-user {
+    margin: 2px 0 0;
+    float: left;
+    height: 15px
+}
+
+#header_top ul li a#lblNa {
+    padding: 0
+}
+.ui-dialog-titlebar.ui-widget-header.ui-corner-all.ui-helper-clearfix.ui-draggable-handle {
+    background-color: green !important;
+    color: white !important;
+    width: 105% !important;
+    border-radius: 3px !important;
+}
+
+.ui-button.ui-widget.ui-state-default.ui-corner-all.ui-button-icon-only.ui-dialog-titlebar-close {
+    border: none;
+    background-color: unset !important;
+    padding: 9px;
+}

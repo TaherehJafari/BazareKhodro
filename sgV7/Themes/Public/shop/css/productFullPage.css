@@ -1,0 +1,74 @@
+﻿.ProductDetail-pg{
+    width:100%;
+    padding: 0;
+    font-family:iransans;
+}
+.product-detail-page{
+    background: #fff !important;
+    padding: 0px 0px !important;
+    border: 0px solid !important;
+}
+.zoomContainer {
+    max-width: 100% !important;
+}
+.zoominner img {
+    max-height: initial !important;
+    min-height: 250px;
+    width: auto !important;
+    cursor: zoom-in;
+    max-width: 100% !important;
+    border: 0px !important;
+    height: auto !important;
+}
+
+.zoomLens{
+    max-width:200px;
+    max-height:200px;
+}
+.product_page{
+    padding:0 15px;
+}
+.zoom-wrapper {
+    border: 0px solid ; 
+    padding: 0px; 
+}
+.product-right,.product-left{
+    padding:0;
+}
+.mtb,.product-lefttop {
+    padding:0 ;
+    border-right:0px;
+    border-left:0;
+    border-top:0;
+    border-bottom: dashed 1px #ccc;
+    border-radius: 0px;
+   
+}
+.Sitemap h2, .Sitemap h1 {
+    font-size: 20px;
+}
+.Sitemap h2 a,.Sitemap h1 a,.Sitemap .Sp{
+    color: #da1717;
+}
+.prodt-tit{
+    padding-bottom:0;
+    padding-top: 0px;
+    font-size: 13px !important;
+}
+.prodt-tit::before {
+    border-bottom: 11px solid transparent;
+    border-right: 11px solid #ff5252;
+    border-top: 11px solid;
+}
+.prodt-dc{
+    font-size: 13px
+}
+.sp .spicial {
+    color: #2025c7;
+    font-size: 22px;
+   left: 0px; 
+    position: relative;
+    top: -15px;
+    z-index: 9;
+    text-shadow: 2px 3px 3px #a6a6a6;
+}

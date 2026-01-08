@@ -1,0 +1,342 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminthemeSupplier.master.cs" Inherits="Admin_AdminthemeSupplier" %>
+
+<%@ Register Src="~/Module/Info.ascx" TagName="Info" TagPrefix="Info" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link href="/Themes/Admintheme/Styles/bootstrap-responsive.css" rel="stylesheet" type="text/css" />
+    <link href="../Themes/Admintheme/Styles/bootstrap.css" rel="stylesheet" type="text/css" />
+    <link href="../Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+
+    <%--<link href="../Themes/Admintheme/Styles/stylesheetSupplier.css" rel="stylesheet" />--%>
+
+    <link href="../Themes/Admintheme/Module/jquery-ui-1.9.1.custom.css" rel="stylesheet"
+        type="text/css" />
+    <link href="../Themes/Admintheme/Styles/Grid.css" rel="stylesheet" type="text/css" />
+    <script src="/Themes/Admintheme/Js/jquery.min.js"></script>
+
+    <script src="../Themes/Admintheme/Js/jquery.blockUI.js"></script>
+    <style>
+        #matn #Title {
+            display: none;
+        }
+
+        .rsss #Title {
+            display: none;
+        }
+
+
+        .inner {
+            overflow: hidden;
+            display: none;
+        }
+
+
+    </style>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $.blockUI({ message: null });
+        });
+
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $(window).load(function () { $.unblockUI(); });
+        })
+
+    </script>
+
+    <script type="text/javascript">
+        //$(document).ready(function () {
+
+        //    var flag1 = true;
+        //    $(".rightmenu > li:first-child > a").click(function () {
+        //        if (flag1 == false) {
+        //            $(this).removeClass("bt").addClass("tp");
+        //            $(this).siblings().slideDown();
+        //            flag1 = true;
+        //        }
+        //        else {
+        //            $(this).removeClass("tp").addClass("bt");
+        //            $(this).siblings().slideUp();
+        //            flag1 = false;
+        //        }
+
+        //    });
+
+        //    var flag2 = false;
+        //    $(".rightmenu > li:nth-child(2) > a").click(function () {
+        //        if (flag2 == false) {
+        //            $(this).addClass("hd");
+        //            $(this).siblings().slideDown(300);
+        //            flag2 = true;
+        //        }
+        //        else {
+        //            $(this).removeClass("hd");
+        //            $(this).siblings().slideUp(300);
+        //            flag2 = false;
+        //        }
+
+        //    });
+
+        //    var flag3 = false;
+        //    $(".rightmenu > li:nth-child(3)> a").click(function () {
+        //        if (flag3 == false) {
+        //            $(this).addClass("hd");
+        //            $(this).siblings().slideDown(300);
+        //            flag3 = true;
+        //        }
+        //        else {
+        //            $(this).removeClass("hd");
+        //            $(this).siblings().slideUp(300);
+        //            flag3 = false;
+        //        }
+
+        //    });
+
+        //});
+        $(document).ready(function () {
+            //$('.rightmenu > li:first-child > ul').hasClass('show');
+
+            $('.toggle').click(function (e) {
+                e.preventDefault();
+
+                var $this = $(this);
+
+                if ($this.next().hasClass('show')) {
+                    $this.next().removeClass('show');
+                    $this.next().slideUp(350);
+                } else {
+                    $this.parent().parent().find('li .inner').removeClass('show');
+                    $this.parent().parent().find('li .inner').slideUp(350);
+                    $this.next().toggleClass('show');
+                    $this.next().slideToggle(350);
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+     <link href='<%=ResolveUrl("../Themes/Admintheme/Styles/"+CssName)%>' rel="stylesheet" />
+    <form id="form1" runat="server" lang="fa">
+
+
+
+        <asp:ScriptManager ID="ScriptManager" runat="server" ScriptMode="Release">
+            <CompositeScript>
+                <Scripts>
+
+                    <asp:ScriptReference Path="~/Themes/Admintheme/Module/jquery-1.8.2.min.js" />
+                    <asp:ScriptReference Path="~/Themes/Admintheme/Js/jquery.blockUI.js" />
+                    <asp:ScriptReference Path="~/Themes/Admintheme/Module/jquery-ui-1.8.24.custom.min.js" />
+
+                </Scripts>
+            </CompositeScript>
+        </asp:ScriptManager>
+
+
+
+
+
+        <div id="master">
+
+
+
+
+
+
+            <!--first-c-start-->
+            <div class="container-fluid" id="row1">
+                
+
+                    <div class="hedaer">
+                        <!--row1hedaer start-->
+                        <div class="row-fluid" id="row1header">
+
+                            <div class="topheadinner">
+                                <div class="span6 hidden-phone" id="headericons">
+                                   
+                                    <ul class="profile">
+                                        <li>خوش آمدید ، <asp:Label ID="lblLoginUserName" runat="server" Text=""></asp:Label> </li>
+                                        <li><a href="../..?ReturnAddress=Admin/AdminSupplier.aspx" >صفحه اصلی
+                                        </a></li>
+                                     
+                                        <li><a href='<%= Request.Url.ToString().Contains("Concert")?"../User.aspx":"User.aspx" %>'>حساب کاربری من
+                                        </a></li>
+
+
+                                        <li>
+                                            <asp:LinkButton ID="LnExis" OnClick="LnExis_Click" runat="server">خروج</asp:LinkButton>
+                                        </li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="span6 hidden-phone" id="hedaerdate">
+                                    <div class="divinnerd" style="visibility: hidden;">تاریخ</div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!--row1hedaer end-->
+
+                        <!--row2header start-->
+                        <div class="row-fluid" id="row2hedaer">
+
+                            <div class="inner-div">
+
+                                <div class="span3" id="logo">
+                                    <div class="innerlogo">
+                                        <img src="/Themes/Admintheme/Image/Supplier-min.png" />
+                                    </div>
+                                </div>
+                                <div class="span9" id="advertisment">
+
+
+                                    <div class="row-fluid" id="menu">
+
+                                        <div class="span12 sokhan" id="sokhan">
+                                            <div class="rsss">
+                                                <Info:Info PublicId="21" runat="Server" />
+                                            </div>
+                                        </div>
+                                        <div class="span12 menu" id="nav">
+                                            <ul class="mainmenu">
+                                                <asp:Literal ID="LiteralhorizontalMenu" runat="server"></asp:Literal>
+
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!--row2hedaer end-->
+                    </div>
+
+             
+
+            </div>
+            <!--first-c-end-->
+
+
+
+
+
+            <!--second-c-start-->
+            <div class="container-fluid row2" id="row2">
+                <div class="row">
+
+                    <div class="articles">
+                        <div class="row-fluid">
+                            <div class="span12">
+                                <!--right panel start-->
+                                <div class="span3" id="righ-panel">
+                                    <div class="inner-divs">
+                                        <ul class="accordion rightmenu">
+
+                                            <asp:Literal ID="LiteralVerticalMenu" runat="server"></asp:Literal>
+
+                                        </ul>
+                                    </div>
+
+
+
+                                </div>
+                                <!--right panel end-->
+
+
+                                <!--left panel start-->
+                                <div class="span9" id="left-panel">
+
+
+
+
+
+
+
+
+
+                                    <div id="left">
+                                        <div class="inner-divs">
+                                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                            </asp:ContentPlaceHolder>
+
+                                        </div>
+                                    </div>
+
+
+
+                                </div>
+                                <!--left panel end-->
+
+
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!--second-c-end-->
+
+
+
+
+
+
+            <!--last1-c-start-->
+            <div class="container-fluid" id="row3">
+                <div class="row">
+
+                    <div class="coppy-right">
+                        <div class="row-fluid">
+
+                            <div class="span12" id="matn">
+                                <Info:Info PublicId="20" runat="Server" />
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!--last1-c-end-->
+
+            <script src='<%= ResolveUrl("~/Themes/Admintheme/Js/bootstrap.js")%>' type="text/javascript"></script>
+
+            <script type="text/javascript">
+                $(document).ready(function () {
+                    $('[data-toggle="tooltip"]').tooltip({
+                        placement: 'top'
+                    });
+                });
+            </script>
+
+
+
+        </div>
+
+
+
+
+
+    </form>
+</body>
+</html>

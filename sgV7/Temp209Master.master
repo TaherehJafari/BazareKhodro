@@ -1,0 +1,712 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp209Master.master.cs" Inherits="Temp209Master" %>
+
+
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="Image" TagName="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/FavoriteList.ascx" TagPrefix="Image" TagName="FavoriteList" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="Image" TagName="MenuMultipurpose" %>
+
+<%@ Register Src="~/Module/MenuMultiColum.ascx" TagPrefix="Box" TagName="MenuMultiColum" %>
+<%@ Register Src="~/Module/Favorites.ascx" TagPrefix="Box" TagName="Favorites" %>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+    <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet" />
+
+    <link href="Themes/Temp209/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp197/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp197/scripts/date.js")%>' type="text/javascript"></script>
+
+
+
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style>
+    </style>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <div class="container-fluid noPad">
+            <header>
+                <div style="display: none" id="mobile">
+                    <div class="">
+                        <div id="Div1" class="container-fluid header_top noPad" runat="server">
+                            <div class="col-sm-3 col-xs-5   logo">
+                                <Image:Image runat="server" ID="Image4" PublicId="5" />
+                            </div>
+                            <ul class="my_header_links col-xs-7 col-sm-8" style="position: relative; right: 13%;">
+                                <div id="Div2" runat="server" visible="false" style="display: inline-block;">
+                                    <li id="lblName1" style="color: #fff; display: none">
+                                        <asp:Label ID="Label1" runat="server" Font-Size="9pt"></asp:Label>
+                                        <asp:Label ID="Label3" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                    </li>
+
+                                    <li style="color: #fff;">
+                                        <asp:Label ID="Label4" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                                    </li>
+                                </div>
+                                <div id="divRegister" style="display: inline-block;">
+                                    <%-- <li class="last registeric">
+                                        <i class="far fa-user" style="font-size: 16px;padding: 10px;vertical-align: middle;"></i>
+                                        <a  href="login.aspx"  class="mainlogin">
+                                           ورود به حساب کاربری
+                                        </a>
+                                    </li>--%>
+                                    <Info:Info runat="server" ID="Info4" PublicId="43" />
+                                </div>
+                                <div style="display: inline-block;">
+                                    <Info:Info runat="server" ID="Info5" PublicId="44" />
+
+                                </div>
+                                <span class="cartButton1">
+
+                                    <i id="cartButton1" title="علاقه مندی ها" class="far fa-heart " style="font-size: 24px;"></i>
+                                </span>
+                                <div id="Div3" runat="server" visible="False">
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink2" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink4" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink5" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink6" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <a href="formlist.aspx">
+                                            <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                                    </li>
+                                    <li>
+                                        <a href="formpayment.aspx">
+                                            <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink7" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                        <asp:Label ID="Label5" runat="server"></asp:Label>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink8" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink9" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                        </asp:HyperLink>
+
+                                    </li>
+                                    <li>
+                                        <asp:LinkButton runat="server" ID="LinkButton1" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                    </li>
+
+                                </div>
+
+                                <span class="top-basket">
+
+
+                                    <span>
+                                        <asp:HyperLink ID="HyperLink10" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                            <i class="fas fa-shopping-cart" style="font-size: 17px; color: #616161; padding-right: 8px; display: none"></i>
+
+                                            <span>
+                                                <label style="font-weight: bold; display: none; border-radius: 50%; background: #00bfd6; padding: 1px 8px; color: #fff;">
+                                                    <asp:Label ID="Label6" runat="server" Text="0"></asp:Label>
+                                                </label>
+                                            </span>
+                                        </asp:HyperLink>
+                                    </span>
+                                </span>
+                            </ul>
+                        </div>
+                        <div class="col-md-12 col-sm-12 col-xs-12 " style="margin-top: -3%;">
+                        </div>
+
+                        <div class="col-md-3 col-sm-3 col-xs-4 ">
+                        </div>
+                        <div class="col-md-9 col-sm-8 col-xs-offset-2 col-xs-9 " style="">
+                            <SearchShop:SearchShop runat="server" ID="SearchShop1" />
+                        </div>
+                        <div class=" col-sm-12 col-xs-12">
+                            <div class="  col-sm-3 col-xs-6" id="menuProuduct">
+                                <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose3" PublicId="1" />
+                            </div>
+                            <div class=" col-sm-9 col-xs-6" id="menu" style="float: left">
+                                <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose1" PublicId="2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <div class="menuHo">
+      <div class="screen">
+          <div class=" ">
+
+              <div id="header_top" class="container-fluid header_top noPad" runat="server">
+                  <div class="col-md-3 col-sm-4 col-xs-4 logo" id="logoAsli" style="position: relative; top: -34px;">
+                      <div class="logo1">
+                          <Image:Image runat="server" ID="Image1" PublicId="5" />
+                      </div>
+
+                  </div>
+
+                  <div class="col-md-10  SearchShop-pd">
+
+                      <ul class="my_header_links col-md-11 col-sm-6 col-xs-6 text-left" style="text-align: left; position: relative; left: -58px;">
+                          <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                              <li id="lblName1" style="color: #fff; display: none">
+                                  <asp:Label ID="lblName" runat="server" Font-Size="9pt"></asp:Label>
+                                  <asp:Label ID="Label2" runat="server" Font-Size="9pt" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                              </li>
+
+                              <li style="color: #fff;">
+                                  <asp:Label ID="lblCredit" runat="server" Text="<%$Resources:Resource, OurCredit %>"></asp:Label>
+                              </li>
+                          </div>
+                          <div id="divRegister" style="display: inline-block;">
+                              <%-- <li class="last registeric">
+                                        <i class="far fa-user" style="font-size: 16px;padding: 10px;vertical-align: middle;"></i>
+                                        <a  href="login.aspx"  class="mainlogin">
+                                           ورود به حساب کاربری
+                                        </a>
+                                    </li>--%>
+                              <Info:Info runat="server" ID="Info" PublicId="43" />
+                          </div>
+                          <div class="afterLogin" style="display: inline-block;">
+                              <Info:Info runat="server" ID="Info3" PublicId="44" />
+                          </div>
+                          <div id="Plcresponsepage" runat="server" visible="False" style="display: none">
+                              <li>
+                                  <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="HyperLink3" Text="<%$Resources:Resource, TransactionList %>" NavigateUrl="ShoppingTransaction.aspx" runat="server">
+                                    
+                                  </asp:HyperLink>
+                              </li>
+                              <li>
+                                  <a href="formlist.aspx">
+                                      <asp:Label runat="server" Text="<%$Resources:Resource, ListOfForms %>"></asp:Label></a>
+                              </li>
+                              <li>
+                                  <a href="formpayment.aspx">
+                                      <asp:Label runat="server" Text="<%$Resources:Resource, BillOfForms %>"></asp:Label></a>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SendTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                  <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                  </asp:HyperLink>
+                              </li>
+                              <li>
+                                  <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                  </asp:HyperLink>
+
+                              </li>
+                              <li>
+                                  <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                              </li>
+                          </div>
+                          <span class="top-basket">
+                              <asp:PlaceHolder ID="plcFavoriteList" runat="server"></asp:PlaceHolder>
+                                    <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+                                        <ContentTemplate>
+                              <span style="display: none">
+                                  <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                      <i class="fas fa-shopping-cart" style="font-size: 17px; color: #616161; padding-right: 8px; display: none"></i>
+
+                                      <span>
+                                          <label style="font-weight: bold; display: none; border-radius: 50%; background: #00bfd6; padding: 1px 8px; color: #fff;">
+                                              <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                          </label>
+                                      </span>
+                                  </asp:HyperLink>
+                              </span>
+                                        </ContentTemplate>
+                                    </asp:UpdatePanel>
+                          </span>
+                      </ul>
+                      <div class="col-md-12 col-sm-12 col-xs-12">
+                          <div class="col-md-8 col-xs-9 cl-sm-9" id="menuHo" style="margin-top: 1%; padding: 0px;">
+                              <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose" PublicId="2" />
+                          </div>
+                          <div class="col-md-4 col-sm-4 col-xs-4 " style="position: relative; left: -20px;">
+                              <SearchShop:SearchShop runat="server" ID="SearchShop" />
+
+                          </div>
+
+
+                      </div>
+
+
+                  </div>
+
+
+
+
+              </div>
+
+
+
+
+          </div>
+      </div>
+      <div class=" menu1">
+
+
+          <div class="col-md-3 col-sm-4
+				   col-xs-4 "
+              id="menuFull" style="padding-right: 7%; margin-top: -5.0%; z-index: 10;">
+
+
+
+              <i class="fa fa-bars menuFull"><span style="font-family: iransans; font-size: 15px; padding-right: 10px; padding-top: 10px; color: black !important;">دسته بندی محصولات</span></i>
+
+              <div id="navbar-menulist" style="display: none; position: absolute; width: 100%;">
+                  <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose2" PublicId="1" />
+              </div>
+          </div>
+
+      </div>
+      <div class="container menuright" style="display: none">
+
+
+          <div class="col-md-3 col-sm-4 col-xs-4 " id="menuright" style="padding-right: 3%; margin-top: -4%; padding-right: 4%; z-index: 10;">
+
+
+
+              <i class="fa fa-bars menuright1"><span style="font-family: iransans; font-size: 15px; padding-right: 10px; padding-top: 10px">دسته بندی محصولات</span></i>
+
+              <div id="navbar-menulistright" style="display: none; position: absolute; width: 100%;">
+                  <Image:MenuMultipurpose runat="server" ID="MenuMultipurpose4" PublicId="1" />
+              </div>
+          </div>
+      </div>
+  </div>
+        </header>
+
+            <div id="Master" runat="server">
+                <div class="container-fluid noPad fix-h">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+        <footer>
+
+            <div class="col-md-12 col-sm-12 col-xs-12 top-footer">
+                <Info:Info runat="server" ID="Info1" PublicId="9" />
+            </div>
+            <div class="footer_bottom">
+                <div class="col-md-12 col-sm-12 col-xs-12 info-footer">
+                    <Info:Info runat="server" ID="Info2" PublicId="2" />
+                </div>
+            </div>
+        </footer>
+        </div>
+
+    </form>
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+
+
+
+
+
+
+
+
+
+
+
+            $(".table2").addClass("table-responsive");
+            $(".table1").addClass("table-responsive");
+            $(".table3").addClass("table-responsive");
+
+            $("#menuHo div").removeClass("container");
+
+
+            $("nav.navbar.bootsnav.navbar-mobile #navbar-menuVertical").css("right", "0");
+            $("#menuProuduct #navbar-menu").attr("id", "navbar-menuVertical");
+            $("#menuProuduct .navbar-toggle").attr("data-target", "#navbar-menuVertical");
+
+            $("#menuProuduct .navbar-header").addClass("navbar-headerVertical");
+            $("#menuProuduct .fa.fa-bars").addClass("vertical");
+
+            $(".vertical").click(function () {
+                $("nav.navbar.bootsnav.navbar-mobile #navbar-menuVertical").css("right", "0");
+                $("#menuProuduct .dropdown-toggle").css("text-align", "right");
+                $("#menuProuduct .dropdown").css("text-align", "right");
+            });
+
+            $("#menu .navbar-right").before("<li class='dropdown' ><a class='closemenu'><i class='fa fa-times menu' style='font-size: 22px;padding:10px;color: #f49c9b;'></i></a></li>");
+            $("#menuProuduct .navbar-right").before("<li class='dropdown' ><a class='closemenuProuduct'><i class='fa fa-times menuProuduct' style='font-size: 22px;padding:10px;color: #f49c9b;'></i></a></li>");
+
+            $(".closemenu").click(function () {
+                $('#menu #navbar-menu').removeClass('in');
+                $("#menu .navbar-toggle i").removeClass("fa fa-times");
+                $("#menu .navbar-toggle i").addClass("fa fa-bars");
+            });
+
+            $(".closemenuProuduct").click(function () {
+                $('#menuProuduct #navbar-menuVertical').removeClass('in');
+                $("#menuProuduct .navbar-toggle i").removeClass("fa fa-times");
+                $("#menuProuduct .navbar-toggle i").addClass("fa fa-bars");
+            });
+            $('#menu .fa.fa-bars').before("<span style='font-family: iransans;font-size:15px;padding-left:9px;padding-top:10px;color:#4a6e9c;color: black !important;'>فهرست</span>");
+            $('#menuProuduct .fa.fa-bars').html("<span style='font-family: iransans;font-size:15px;padding-right:10px;padding-top:10px;color: black !important;'>لیست محصولات</span>");
+            $('#menucloum .menu1').css("box-shadow", "#4d77b1 0px 0px 4px");
+            $('#menucloum .menu1').css("padding-bottom", "10px");
+            $('#menucloum .menu1').css("border-radius", "6px");
+
+
+            if ($("#menuFull").css("display") == "none") {
+                $("#logoAsli").css("position", "unset");
+                $("#logoAsli").css("top", "unset");
+
+            } else {
+
+                $("#logoAsli").css("position", "relative");
+                $("#logoAsli").css("top", "-32px");
+            }
+
+
+
+            $("#menuFull").hover(function () {
+
+                $("#navbar-menulist").css("display", "block");
+                $(".menu_cont").removeClass("col-lg-12 col-md-12 col-sm-12");
+
+                $(".menu_cont").addClass("container");
+
+                $("#menuFull .dropdown-toggle:first").css("color", "red");
+                $("#menuFull .dropdown-menu:first").css("display", "block");
+
+            }, function () {
+                $("#navbar-menulist").css("display", "none");
+                $(".menu_cont").addClass("col-lg-12 col-md-12 col-sm-12");
+                $(".menu_cont").removeClass("col-lg-7 col-lg-offset-3");
+                $(".menu_cont").css("position", "unset");
+                $(".menu_cont").css("right", "none");
+                $("#menuFull .dropdown-toggle:first").css("color", "black");
+
+            });
+            $("#menuFull .dropdown").hover(function () {
+
+                $(this).find('a:first').css("color", "red");
+                $(this).find('a:first').addClass("bold");
+
+                $("#navbar-menulist").css("display", "block");
+            }, function () {
+                $(this).find('a:first').css("color", "");
+
+                $(this).find('a:first').removeClass("bold");
+
+
+            });
+            $("#menuright").hover(function () {
+
+                $("#navbar-menulistright").css("display", "block");
+
+
+                $("#menuright .dropdown-toggle:first").css("color", "red");
+                $("#menuright .dropdown-menu:first").css("display", "block");
+
+            }, function () {
+                $("#navbar-menulistright").css("display", "none");
+
+                $("#menuright .dropdown-toggle:first").css("color", "black");
+
+            });
+            $("#menuright .dropdown").hover(function () {
+
+                $(this).find('a:first').css("color", "red");
+                $(this).find('a:first').addClass("bold");
+
+                $("#navbar-menulistright").css("display", "block");
+            }, function () {
+                $(this).find('a:first').css("color", "");
+
+                $(this).find('a:first').removeClass("bold");
+
+
+            });
+
+            $("#menucloum .dropdown").hover(function () {
+
+                $(this).find('a:first').css("color", "red");
+                $(this).find('a:first').addClass("bold");
+
+
+            }, function () {
+                $(this).find('a:first').css("color", "");
+
+                $(this).find('a:first').removeClass("bold");
+
+
+            });
+            $("#menuHo .dropdown").hover(function () {
+
+                $(this).find('a span:first').css("color", "red");
+                $(this).find('a span:first').addClass("bold");
+
+
+            }, function () {
+                $(this).find('a span:first').css("color", "");
+
+                $(this).find('a span:first').removeClass("bold");
+
+
+            });
+            $("#menuFull .dropdown-menu").hover(function () {
+                $(this).find('a:first').addClass("bold1");
+                if ($(this).find('a:first').hassClass("fadeInDown")) {
+                    $("#navbar-menulist").css("display", "block");
+                } else {
+                    $("#navbar-menulist").css("display", "none");
+                }
+            }, function () {
+                $("#navbar-menulist").css("display", "none");
+                $(this).find('a:first').removeClass("bold1");
+            });
+            $("#menuFull .dropdown-menu").hover(function () {
+                if ($(this).find('a:first').css("color") = "red") {
+                    $("#navbar-menulist").css("display", "block");
+                } else {
+                    $("#navbar-menulist").css("display", "none");
+                }
+                if ($(this).find('a:first').hassClass("fadeInDown")) {
+                    $("#navbar-menulist").css("display", "block");
+                } else {
+                    $("#navbar-menulist").css("display", "none");
+                }
+            }, function () {
+                $("#navbar-menulist").css("display", "none");
+            });
+
+            $("#menuright .dropdown-menu").hover(function () {
+                $(this).find('a:first').addClass("bold1");
+                if ($(this).find('a:first').hassClass("fadeInDown")) {
+                    $("#navbar-menulistright").css("display", "block");
+                } else {
+                    $("#navbar-menulistright").css("display", "none");
+                }
+            }, function () {
+                $("#navbar-menulistright").css("display", "none");
+                $(this).find('a:first').removeClass("bold1");
+            });
+            $("#menuright .dropdown-menu").hover(function () {
+                if ($(this).find('a:first').css("color") = "red") {
+                    $("#navbar-menulistright").css("display", "block");
+                } else {
+                    $("#navbar-menulistright").css("display", "none");
+                }
+                if ($(this).find('a:first').hassClass("fadeInDown")) {
+                    $("#navbar-menulistright").css("display", "block");
+                } else {
+                    $("#navbar-menulistright").css("display", "none");
+                }
+            }, function () {
+                $("#navbar-menulistright").css("display", "none");
+            });
+
+            $(".cartButton").click(function () {
+
+                $("#hideMe").addClass("col-md-12 col-sm-12 col-xs-12");
+                $("#hideMe").removeClass("col-md-3 col-sm-5");
+            });
+        });
+        $("#ctl00_SearchShop_txtsearch").attr("placeholder", "نام کالا مورد نظر خود را بنویسید");
+        $("#ctl00_SearchShop1_txtsearch").attr("placeholder", "نام کالا مورد نظر خود را بنویسید");
+    </script>
+    <script>
+
+        $(document).ready(function () {
+
+            $(".moreBox").slice(0, 3).show();
+            if ($(".blogBox:hidden").length != 0) {
+                $("#loadMore").show();
+            }
+            else
+                $("#loadMore").hide();
+            $("#loadMore").on('click', function (e) {
+                e.preventDefault();
+                $(".moreBox:hidden").slice(0, 6).slideDown();
+                if ($(".moreBox:hidden").length == 0) {
+                    $("#loadMore").fadeOut('slow');
+                }
+            });
+        });
+    </script>
+
+    <script>
+        $('.cartButton1').click(function () {
+            if ($("#hideMe1").length) {
+            }
+            else {
+                $("#cartButton1").after("<div id='hideMe1' dir='rtl' class='cart col-md-3 col-sm-5 col-xs-12' style='display: block;width:100%'><div class='titleFavorite'> مورد علاقه ها <span class='lblCountFavorite'>0</span></div> <div class='interior container clearfix' style='width: 100%; padding-left: 0px; padding-right: 0px;'> <div class='row'> <div id='DivFavoriteList1'></div> <div id='loadMore1' >  <a id='subloadMore1' href='#'>موارد بیشتر</a></div> </div></div></div>");
+            }
+            $('#cartButton1').toggleClass('active');
+            $('.cart').fadeToggle();
+            $(".moreBox").slice(0, 3).show();
+            if ($(".blogBox:hidden").length != 0) {
+                $("#loadMore1").show();
+            }
+            else
+                $("#loadMore1").hide();
+
+            $.ajax({
+                dataType: "json",
+                type: "POST",
+                url: "/WebService/WebService.asmx/GetFavorite",
+                data: {},
+                contentType: "application/json; charset=utf-8",
+                success: function (response) {
+
+                    var arr = response.d.split('@');
+                    var info = arr.shift(); //or arr[arr.length-1];
+                    var count = arr.pop(); //
+
+                    //document.getElementById('DivFavoriteList').innerHTML = response.d;
+                    $('#DivFavoriteList1').html(info);
+                    $('.lblCountFavorite').html(count)
+                    return;
+                }
+
+
+
+
+                , error: function (e) {
+                    alert(JSON.parse(e.responseText).Message)
+                }
+            });
+        });
+        $(".rightSlide .pr-mod").before("<div class='col-md-12 col-xs-12 col-sm-12 ' style='position: relative;font-size: 18px;font-weight: 500;line-height: 40px;padding-right: 11px;margin-top: -2%;top: 12px;position: relative;'> <div> <span style='    font-size: 16px;    color: #7d7d7d;'> محصولات ویژه</span><hr style='color: #bfc4c8;border - bottom: solid 1px; margin - top: 8px;'></div>");
+        $("#ctl00_SearchShop_btnsearch").attr("value", "جستجو");
+        $("#ctl00_SearchShop1_btnsearch").attr("value", "جستجو");
+        $("#ctl00_SearchShop_btnsearch").css("background-color", "black");
+
+        $("#ctl00_SearchShop_btnsearch").css("color", "white");
+        $("#ctl00_SearchShop1_btnsearch").css("background-color", "black");
+
+        $("#ctl00_SearchShop1_btnsearch").css("color", "white");
+        $(".col-menu.col-sm-2").css("display", "none");
+
+        $(".col-menu").removeClass("col-sm-10");
+        $(".lookup .product").removeClass("col-md-6");
+        $(".lookup .product").addClass("col-md-12");
+        $(".other").removeClass("col-md-6");
+        $(".other").addClass("col-md-12");
+        function getOS() {
+            var userAgent = window.navigator.userAgent,
+                platform = window.navigator.platform,
+                macosPlatforms = ['Macintosh', 'MacIntel', 'MacPPC', 'Mac68K'],
+                windowsPlatforms = ['Win32', 'Win64', 'Windows', 'WinCE'],
+                iosPlatforms = ['iPhone', 'iPad', 'iPod'],
+                os = null;
+            if (iosPlatforms.indexOf(platform) !== -1) {
+                $('.chat').each(function () {
+                    var lnk = this.href;
+                    $(".a").attr("href", "https://api.whatsapp.com/send/?phone=983136410309&text= با سلام بنده از طریق سایت رخ نما با شما آشنا شدم");
+
+
+                });
+            }
+            if (windowsPlatforms.indexOf(platform) !== -1) {
+                $('.chat').click(function () {
+                    var lnk = this.href;
+                    $(".a").attr("href", "https://web.whatsapp.com/send?text=با سلام بنده از طریق سایت رخ نما با شما آشنا شدم&phone=983136410309");
+
+
+                });
+            }
+            else if (/Android/.test(userAgent)) {
+                $('.chat').each(function () {
+                    var lnk = this.href;
+                    $(".a").attr("href", "https://api.whatsapp.com/send/?phone=983136410309&text= با سلام بنده از طریق سایت رخ نما با شما آشنا شدم");
+
+
+
+                });
+            }
+            return os;
+
+        }
+        getOS();
+    </script>
+
+
+    <!-- Histats.com  START  (aync)-->
+    <script type="text/javascript">var _Hasync = _Hasync || [];
+            _Hasync.push(['Histats.start', '1,4587539,4,0,0,0,00010000']);
+            _Hasync.push(['Histats.fasi', '1']);
+            _Hasync.push(['Histats.track_hits', '']);
+            (function () {
+                var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+                hs.src = ('//s10.histats.com/js15_as.js');
+                (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+            })();</script>
+    <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4587539&101" alt="website free tracking" border="0"></a></noscript>
+    <!-- Histats.com  END  -->
+
+
+</body>
+
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,152 @@
+﻿.concert-cat {
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #e80b15;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding: 0 0 5px;
+    font-size: 24px
+}
+
+.endTime, .f-13 {
+    font-size: 13px
+}
+
+.concertEvent .thumbnail {
+    background: #383838
+}
+
+.concertEvent {
+    padding-right: 7px;
+    padding-left: 7px
+}
+
+    .concertEvent:hover, .dateConcert:hover {
+        text-decoration: none
+    }
+
+.disable-block {
+    cursor: not-allowed
+}
+
+.pad-5 {
+    padding: 5px
+}
+
+.img-TicketRate {
+    max-height: 200px;
+    width: 100%
+}
+
+.soldOut {
+    top: -6px;
+    left: 6px;
+    position: absolute
+}
+
+.comingSoonRate {
+    top: 0;
+    left: 0;
+    position: absolute
+}
+
+.detail-list-concert {
+    color: #fff;
+    padding: 5px
+}
+
+.detail-concert {
+    padding-right: 7%;
+    font-size: 13px;
+    position: relative
+}
+
+.icon-concert1, .icon-concert2, .icon-concert3, .icon-concert4 {
+    height: 20px;
+    vertical-align: bottom;
+    width: 20px;
+    display: inline-block
+}
+
+.icon-concert1 {
+    background: url(../Concert/images/PDF/combine-ticket-min.png) -42px 0
+}
+
+.icon-concert2 {
+    background: url(../Concert/images/PDF/combine-ticket-min.png)
+}
+
+.icon-concert3 {
+    background: url(../Concert/images/PDF/combine-ticket-min.png) -22px 0
+}
+
+.icon-concert4 {
+    background: url(../Concert/images/PDF/combine-ticket-min.png) 20px 0
+}
+
+.endTime {
+    background: #cacaca;
+    padding: 3px;
+    margin: 5px 0;
+    color: #d10202;
+    text-align: center;
+    display: block
+}
+
+.div-off {
+    padding: 5px 0;
+    display: table;
+    margin: 0 auto
+}
+
+.sale-off {
+    border-radius: 5pc;
+    background: #ef5661;
+    padding: 2px 6px 0;
+    display: inherit;
+    margin-top: 1px;
+    color: #fff
+}
+
+.buy-ticket {
+    display: block;
+    background: #de0c16;
+    bottom: 0;
+    padding: 3px 8px;
+    font-size: 14px;
+    margin: 5px auto;
+    max-width: 85px;
+    text-align: center
+}
+
+.mb-10 {
+    margin-bottom: 3%
+}
+
+.title-concert-Rate {
+    margin: 3px 0;
+    color: #de0c16;
+    text-shadow: 0 1px 1px #272727;
+    font-size: 16px;
+    text-align: center
+}
+
+@media(max-width:768px) {
+    .f-13 {
+        font-size: 9px !important
+    }
+
+    .detail-concert {
+        padding-right: 0;
+        font-size: 10px
+    }
+
+    .title-concert-Rate {
+        font-size: 12px !important
+    }
+
+    .endTime {
+        font-size: 10px !important;
+        padding: 1px
+    }
+}

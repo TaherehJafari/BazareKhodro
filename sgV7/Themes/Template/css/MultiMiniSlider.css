@@ -1,0 +1,32 @@
+﻿ .slider-menu .theme-default .nivo-directionNav a {
+    display: none !important;
+}
+
+.slider-menu #slider img {
+    height: 300px !important;
+}
+
+.slider-menu .theme-default .nivo-controlNav {
+    padding: 0px 0;
+    position: absolute;
+    top: 306px;
+    z-index: 1000;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.slider-menu .nivo-caption {
+    padding-top: 25px;
+    position: static !important;
+    opacity: 1 !important;
+    text-align: center;
+    
+}
+.row{
+    margin:0;
+}
+.slider-menu{
+    margin-bottom:15px;
+}

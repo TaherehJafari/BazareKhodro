@@ -1,0 +1,205 @@
+/*@import url(http://fonts.googleapis.com/css?family=Satisfy);
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,300,700,600,400italic);
+@import url(http://fonts.googleapis.com/css?family=Oswald:300,400,700);*/
+
+@font-face{
+    font-family:'BHoma' ;
+    src: url('/Themes/Public/Fonts/BHoma.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BHoma.woff')format('woff'),
+        url('/Themes/Public/Fonts/BHoma.ttf')format('truetype');
+}
+body {
+    font-family: BHoma ;
+    overflow-x: hidden;
+ 
+}
+@-webkit-viewport {
+    width: device-width;
+}
+
+@-moz-viewport {
+    width: device-width;
+}
+
+@-ms-viewport {
+    width: device-width;
+}
+
+@-o-viewport {
+    width: device-width;
+}
+
+@viewport {
+    width: device-width;
+}
+a,
+a:hover,
+a:focus,
+a:active,
+a.active {
+    outline: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-transform: uppercase;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+li {
+    list-style: none;
+}
+
+.navbar-default {
+    border-color: transparent;
+    background-color: #222;
+}
+
+.navbar{
+    margin-bottom:0px !important;
+    border-radius: 0px !important;
+}
+.top-menu{
+    min-height: 65px;
+    background:linear-gradient(to bottom, rgb(79, 134, 35) 0%, rgb(153, 183, 129) 100%);
+    position:relative;
+    border-bottom: 1px solid #b9b9b9;
+}
+.arm-txt{
+    color: #ece1db;
+    text-shadow: 2px 2px 8px #060606;
+}
+.noPad{
+    padding:0px;
+}
+.theme-default .nivo-controlNav{
+    display:none;
+}
+.theme-default .nivoSlider{
+    margin-bottom:0px !important;
+    box-shadow:0px 0px 0px 0px !important;
+}
+.content{
+    background:#fff;
+    padding:5px 10px;
+    min-height:100px;
+    margin-bottom:15px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+}
+.pd-6{
+    padding:6px;
+}
+.head-img img{
+    float:left;
+}
+.title-news{
+    background: #7bc058;
+    color: #fff;
+    text-shadow: 2px 2px 2px #848484;
+}
+.mg-3{
+    margin: 0 3%;
+}
+
+.txt-fade{
+    background:#ccc9c9;
+}
+.txt-fade .ul-fade li{
+    font-size:20px !important;
+    color: #960908;
+    text-shadow: 3px 3px 6px #fff;
+    width:100%;
+}
+.two-slide{
+    min-height:100px;
+    background:#fff;
+    padding:25px 15px;
+}
+.slides, .slides2{
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);    
+}
+footer{
+    min-height: 200px;
+    background: currentColor;
+}
+footer a{
+    color: #c7c7c7;
+    transition: all ease-in-out 0.5s;
+}
+.pd-15{
+    padding:15px;
+}
+.brL{
+    border-left: 1px solid #999;
+}
+.product_title_top{
+    display:none;
+}
+.title-news h3{
+    margin-top:10px !important;
+}
+.title-box{
+    color:#fff;
+    font-size:18px;
+    padding: 6px 10px;
+    background: #929292;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 5px #000000;
+}
+.content-box marquee{
+    height:110px;
+}
+.pd-15{
+    padding:15px;
+}
+.fix-h{
+    min-height:550px;
+}
+.portfolio-section-1{
+    min-height: 100px;
+    background: #f7f7f7;
+    padding: 25px 15px;
+}
+.Refresh{
+    background-image:url(/Themes/Public/Paging/images/arrow-fresh-refresh-icon--22.png);
+    background-size:100% 100%;
+    width: 30px;
+    height: 30px;
+    border: 0px;
+    background-color: transparent;
+    margin: 0 15px;
+}
+.content-box{
+	min-height:120px;
+}
+.footer-info{
+	color: #fff;
+    padding: 4px 15px 4px;
+    background: #000;
+    margin-top: 5px;
+}
+.pdt-15{
+	padding:15px 0 0 0;
+}
+.link-title{
+	font-size:15px !important;
+}
+.DivSearch .input-group-btn:last-child > .btn {
+    height: 34px;
+}
+.main-news .title-news span{
+    display: block;
+    margin: 10px 0;
+    font-size: 24px;
+}
+.main-news marquee{
+    height: 170px;
+}

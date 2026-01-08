@@ -1,0 +1,42 @@
+﻿using System;
+using System.Data;
+using System.Text.RegularExpressions;
+using System.Web.UI.HtmlControls;
+
+public partial class Temp222Master : System.Web.UI.MasterPage
+{
+  
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+            DataTable Dt_Info = Portal.Info.SelectRow(1, true);
+            if (Dt_Info.Rows.Count > 0)
+            {
+                if (!string.IsNullOrEmpty(Dt_Info.Rows[0]["Descroption"].ToString()))
+                    Page.Title = getText(Function.GetNullString(Dt_Info.Rows[0]["Descroption"].ToString()));
+            }
+            DataTable dtimg = Portal.Image.SelectAllClient(15, null, null);
+            if (dtimg.Rows.Count > 0)
+            {
+                try
+                {
+                    if (!string.IsNullOrEmpty(dtimg.Rows[dtimg.Rows.Count - 1]["Image"].ToString()))
+                    {
+                        HtmlLink seoTag = new HtmlLink();
+                        seoTag.Attributes.Add("rel", "shortcut icon");
+                        seoTag.Href = Request.Url.GetLeftPart(UriPartial.Authority) + "/Upload/Image/Large/" + dtimg.Rows[dtimg.Rows.Count - 1]["Image"].ToString();
+                        Page.Header.Controls.Add(seoTag);
+                    }
+
+                }
+                catch { }
+            }
+        }
+    }
+    public string getText(string html)
+    {
+        Regex r = new Regex("<(.|\n)*?>", RegexOptions.IgnoreCase); return r.Replace(html, "");
+    }
+
+}

@@ -1,0 +1,300 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp224Master.master.cs" Inherits="Temp224Master" %>
+
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="MenuMultipurpose" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/HorizontalMenu.ascx" TagPrefix="HorizontalMenu" TagName="HorizontalMenu" %>
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="Image" TagName="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="fa">
+<!--<![endif]-->
+
+<head runat="server">
+    <!--====== USEFULL META ======-->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   
+
+    <!--====== STYLESHEETS ======-->
+    <link rel="stylesheet" href="Themes/Temp224/css/normalize.css">
+    <link rel="stylesheet" href="Themes/Temp224/css/animate.css">
+    <link rel="stylesheet" href="Themes/Temp224/css/owl.carousel.css">
+    <link rel="stylesheet" href="Themes/Temp224/css/swiper.min.css">
+    <link rel="stylesheet" href="Themes/Temp224/css/pointer.css">
+    <link rel="stylesheet" href="Themes/Temp224/css/magnific-popup.css">
+    <%--<link href="Themes/Temp224/css/bootstrap.min.css" rel="stylesheet">--%>
+      <link rel="stylesheet" href="Themes/Public/bootstrap/css/bootstrap.min.css">
+    <link href="Themes/Temp224/css/icofont.css" rel="stylesheet">
+    <link href="Themes/Temp224/css/flaticon.css" rel="stylesheet">
+
+    <!--====== MAIN STYLESHEETS ======-->
+    <link href="Themes/Temp224/style.css" rel="stylesheet">
+    <link href="Themes/Temp224/css/responsive.css" rel="stylesheet">
+
+    <script src="Themes/Temp224/js/vendor/modernizr-2.8.3.min.js"></script>
+    <!--[if lt IE 9]>
+        <script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    
+
+   <script src="Themes/Public/scripts-main/jquery-1.11.1.min.js"></script>
+        <script src="Themes/Public/bootstrap/scripts/bootstrap.min.js"></script>
+       
+
+      <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+        <!--====== SCRIPTS JS ======-->
+     <link href="Themes/Temp224/style.css" rel="stylesheet">
+    <link href="Themes/Temp224/css/responsive.css" rel="stylesheet">
+       
+
+
+  
+    <style>
+        .navbar-brand1 > a > img {
+            width: 100px;
+            margin-top: 1.4rem;
+        }
+    </style>
+   
+</head>
+
+<body class="home-carousel" >
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <!--[if lt IE 8]>
+        <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+    <![endif]-->
+
+        <!--- PRELOADER -->
+      <%--  <div class="preeloader">
+            <div class="preloader-spinner"></div>
+        </div>--%>
+
+        <!--SCROLL TO TOP-->
+        <a href="#home" class="scrolltotop"><i class="icofont icofont-bubble-up"></i></a>
+
+        <!--PUSH MENU AREA-->
+        <div class="push-menu-and-content">
+            <div class="push-menu-close"><i class="icofont icofont-close"></i></div>
+            <div class="push-menu-logo">
+
+                <Image:Image runat="server" ID="Image2" Cssclass="" PublicId="5" />
+            </div>
+            <div class="search-bar">
+
+                <form action="#" method="get">
+                    <div class="form">
+                        <input type="search" name="search" id="search" placeholder="جست و جو کنید..." dir="rtl">
+                        <button type="submit"><i class="icofont icofont-search"></i></button>
+                    </div>
+                </form>
+
+            </div>
+            <div class="push-menu">
+                <HorizontalMenu:HorizontalMenu runat="server" ID="HorizontalMenu2" PublicId="2" MainElement="ul" ElementClass="" ElementId="" Direction="" ActiveElementClass="active" iClass="icofont icofont-bubble-right" />
+
+            </div>
+            <Info:Info runat="server" ID="Info3" PublicId="50" />
+          
+        </div>
+        <!--PUSH MENU AREA END-->
+
+        <!--START TOP AREA-->
+        <header class="top-area" id="home">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder4" runat="server">
+            </asp:ContentPlaceHolder>
+           
+            <div class="header-top-area">
+                <!--MAINMENU AREA-->
+                <div class="mainmenu-area" id="mainmenu-area">
+                    <div class="mainmenu-area-bg"></div>
+                    <nav class="navbar">
+                        <div class="container">
+                            <div class="navbar-header">
+                                <a href="#home" class="navbar-brand">
+                                    <img src="Themes/Temp224/img/contact-logo.png" alt="" width="100"
+                                        style="margin-top: 1.6rem;"></a>
+                                <button class="collapsed navbar-toggle" type="button" data-toggle="collapse"
+                                    data-target=".bs-example-js-navbar-scrollspy">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+
+                            </div>
+
+                            <div class="shoping-curt phone">
+                                <div class="shoping-curt-button" data-count="0">
+                                    <i class="icofont icofont-cart-alt"></i>
+                                </div>
+                                 <ul class="cartUL" dir="rtl">
+                                    <li>
+                                        <div class="cart-items">
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="collapse navbar-collapse bs-example-js-navbar-scrollspy">
+                                <div class="side-push-menu">
+                                    <div class="push-menu-open-button"><i class="icofont icofont-justify-left"></i></div>
+                                </div>
+                               <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+                                <div class="shoping-curt">
+                                    <div class="shoping-curt-button" data-count="0" >
+                                       <%--<asp:Label ID="lblCountAll" CssClass="lblBasketCount" ClientIDMode="Static" EnableViewState="true" runat="server" Text="0"></asp:Label>--%>
+                                        <i class="icofont icofont-cart-alt"></i>
+                                    </div>
+                                    <ul class="cartUL" dir="rtl">
+                                        <li>
+                                            <div class="cart-items">
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                  </asp:HyperLink>
+                                <HorizontalMenu:HorizontalMenu runat="server" ID="HorizontalMenu1" PublicId="2" MainElement="ul" ElementClass="nav navbar-nav" ElementId="nav" Direction="rtl" ActiveElementClass="active" />
+
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+                <!--END MAINMENU AREA END-->
+            </div>
+
+            <!--HOME STATIC TEXT AREA-->
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <!--END HOME STATIC TEXT AREA-->
+        </header>
+        <!--END TOP AREA-->
+
+
+        <!--Main Content -->
+        
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+        </asp:ContentPlaceHolder>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+        <!--Main Content-->
+        <!--FOOER AREA-->
+        <div class="footer-area wow fadeIn">
+            <Info:Info runat="server" ID="Info1" PublicId="2" />
+
+        </div>
+        <!--FOOTER AREA END-->
+         <script src="Themes/Temp224/js/app.js"></script>
+	
+        <!--====== PLUGINS JS ======-->
+        <script src="Themes/Temp224/js/vendor/jquery.easing.1.3.js"></script>
+        <script src="Themes/Temp224/js/vendor/jquery-migrate-1.2.1.min.js"></script>
+        <script src="Themes/Temp224/js/vendor/jquery.appear.js"></script>
+        <script src="Themes/Temp224/js/jquery.nicescroll.min.js"></script>
+        <script src="Themes/Temp224/js/jquery.parallax-scroll.js"></script>
+        <script src="Themes/Temp224/js/stellar.js"></script>
+        <script src="Themes/Temp224/js/owl.carousel.min.js"></script>
+        <script src="Themes/Temp224/js/swiper.min.js"></script>
+        <script src="Themes/Temp224/js/jquery.mb.YTPlayer.min.js"></script>
+        <script src="Themes/Temp224/js/jquery.magnific-popup.min.js"></script>
+        <script src="Themes/Temp224/js/wow.min.js"></script>
+        <script src="Themes/Temp224/js/contact-form.js"></script>
+        <script src="Themes/Temp224/js/jquery.ajaxchimp.js"></script>
+        <script src="Themes/Temp224/js/jquery.sticky.js"></script>
+
+        <!--===== ACTIVE JS=====-->
+       
+
+      <script>
+
+            $(document).ready(function () {
+
+                $.ajax({
+                    type: "POST",
+                    url: "/WebMethods.aspx/GetBasket",
+                    data: '{}',
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    async: true,
+                    cache: false,
+                    success: function (data) {
+                        $(".shoping-curt-button").attr("data-count", data.d);
+                        //document.getElementById('lblCountAll').innerHTML = data.d;
+                    }
+                });
+            });
+
+
+        </script>
+    </form>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

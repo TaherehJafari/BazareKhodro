@@ -1,0 +1,482 @@
+﻿using System;
+using System.Web.UI;
+using System.Data;
+using System.Text;
+using System.Net;
+using System.Threading;
+using System.Collections;
+using System.Net.Mail;
+using System.Web;
+using Portal;
+using System.Text.RegularExpressions;
+using System.Configuration;
+using System.Web.UI.HtmlControls;
+
+
+public partial class Admin_SendEmailAdd : System.Web.UI.Page
+{
+
+    public bool ChecKUser()
+    {
+        if (Session["Admin"] == null)
+        {
+            Response.Redirect("Login.aspx", false);
+            return false;
+        }
+        else
+            return true;
+    }
+    protected void Page_Load(object sender, EventArgs e)
+    {
+
+        if (!ChecKUser())
+            return;
+        if (!IsPostBack)
+        {
+            //   bindModule();
+            if (Request.QueryString["Id"] != "")
+                BindData();
+
+            TypeModule.Style.Add("display", "none");
+            BindCombo();
+        }
+        BindTree();
+        BindTreeUser();
+
+    }
+
+    public void BindCombo()
+    {
+        //drpEmail.DataSource = SettingsPost.SelectAll(null, null, new object[] { "IsEmail", true });
+        //drpEmail.DataTextField = "UserName";
+        //drpEmail.DataValueField = "Id";
+        //drpEmail.DataBind();
+
+    }
+
+    public void BindTree()
+    {
+        if (rdTypeModule.SelectedValue == "1" || Request.QueryString["TypeBox"] == "1")
+        {
+            int? Id = null;
+            if (Request.QueryString["Id"] != "")
+                Id = Convert.ToInt32(Request.QueryString["Id"]);
+
+            treeList.DataSource = Send.SelectTable(Convert.ToInt32(rdTypeBox.SelectedValue), null);
+            treeList.DataBind();
+            PlcCustom.Style.Add("display", "Inline");
+            if (Id != null)
+                SelectCheck(treeList.Nodes);
+
+        }
+    }
+
+    public void BindTreeUser()
+    {
+        if (rdUser.SelectedValue == "2")
+        {
+
+
+            trUser.DataSource = Newsletter.SelectAll(null, null, new object[] { });
+            trUser.DataBind();
+            plcUser.Style.Add("display", "Inline");
+
+
+        }
+    }
+    public void SelectCheck(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes)
+    {
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+
+            //  CheckBox chk1 = treeList.FindDataCellTemplateControl(item.Key, null, "ChbCheck") as CheckBox;
+
+            if (Convert.ToBoolean(item.GetValue("Check").ToString()) == true)
+            {
+                item.Selected = true;
+            }
+
+            if (item.HasChildren)
+            {
+
+                SelectCheck(item.ChildNodes);
+
+            }
+
+        }
+    }
+
+
+    public void BindData()
+    {
+        DataTable Dt_BoxSettings = BoxSettings.SelectRow(Convert.ToInt32(Request.QueryString["Id"]));
+        if (Dt_BoxSettings.Rows.Count > 0)
+        {
+            txtTitle.Text = Function.GetNullString(Dt_BoxSettings.Rows[0]["Title"]);
+            rdTypeModule.SelectedValue = Function.GetNullString(Dt_BoxSettings.Rows[0]["TypeModule"]);
+            rdTypeBox.SelectedValue = Function.GetNullString(Dt_BoxSettings.Rows[0]["TypeBox"]);
+            txtCountModule.Text = Function.GetNullString(Dt_BoxSettings.Rows[0]["CountModule"]);
+
+
+        }
+
+
+
+
+    }
+
+
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        DataRow Dr_Save = Send.InsertRow(txtTitle.Text, txtDescription.Html, (rdUser.SelectedValue == "1" ? true : false), true, Convert.ToInt32(drpEmail.SelectedValue), DateTime.Now, Convert.ToInt32(Session["Admin"]), new object[] { "Id", Function.GetIntegerValue(Request.QueryString["Id"]) });
+        if (Dr_Save != null)
+        {
+            //if (Convert.ToBoolean(Dr_Save[0]))
+            //{
+            //    DataTable dt = SettingsPost.SelectRow(Convert.ToInt32(drpEmail.SelectedValue));
+            //    Session["Upload"] = 0;
+
+            //    ArrayList ar = new ArrayList();
+            //    ar.Add(dt.Rows[0]["UserName"]);
+            //    ar.Add(dt.Rows[0]["Password"]);
+            //    ar.Add(dt.Rows[0]["Keyword"]);
+            //    StringBuilder sp = new StringBuilder();
+            //    sp.Append("<root>");
+            //    ar.Add(sp);
+            //    ar.Add(Dr_Save[2]);
+
+            //    // getDirectory(ar);
+            //    getCount();
+            //    System.Threading.Thread objThread = new System.Threading.Thread(new System.Threading.ParameterizedThreadStart(DoAllTask));
+            //    objThread.IsBackground = true;
+            //    TimerControl1.Enabled = true;
+            //    Progressbar.Visible = true;
+            //    objThread.Start(ar);
+
+
+            //}
+        }
+    }
+
+
+    public void getCount()
+    {
+        try
+        {
+            if (rdUser.SelectedValue == "2")
+                ViewState["Count"] = trUser.SelectionCount;
+            else
+            {
+                ViewState["Count"] = Newsletter.GetCount(new object[] { });
+
+            }
+
+        }
+        catch
+        {}
+    }
+
+
+     private bool SendMail(string MailSubject, string ToMailAddress, string Body, string MailAddressName, string MailPassword, string SMTP)
+    {
+        string Subj = MailSubject;
+        SmtpClient smtp = new SmtpClient();
+        MailMessage mal = new MailMessage();
+ 
+        mal.To.Add(ToMailAddress);
+        mal.Subject = MailSubject;
+        mal.SubjectEncoding = Encoding.UTF8;
+        mal.IsBodyHtml = true;
+        mal.From = new MailAddress(MailAddressName, MailSubject);
+        mal.BodyEncoding = Encoding.UTF8;
+        mal.IsBodyHtml = true;
+
+        mal.Body = Body;
+        mal.Headers.Add("X-Subscribe-Email", MailAddressName);
+        mal.Headers.Add("X-Abuse-Reports-To", MailAddressName);
+        mal.Headers.Add("Errors-To", MailAddressName);
+        mal.Headers.Add("List-Owner", MailAddressName);
+        // mailMessage.Headers.Add("signed-by", "abbaskash@gmail.com");
+        //mal.Headers.Add("List-Unsubscribe", "<mailto:" + MailAddressName + "?subject=unsubscribe>");
+        mal.Headers.Add("List-Help", "<mailto:" + MailAddressName + "(only enquiries only)");
+
+        mal.DeliveryNotificationOptions = DeliveryNotificationOptions.None;
+        mal.Priority = MailPriority.Normal;
+
+        smtp.UseDefaultCredentials = false;
+        NetworkCredential net = new NetworkCredential(MailAddressName, MailPassword);
+        smtp.Credentials = net;
+        smtp.Host = SMTP.ToString();//"Smtp.gmail.com";
+        smtp.Port = 25;
+
+        if (MailAddressName.ToString().ToLower().Contains("gmail.com"))
+        {
+            try
+            {
+                smtp.EnableSsl = true;
+                smtp.Port = 587;
+            }
+            catch { }
+        }
+        else
+        {
+            try
+            {
+                smtp.EnableSsl = false;
+            }
+            catch { }
+        }
+
+ 
+        try
+        {
+            smtp.Send(mal);
+            return true;
+        }
+        catch (SmtpException ex)
+        {
+            return false;
+        }
+    }
+
+
+    private void SendEmail(object ob)
+    {
+
+            ArrayList input = (ArrayList)ob;
+            StringBuilder _Sb = (StringBuilder)input[3];
+            int sendId = (int)input[4];
+     foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in trUser.Nodes)
+        {
+
+                if (item.Selected)
+                {
+                    Session["Upload"] = Convert.ToInt32(Session["Upload"]) + 1;
+     bool statues= SendMail(txtTitle.Text,item["Email"].ToString(), txtDescription.Html,input[0].ToString(), input[1].ToString(),input[2].ToString());
+
+     _Sb.Append("<item><IdUser>" + item.Key + "</IdUser><S>" + statues + "</S></item>");
+                }
+     }
+     _Sb.Append("</root>");
+
+
+//    Send.InsertUser(_Sb.ToString(), sendId);
+    }
+
+
+    private void SendEmailAllUser(object ob)
+    {
+        ArrayList input = (ArrayList)ob;
+        DataTable dt= Newsletter.SelectAll(null, null, new object[] { });
+        StringBuilder _Sb = (StringBuilder)input[3];
+        int sendId = (int)input[4];
+        foreach (DataRow item in dt.Rows)
+        {
+       Session["Upload"] = Convert.ToInt32(Session["Upload"]) + 1;
+       _Sb.Append("<item><IdUser>" + item["Id"] + "</IdUser><S>" + false + "</S></item>");
+        }
+        _Sb.Append("</root>");
+
+
+//       Send.InsertUser(_Sb.ToString(), sendId);
+    }
+   private void DoAllTask(object ob)
+        {
+       if(rdUser.SelectedValue=="2")
+        SendEmail(ob);
+       if (rdUser.SelectedValue == "1")
+           SendEmailAllUser(ob);
+    //   HttpContext.Current.Response.Redirect("SendEmail.aspx", true);
+       Session["Upload"] = 100;
+            Thread.CurrentThread.Abort();
+        }
+
+
+
+    protected void rdTypeModule_SelectedIndexChanged(object sender, EventArgs e)
+    {
+
+        if (rdTypeModule.SelectedValue == "1")
+        {
+            PlcCustom.Style.Add("display", "Inline");
+            CountModule.Visible = false;
+        }
+        else
+        {
+            PlcCustom.Style.Add("display", "none");
+            CountModule.Visible = true;
+        }
+    }
+    protected void rdTypeBox_SelectedIndexChanged(object sender, EventArgs e)
+    {
+
+        TypeModule.Style.Add("display", "Inline");
+        DataTable dtTypeModule = Portal.TbPublic.SelectAllValue(null, null, new object[] { "Keyword", "TypeModule",  "AllValue1", rdTypeBox.SelectedValue });
+        if (dtTypeModule.Rows.Count > 0)
+        {
+            rdTypeModule.DataSource = dtTypeModule;
+            rdTypeModule.DataTextField = "Name";
+            rdTypeModule.DataValueField = "Value";
+            rdTypeModule.DataBind();
+            TypeModule.Visible = true;
+            PlcCustom.Style.Add("display", "none");
+            CountModule.Visible = false;
+        }
+        else
+            TypeModule.Visible = false;
+
+
+    }
+
+    #region Progresbar
+    protected void TimerControl1_Tick(object sender, EventArgs e)
+    {
+        int b = Convert.ToInt32(Session["Upload"]);
+        int i = (b * 100) / Convert.ToInt32(ViewState["Count"]);
+        if (i >= 100)
+        {
+
+            TimerControl1.Enabled = false;
+            Response.Redirect("SendEmail.aspx");
+            Response.End();
+        }
+        if (i > 100)
+            i = 100;
+        Label13.Text = i.ToString() + " %";
+        HtmlGenericControl div = (HtmlGenericControl)pnlBody.FindControl("bar");
+        div.Style.Add("width", (i * 3).ToString() + "px");
+
+
+
+    }
+    #endregion Progresbar
+
+    public StringBuilder Selecttext(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes, StringBuilder text)
+    {
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+            if (item.HasChildren)
+            {
+
+                text = Selecttext(item.ChildNodes, text);
+
+            }
+            else
+                if (item.Selected)
+                {
+                    text.Append(item["Descroption"] + "</br>");
+
+                }
+
+
+        }
+        return text;
+    }
+
+
+    public StringBuilder SelectNews(DevExpress.Web.ASPxTreeList.TreeListNodeCollection nodes, StringBuilder text, int i)
+    {
+        Uri url = new Uri(HttpContext.Current.Request.Url.ToString());
+
+        foreach (DevExpress.Web.ASPxTreeList.TreeListNode item in nodes)
+        {
+
+            if (item.HasChildren)
+            {
+
+                text = SelectNews(item.ChildNodes, text, i);
+
+            }
+            else
+                if (item.Selected)
+                {
+                    i += 1;
+                    text.Append("<tr style='background-color:" + (i % 2 == 0 ? "#B5D8F8" : "#0589C7") + ";'>");
+                    text.Append("<td style='direction:rtl;' rowspan='1' colspan='1' >");
+
+                    text.Append("<font size='2' face='tahoma'>");
+
+                    text.Append("<a href='http://" + url.Authority + HttpUtility.UrlDecode(GetRouteUrl("News", new { Title = getText(item["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), Id = item.Key })) + "' target='_blank' style='color:" + (i % 2 == 0 ? "#000000" : "#FFFFFF") + ";text-decoration:none;' shape='rect' rel='nofollow' >" + item["Title"] + "</a>");
+                    text.Append("</font></td><tr>");
+
+
+                }
+
+
+        }
+        return text;
+    }
+
+
+    protected void btnshow_Click(object sender, EventArgs e)
+    {
+        StringBuilder table = new StringBuilder();
+       // Uri url = new Uri("http://portalsaz.ir");
+       Uri url = new Uri(HttpContext.Current.Request.Url.ToString());
+
+
+        if (rdTypeModule.SelectedValue == "2")
+        {
+
+            DataTable dt = Send.SelectTable(Convert.ToInt32(rdTypeBox.SelectedValue), Function.GetIntegerValue(txtCountModule.Text));
+            if (dt.Rows.Count > 0)
+            {
+                table.Append("<table width='100%' cellspacing='0' cellpadding='5' align='center'>");
+                table.Append("<tbody>");
+
+                for (int i = 0; i < dt.Rows.Count; i++)
+                {
+                    table.Append("<tr style='background-color:" + (i % 2 == 0 ? "#B5D8F8" : "#0589C7") + ";'>");
+                    table.Append("<td style='direction:rtl;' rowspan='1' colspan='1' >");
+                    table.Append("<font size='2' face='tahoma'>");
+                    table.Append("<a href='http://" + url.Authority + HttpUtility.UrlDecode(GetRouteUrl("News", new { Title = getText(dt.Rows[i]["Title"].ToString()).TrimEnd(' ').TrimStart(' ').Replace(' ', '-'), Id = dt.Rows[i]["Id"] })) + "' target='_blank' style='color:" + (i % 2 == 0 ? "#000000" : "#FFFFFF") + ";text-decoration:none;' shape='rect' rel='nofollow' >" + dt.Rows[i]["Title"] + "</a>");
+                    table.Append("</font></td><tr>");
+                }
+                table.Append("</tbody></table>");
+                table.Append("</P>");
+
+            }
+
+
+        }
+        if (rdTypeModule.SelectedValue == "1")
+        {
+            if (rdTypeBox.SelectedValue == "5")
+            {
+                table.Append("<table width='100%' cellspacing='0' cellpadding='5' align='center'>");
+                table.Append("<tbody>");
+                SelectNews(treeList.Nodes, table, 0);
+                table.Append("</tbody></table>");
+                table.Append("</P>");
+            }
+            if (rdTypeBox.SelectedValue == "1")
+            {
+                Selecttext(treeList.Nodes, table);
+                table.Append("</P>");
+            }
+        }
+
+
+        txtDescription.Html = txtDescription.Html + table.ToString();
+
+    }
+    public string getText(string html)
+    {
+        Regex r = new Regex(@"[\?\!\:\؟\;\,\،\-\.\\\/\)\(\@\~\|\^\*\&\%\#]", RegexOptions.IgnoreCase); return r.Replace(html, " ");
+    }
+    protected void rdUser_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        if (rdUser.SelectedValue == "2")
+        {
+            plcUser.Style.Add("display", "Inline");
+        }
+        else
+            plcUser.Style.Add("display", "none");
+
+    }
+}

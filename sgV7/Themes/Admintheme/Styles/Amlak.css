@@ -1,0 +1,378 @@
+﻿.table {
+    width: 600px;
+}
+
+    .table tr td {
+        width: 100px;
+    }
+
+.divRight {
+    float: right;
+    width: 300px;
+    direction: rtl;
+    margin: 7px;
+    text-align: center;
+}
+.divRightRegion {
+    direction: rtl;
+    float: right;
+    font-size: 9px;
+    height: auto;
+    text-align: right;
+    width: 100%;
+}
+  
+.Clear {
+    clear: both;
+    /*overflow:hidden*/
+}
+
+.Submit {
+    font-size: 11pt;
+    font-family: Tahoma;
+    background: #0078AE url('../Module/images/ui-bg_glass_45_0078ae_1x400.png') repeat-x scroll 50% 50%;
+    border: 1px solid #77D5F7;
+    color: #FFFFFF;
+    font-weight: normal;
+    cursor: pointer;
+    margin: 0.5em 0.4em 0.5em 0;
+    width: 100px;
+}
+
+.Add {
+    background-color: transparent;
+    background-image: url("../Image/Search.png");
+    background-repeat: no-repeat;
+    border-width: 0;
+    cursor: pointer;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    width: 32px;
+    float: right;
+}
+
+.DivFieldsContainerSection {
+    direction: rtl;
+    overflow: hidden;
+    height: auto;
+}
+
+
+.Label {
+    background: #D2D3CF;
+    float: right;
+    font-family: Tahoma;
+    font-size: 10px;
+    width: 98%;
+    direction: rtl;
+    padding-left: 5px;
+    font-weight: bold;
+    text-align: center;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+.FooterGrid {
+    background: none repeat scroll 0 0 #EFF7FC;
+    border-color: #AEC5D1 #FFFFFF #FFFFFF;
+    border-image: none;
+    border-style: solid;
+    border-width: 1px 0 1px 1px;
+    color: Black;
+}
+
+
+.raTransp {
+    opacity: 0.6;
+    background-color: #FFFFFF;
+    color: #FFFFFF;
+    background-image: none;
+    left: 0;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.raDiv {
+    background-color: transparent;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 2;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-image: url('../Image/ajax-loader.gif');
+}
+
+.HeadGrid th a {
+    text-decoration: none;
+    color: #00156E;
+    font-weight: normal;
+}
+
+.HeadGrid th {
+    font: 12px/16px tahoma,arial,sans-serif;
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    background: #7DA5E0 url('../Image/Grid/WebResource.axd.gif') repeat-x scroll 0 -2300px;
+    border-color: -moz-use-text-color -moz-use-text-color #5D8CC9 #89AEE5;
+    border-image: none;
+    border-style: none none solid solid;
+    border-width: 0 0 1px 1px;
+    empty-cells: show;
+}
+
+.Search tr td {
+    padding-right: 20px;
+    font-family: Tahoma;
+    font-size: 10pt;
+}
+
+.DivFieldSection {
+    font-size: 10px;
+}
+
+    .DivFieldSection table {
+        float: right;
+        text-align: center;
+    }
+
+
+/********Page MelkAdd*****************/
+#MelkAdd {
+    /*border: 2px solid #BCBBBA;*/
+}
+
+.FileUpload {
+      border: 1px solid #000000;
+    float: right;
+    height: 30px;
+    margin: 5px 0;
+    width: 400px;
+}
+.DomtabLabel {
+    background:none;
+    text-align:right;
+    width:70px;
+    float:right;
+    /*height:30px;*/
+    margin:15px 0;
+}
+/*******************/
+.facilities_list {
+    float: right;
+    width: 46%;
+    margin: 10px;
+}
+
+    .facilities_list .textbox {
+        width: 200px;
+        border: 1px solid #a1a1a1;
+    }
+
+.facilities_list_title {
+    background: url("../Image/facilities_list_back.png") repeat-x scroll 0 0 rgba(0, 0, 0, 0);
+    border: 1px solid #008FD5;
+    color: #FFFFFF;
+    font-weight: bold;
+    height: 23px;
+    padding: 5px 10px 0 0;
+}
+/***********************/
+/********MelkDetail***********/
+#MelkdetailDiv {
+    width: 720px;
+}
+
+.ApartmentImg {
+    float: right;
+    margin: 10px 0 10px 15px;
+}
+
+    .ApartmentImg img {
+        Width: 180px;
+        Height: 220px;
+        -webkit-box-shadow: 7px -5px 5px 2px rgba(122,117,118,1);
+-moz-box-shadow: 7px -5px 5px 2px rgba(122,117,118,1);
+box-shadow:7px -5px 5px 2px rgba(122,117,118,1);
+
+    }
+
+.ApartmentDetails {
+    padding: 10px;
+}
+.DivMelkDetailsInner {
+   font-family: tahoma;
+    font-size: 11px;
+    margin: 10px 0;
+    text-align: justify;
+}
+/******************************/
+
+.ApartmentGoogleArt {
+    border: 1px solid red;
+    width: 220px;
+    float: left;
+}
+
+/*******************/
+
+/*******Page MelkStatus****************/
+.DivFieldsContainerStatus {
+     float:right;
+     width:100%;
+}
+.DivMelkStatus {
+    float:right;
+    width:50%;
+}
+.DivMelkStatusTitle {
+       background: url("../Module/images/ui-bg_glass_45_0078ae_1x400.png") repeat-x scroll 50% 50% #0078AE;
+    color: #FFFFFF;
+    direction: rtl;
+    float: right;
+    font-family: Tahoma;
+    font-weight: bold;
+    height: 25px;
+    margin: 10px 0;
+    width: 100%;
+    text-align:center;
+}
+.DivFieldsContainerStatus  .field {
+
+        font-size:12px;
+        float:right;
+         height:30px;
+         Color:#990033;
+         font-family:Tahoma;
+         direction:rtl;
+          margin-left: 5px;
+    }
+.DivFieldsContainerStatus .textbox {
+        float:right;
+        margin-left:10px;
+         font-family:Tahoma;
+         direction:rtl;
+         font-size:12px;
+        float:right;
+}
+.DivFieldsContainerStatus .lblprice {
+    float:right;
+    width:80px;
+      font-size:12px;
+}
+.DivMelkStatusRegion {
+    float:right;
+    width:100%;
+    direction:rtl;
+}
+/*******UserAmlakAdd***********/
+/*.divUserAmlak {
+    width:100%;
+    font-size:10px;
+    font-family:Tahoma;
+}
+.divUserAmlak .DivFieldSection {
+    width:40%;
+    }
+.divUserAmlak .Label {
+        background:none;
+        color:black;
+        text-align:right;
+        width:90px;
+    }*/
+
+/*******page UserAmlakAdd***********/
+.DivFieldsContainerSectionUser {
+    float:right;
+    direction:rtl;
+    font-family:Tahoma;
+ 
+}
+
+.DivFieldsContainerSectionUser .Label {
+        width:100px;
+        font-size:11px;
+        float:right;
+        height:30px;
+        background:none;
+        color:black;
+        text-align:right;
+        font-weight:300;
+    }
+.DivFieldsContainerSectionUser .dropdown {
+ height:30px;
+ float:right;
+ font-family:Tahoma;
+ font-size:11px;
+     margin-left:7px;
+     width:170px;
+    }
+ 
+.DivFieldsContainerSectionUser .checkbox {
+          font-size:12px;
+    }
+.DivFieldsContainerSectionUser .textbox {
+        width:170px;
+        float:right;
+        margin-left:7px;
+        height:25px;
+    }
+    .DivFieldsContainerSectionUser table tr  {
+        width:150px;
+        float:right;
+        font-size:11px;
+    }
+.DivUserAdd {
+    margin:15px 0;
+}
+
+.Specifications {
+    float:right;
+    width:100%;
+ 
+    margin:10px 0;
+
+    height:30px;
+    color:wheat;
+}
+.DivFieldSectionUser {
+    width: 50%;
+    float: right;
+
+}
+.DivFieldSectionUserFullSize {
+    width: 100%;
+      float: right;
+    text-align: center;
+}
+.DivFieldSectionUser .Submit{
+     background: url("../../../Themes/Admin/Image/facilities_list_back.png") repeat-x scroll 50% 50% #0078AE;
+    color: #FFFFFF;
+    font-size: 17px;
+    height: 30px;
+    width: 80px;
+}
+
+.MessageMelkRequestRegister {
+    border: 1px solid #000;
+    box-shadow: 2px 2px 3px 0 #777777;
+    color: #aa0000 !important;
+    font-family: Tahoma;
+    font-size: 12px;
+    height: auto;
+    margin: 20px 5px;
+    padding: 10px 15px;
+    text-align: right;
+    width: 97%;
+    float:right;
+}

@@ -1,0 +1,288 @@
+﻿.concert-cat {
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #e80b15;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding: 0 0 5px;
+    font-size: 24px
+}
+
+.gray-link, .popup {
+    display: inline-block
+}
+
+.moreDetailShare {
+    background: #1b7dff;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.disable-block {
+    cursor: not-allowed;
+    background: #9b9b9b;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+    .moreDetailShare:hover, .disable-block:hover {
+        color: #fff
+    }
+
+.TicketShare {
+    padding: 10px;
+    border: 0 solid #ddd;
+    box-shadow: 0 0 9px 1px #e4e4e4;
+    color: #51516b;
+    margin-bottom: 15px;
+    margin-top: 0px;
+    background: #fff;
+    position: relative;
+}
+
+
+.img-TicketShare {
+    max-height: 250px;
+    width: 100%
+}
+
+.comingSoonRate {
+    position: absolute;
+    top: 0;
+    left: 0
+}
+
+.soldOut {
+    top: -6px;
+    left: 6px;
+    position: absolute
+}
+.title-concert-Share{
+    font-size:22px;
+}
+.city-concert-Share, .title-concert-Share {
+    max-width: 75%;
+    margin: 5px 0
+}
+
+.detail-concert-Share {
+    color: #515e6b;
+    padding: 9% 0 0
+}
+
+.location-concertShare {
+    padding-bottom: 10px
+}
+
+.fa-ix {
+    font-size: 1.2em
+}
+
+.time-concertShare {
+    padding-bottom: 3px;
+}
+
+.shareTicket {
+    text-align: left;
+    padding: 1% 0;
+    border-top: 1px solid #eaeaea;
+    position: absolute;
+    left: 5px;
+    bottom: 0;
+    width: 56%;
+    float: left;
+}
+
+.endTime-share {
+    background: #21409a;
+    color: #fff;
+    font-size: 12px;
+    float: right;
+    padding: 3px;
+    margin: 1px 0;
+    text-align: center
+}
+
+.gray-link {
+    color: #9b9b9b;
+    margin-right: 5%;
+    margin-top: 1px
+}
+
+.popup {
+    position: relative;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none
+}
+
+.blockSpan, .endTime {
+    display: block
+}
+
+.popup .popuptext {
+    visibility: hidden;
+    width: 160px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px 0;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -80px
+}
+
+    .popup .popuptext::after {
+        content: "";
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        margin-left: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: #555 transparent transparent
+    }
+
+.popup .show {
+    visibility: visible;
+    -webkit-animation: fadeIn 1s;
+    animation: fadeIn 1s
+}
+
+.endTime {
+    background: #cacaca;
+    font-size: 13px;
+    padding: 3px;
+    margin: 5px 0;
+    color: #d10202;
+    text-align: center
+}
+
+.date-concertShare {
+    position: absolute;
+    top: 3%;
+    left: 0;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.2em;
+}
+
+.sale-off {
+    border-radius: 5pc;
+    background: #ef5661;
+    padding: 2px 6px 0;
+    display: inherit;
+    margin-top: 1px;
+    color: #fff;
+}
+
+.detail-list-concert-share {
+    position: static;
+}
+
+.pos-rel {
+    position: relative;
+}
+@media(min-width:1024px){
+    .location-concertShare {
+        width: 72%;
+    }
+} 
+
+@media(max-width:1024px) {
+    .location-concertShare {
+        padding-bottom: 1%;
+    }
+
+    .time-concertShare {
+        padding-bottom: 0px;
+        font-size: 12px;
+    }
+
+    .date-concertShare {
+        font-size: 13px;
+    }
+
+    .detail-concert-Share {
+        padding: 10px 0 0;
+    }
+
+    .city-concert-Share, .title-concert-Share {
+        font-size: 16px;
+    }
+}
+
+
+@media(max-width:768px) {
+    .detail-list-concert-share {
+        padding: 5px
+    }
+
+    .title-concert-Share {
+        max-width: 63%;
+        font-size: 13px;
+        margin-top: 0;
+        margin-bottom: 5px
+    }
+
+    .city-concert-Share {
+        max-width: 63%;
+        font-size: 12px;
+        margin-bottom: 0px;
+        margin-top: 5px
+    }
+
+    .detail-concert-Share {
+        padding: 4px 0 0 !important;
+        font-size: 11px;
+    }
+
+    .location-concertShare {
+        padding-bottom: 2px !important
+    }
+
+    .time-concertShare {
+        padding-bottom: 0px !important;
+        font-size: 10px;
+    }
+
+    .endTime-share {
+        font-size: 11px
+    }
+
+    .endTime {
+        font-size: 10px !important;
+        padding: 1px
+    }
+
+    .date-concertShare {
+        font-size: 10px;
+        top: 3px;
+        line-height: 1.1em;
+    }
+
+    .TicketShare {
+        padding: 3px;
+    }
+
+    .disable-block, .moreDetailShare {
+        padding: 2px;
+        font-size: 13px;
+    }
+
+    .shareTicket {
+        padding: 1px 0;
+        font-size: 10px;
+    }
+}

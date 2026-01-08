@@ -1,0 +1,13 @@
+orderId:72
+ur: http://localhost/Bank.aspx
+orderId:78
+ur: http://localhost/Bank.aspx
+ur: http://localhost/Bank.aspx
+IdOrderPayment:3
+IdOrderPayment:3
+IdOrderPayment:3
+IdOrderPayment:3
+IdOrderPayment:3
+PaymentType:1
+IdOrderPayment:3
+PaymentType:1

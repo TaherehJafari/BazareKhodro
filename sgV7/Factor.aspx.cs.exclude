@@ -1,0 +1,113 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Globalization;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using Portal;
+
+public partial class Factor : System.Web.UI.Page
+{
+    //----------------------صفحه صدور فاکتور خرید برای سبدخرید مورد نظر----------------------------------------------
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        DataTable dt = new DataTable();
+        DataTable dtSeller = new DataTable();
+        DataTable dtorderDetail = new DataTable();
+        DataTable dtTemp = new DataTable();
+        Int32 sum = 0;
+        if (Request["Fac"] == "1")
+        {
+            lblHeaderTitle.Text = "پیش فاکتور فروش";
+            lblFactorNumber.Visible = false; FactorDetailTitle.Visible = false;
+
+           // divbuyer.Visible = false;
+        }
+        if (Request["Fac"] == "2")
+        {
+            lblHeaderTitle.Text = "صورتحساب فروش";
+        }
+        //-----------------------------seller Detail=====================
+        dtSeller = Portal.SiteSetting.SelectRow();
+        if (dtSeller.Rows.Count > 0)
+        {
+            lblSeller.Text = dtSeller.Rows[0]["SiteName"].ToString();
+            lblSellName.Text = dtSeller.Rows[0]["Name"].ToString() + " " + dtSeller.Rows[0]["LastName"].ToString();
+            lblSellTell.Text = dtSeller.Rows[0]["Tell"].ToString();
+            lblSellPostcode.Text = dtSeller.Rows[0]["PostCode"].ToString();
+            lblSellAddress.Text = dtSeller.Rows[0]["Address"].ToString();
+        }
+        //if (Request["usId"] != null)
+        //{
+        //    dt=TempOrder.SelectRow(Convert.ToInt32(Session["UserId"].ToString()));
+        //}
+        if (Request["Id"] != null)
+        {
+            dt = Portal.CustomerDetail.SelectRow(Convert.ToInt32(Request["Id"]));
+            // }
+            //if (Request["Id"] == null && Session["UserId"] != null)
+            //{
+            //    dt = TempOrder.SelectUser(Convert.ToInt32(Session["UserId"].ToString()));
+            //}
+            //if (dt.Rows.Count > 0)
+            //{
+            //    lblName.Text = dt.Rows[0]["Name"].ToString() + " " + dt.Rows[0]["LastName"].ToString();
+            //    // lblSeller.Text = dt.Rows[0][""].ToString();
+            //    lblTell.Text = dt.Rows[0]["Tell"].ToString();
+            //    lblAddress.Text = dt.Rows[0]["Adress"].ToString();
+            //    lblDate.Text = dt.Rows[0]["CreateDate"].ToString();
+            //}
+            //---------------------------
+
+            //=============================factor detail=====================
+
+
+            //if (Request["usId"] != null)
+            //{
+            //    dt = TempOrder.SelectRow(Convert.ToInt32(Session["UserId"].ToString()));
+            //}
+            //if (Request["Id"] != null)
+            dtorderDetail = OrderDetail.SelectAll(null, null, new object[] { "OrderId", Function.GetIntegerValue(Request.QueryString["Id"]) });
+            if (dtorderDetail.Rows.Count > 0)
+            {
+                for (int i = 0; i < dtorderDetail.Rows.Count; i++)
+                {
+                    //int value = int.Parse("$35.00", NumberStyles.Currency);
+                    sum += int.Parse(dtorderDetail.Rows[i]["SumPrice"].ToString(), NumberStyles.Currency);
+                    //sum += Convert.ToInt32(dtorderDetail.Rows[i]["SumPrice"].ToString());
+
+                }
+                grdOrderDetail.DataSource = dtorderDetail;
+                grdOrderDetail.DataBind();
+                lblsumPrice.Text = sum.ToString() + " " + dtorderDetail.Rows[0]["priceType"].ToString();
+            }
+        }
+        
+        if (Session["UserId"] != null && Request["Fac"] == "1")
+        {
+            dt = TempOrder.SelectUser(Convert.ToInt32(Session["UserId"].ToString()));
+            PersianCalendar _pc = new PersianCalendar();
+            lblDate.Text = _pc.GetYear(DateTime.Now).ToString("0000") +"/"+ _pc.GetMonth(DateTime.Now).ToString("00") +"/"+ _pc.GetDayOfMonth(DateTime.Now).ToString("00") + " " + _pc.GetHour(DateTime.Now).ToString("00") +":"+ _pc.GetMinute(DateTime.Now).ToString("00");
+            dtTemp = TempOrder.SelectPreFactor(Convert.ToInt32(Session["UserId"].ToString()));
+            for (int i = 0; i < dtTemp.Rows.Count; i++)
+            {
+                sum += int.Parse(dtTemp.Rows[i]["SumPrice"].ToString(), NumberStyles.Currency);
+            }
+            grdOrderDetail.DataSource = dtTemp;
+            grdOrderDetail.DataBind();
+            lblsumPrice.Text = sum.ToString() + " " + dtTemp.Rows[0]["pricetype"].ToString();
+        }
+        if (dt.Rows.Count > 0)
+        {
+            lblFactorNumber.Text = dtorderDetail.Rows[0]["FactorNumber"].ToString();
+            lblName.Text = dt.Rows[0]["Name"].ToString() + " " + dt.Rows[0]["LastName"].ToString();
+            // lblSeller.Text = dt.Rows[0][""].ToString();
+            lblTell.Text = dt.Rows[0]["Tell"].ToString();
+            lblAddress.Text = dt.Rows[0]["Adress"].ToString();
+            lblDate.Text = dt.Rows[0]["CreateDate"].ToString();
+        }
+
+    }
+}

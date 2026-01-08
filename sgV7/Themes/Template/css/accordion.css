@@ -1,0 +1,43 @@
+﻿.according .accordion {
+    background-color: #fff;
+    color: #444;
+    cursor: pointer;
+    padding: 5px 10px;
+    width: 100%;
+    border: none;
+    outline: 0;
+    font-size: 15px;
+    transition: .4s
+}
+
+    .according .accordion:hover,
+    .according .active {
+        background-color: #005690;
+        color: #fff
+    }
+
+        .according .accordion:hover:after {
+            color: #fff
+        }
+
+    .according .accordion:after {
+        content: '\002B';
+        color: #444;
+        font-weight: 700;
+        float: left;
+        margin-left: 1px
+    }
+
+.according .active:after {
+    content: "\2212";
+    color: #fff
+}
+
+.according .panel {
+    padding: 0 15px;
+    background-color: #fff;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .2s ease-out;
+    margin-bottom: 1px
+}

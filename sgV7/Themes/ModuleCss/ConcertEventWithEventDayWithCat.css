@@ -1,0 +1,131 @@
+﻿.concert-cat {
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #e80b15;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding: 0 0 5px;
+    font-size: 24px
+}
+
+.concertEventDay {
+    padding: 10px 0;
+    border: 2px solid #c5c5c5
+}
+
+.title-concert-Day {
+    font-weight: 700;
+    margin: 10px 0;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.list-concert-img {
+    width: 100%;
+    max-height: 200px;
+}
+
+.endBelit {
+    background: #e2e2e2;
+    padding: 3px;
+    color: #d10102;
+    font-weight: 700;
+    font-size: 15px;
+    border: 1px solid #d10102;
+    display: inline-block;
+    margin-bottom: 5px
+}
+
+.mt-10 {
+    margin-top: 10px
+}
+
+.pdr-5 {
+    padding: 0 5px 0 0
+}
+
+.sale-off {
+    padding: 2px 6px 0;
+    display: inherit;
+    color: #ef5661;
+}
+
+.endTimeDay {
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #f30611
+}
+
+.comingSoonDay img {
+    margin: 0 auto
+}
+
+.dateConcert:hover {
+    color: #fff;
+    text-decoration: none
+}
+
+.dateConcert {
+    background: url(/Themes/Concert/images/point.png) left center no-repeat #1ab99b;
+    padding: 4px 5px 4px 35px;
+    font-size: 12px;
+    color: #fff;
+    margin-bottom: 3px;
+    display: inline-block;
+    min-width: 80%
+}
+
+.disabled {
+    background: url(/Themes/Concert/images/point.png) left center no-repeat #bababa;
+    cursor: not-allowed
+}
+.br-b {
+    border-bottom: 1px solid #F3F3F3;
+}
+.br-l {
+    border-left: 1px solid #f3f3f3;
+}
+.br-t {
+    border-top: 1px solid #f3f3f3;
+}
+.br-r {
+    border-right: 1px solid #f3f3f3;
+}
+.comingSoonDayCat {
+    position: absolute;
+    right: 128px;
+    width: 150px;
+}
+.mt-20 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.img-responsive-cat {
+    max-width: 100%;
+    width: 30px;
+    height: 30px;
+    margin: 0 auto 3px auto;
+    display: block;
+}
+.div-cat {
+    display: inline-block;
+    padding: 5px;
+    text-align: center;
+    vertical-align: top;
+}
+.disable-block {
+    cursor: not-allowed;
+    background: #a5a5a5;
+    color: #fff;
+    border: 1px solid #a5a5a5;
+}
+    .disable-block:hover {
+        background-color: #a5a5a5 !important;
+        color: #fff;
+        border-color: #a5a5a5 !important;
+    }
+    @media(max-width:768px) {
+        .endTimeDay {
+        font-size: 10px !important
+    }
+}

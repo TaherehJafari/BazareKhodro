@@ -1,0 +1,92 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="ListCredit.aspx.cs" Inherits="ListCredit" %>
+
+
+<%@ Register Src="~/Admin/Pager.ascx" TagPrefix="custom" TagName="Pager" %>
+
+<asp:content id="Content1" contentplaceholderid="head" runat="Server">
+       <link href="themes/Public/css/ticket.css" rel="stylesheet" />
+<link href="Themes/Public/css/grd.css" rel="stylesheet" />
+</asp:content>
+<asp:content id="Content2" contentplaceholderid="ContentPlaceHolder2" runat="Server">
+     
+        <asp:ScriptManager ID="ScriptManager1" runat="server" >
+                                    </asp:ScriptManager>
+       <div class="MessageDiv">
+        <asp:Label ID="lblMessage" runat="server" Visible="false" ></asp:Label>
+        </div>
+    <asp:Panel ID="Panel3" GroupingText="گزارش اعتبارات" CssClass="ReportOrderpnl1"  runat="server">
+        <asp:Panel ID="pnlSearch" GroupingText="جست و جو" CssClass="ReportOrderpnl2" Style="direction: rtl;"
+            runat="server">
+             
+                 
+            <table class="Search">
+                 <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Conditional">
+               <%-- <Triggers>
+                    <asp:AsyncPostBackTrigger ControlID="btnSubmit" EventName="Click" />
+                </Triggers>--%>
+                <ContentTemplate>
+                 <tr>
+                
+              
+                    <th>
+                        وضعیت : 
+                    </th>
+                    <td>
+                        <asp:DropDownList ID="drpStatus" runat="server" CssClass="txtOrder">
+         </asp:DropDownList>
+<%--<asp:TextBox ID="drpregion" Style="width: 200px" runat="server"></asp:TextBox>--%>
+                    </td>
+                </tr>
+            
+                
+              </ContentTemplate>
+                  </asp:UpdatePanel>  
+                <tr>
+                    <td colspan="4">
+                        <asp:Button ID="btnSubmit" CssClass="btnSend" runat="server" Text="جست و جو" OnClick="btnSubmit_Click" />
+                    </td>
+                </tr>
+            </table>
+        </asp:Panel>
+
+        <asp:Panel ID="Panel2" GroupingText=" " Style="direction: rtl;float:right;width:100%;margin:15px 0;"  runat="server"> 
+
+    <asp:GridView ID="grdOrder" Class="GridStyle" runat="server" PagerStyle-CssClass="FooterGrid" AllowPaging="true" 
+                        PagerSettings-Visible="false" Width="100%" HeaderStyle-CssClass="HeadGrid" AutoGenerateColumns="False"
+                        DataKeyNames="Id" OnPageIndexChanging="grdOrder_PageIndexChanging" OnRowCommand="grdOrder_RowCommand">
+                        <Columns>
+                          
+                            <asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber" />
+                            
+                            <asp:BoundField DataField="CreditValue" HeaderText="میزان اعتبار" />
+                            <asp:BoundField DataField="CreateDate" HeaderText="زمان اعتبار" />
+                            <asp:BoundField DataField="CreditTypeName" HeaderText="نوع اعتبار" />
+                             <asp:BoundField DataField="BankName" HeaderText="بانک" />
+                                 <asp:BoundField DataField="StatusName" HeaderText=" وضیعت اعتبار" />
+                            <asp:BoundField DataField="PaymentStatusName" HeaderText="نحوه پرداخت" />
+                           
+                           <%--<asp:TemplateField>
+                                <ItemTemplate>
+                                    <asp:ImageButton ID="imgBtnDelete" OnClientClick="javascript:return selectedRowInGridView(this)"
+                                        CommandName="DeleteRow" ImageUrl="~/Themes/Admin/Image/Grid/delete.png"
+                                        CommandArgument='<%# Eval("Id")%>' Width="15px" runat="server" Visible='<%#Eval("StatusId").ToString()=="1"?true:false%>' />
+                                  
+                                </ItemTemplate>
+                                <ItemStyle></ItemStyle>
+                            </asp:TemplateField>--%>
+                        </Columns>
+                        <EmptyDataTemplate>
+                            تاکنون هیچ اطلاعاتی ثبت نشده است
+                        </EmptyDataTemplate>
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+                    </asp:GridView>
+            </asp:Panel>
+     <div class="CustomPager">
+                    <asp:PlaceHolder ID="Pg" runat="server">
+                    <custom:Pager ID="custPager" runat="server" OnPageChanged="custPager_PageChanged" />
+                    </asp:PlaceHolder>
+                        </div>
+        </asp:Panel>
+  </asp:content>
+

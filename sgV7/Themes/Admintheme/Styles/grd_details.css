@@ -1,0 +1,167 @@
+﻿  @font-face
+{
+    font-family: 'BYekan';
+    src: url('fonts/web_Yekan.eot'), /* EOT file for IE */ url('fonts/web_Yekan.TTF') format("truetype"), /* TTF file for CSS3 browsers */ url('fonts/web_Yekan.woff') format('woff'); /* FF3.6+, IE9, Chrome6+, Saf5.1 */
+    font-weight: normal;
+    font-style: normal;
+}
+.TicketDetailMain {
+    width:100%;
+    float:right;
+}
+.TicketDetailInner {
+  border: 2px solid #f5f6f7;
+  box-shadow:0 1px 1px 0px #dddddd;
+  float: right;
+  margin: 5px 0;
+  width: 99.5%;
+}
+.TicketDetailDetails {
+   float:right;
+   /*width:48%;*/
+   width:300px;
+   margin:10px;
+}
+.TicketDetailMainLable {
+color: #FF0000;
+    float: right;
+   
+    text-align: right;  
+    /*text-shadow: -1px 1px 1px #555555;*/
+    width: 70px;
+}
+.TicketDetailMainValue {
+
+     float:right;
+     width:48%;
+     text-align:right;
+}
+.TicketDetail {
+    /*float:right;*/
+    width:100%;
+}
+.TicketDetailTop{
+    /*float:right;*/
+    /*border-bottom: 1px solid #eeeeee;*/
+    height: 40px;
+    width: 100%;
+}
+.TicketDetailMainLableTop {
+    color:#0094ff;
+    float: right;
+    font: bold 11px;
+    text-align: right;
+    /*text-shadow: -1px 1px 1px #aaa;*/
+    width: 70px;
+}
+#TicketDetailMessage {
+ float: right;
+    margin: 10px;
+    width: 85%;
+}
+#TicketDetailAttach {
+    float:right;
+    width:10%;
+}
+.TicketDetailbtn {
+  background: rgba(0, 0, 0, 0) url("../../Admin/Image/download2.jpg") no-repeat scroll center center;
+  border: 0 solid;
+  height: 45px !important;
+  width: 44px !important;
+}
+/*****ListTicket*****************/
+/*.SendTicketBtn {
+  font-size: 12px;
+    font-weight: bold;
+    height: 40px;
+    margin: 10px 5px;
+    width: 100px;
+    background-color:#4caf50;
+    color:#fff;
+}*/
+
+.SendTicketBtn {
+  background-color: #4caf50;
+  background-image: url("../Images/addtocart.png");
+  background-position: right center;
+  background-repeat: no-repeat;
+  border: medium none;
+  border-radius: 4px;
+  color: #fff;
+  font-family: "B Yekan"  !important;
+  font-size:13px;
+  padding: 10px 45px 10px 45px;
+  margin-bottom:5px;
+  margin-right:5px;
+  margin-top:5px;
+}
+
+
+/*******TicketDetailAdmin***********/
+#divTicketAdd table tr th {
+    font:bold 11px;
+    width:50px;
+    float:right;
+    text-align:right;
+}
+#divTicketAdd table tr td {
+    font:bold 11px;
+
+}
+#divTicketAdd .input {
+    width:200px;
+}
+
+body {
+font-family:"BYekan";
+font-size:13px;
+color:#555;
+}
+.GridStyleDetails
+{
+    border: 1px solid #cdcdcd;
+    background-color: White;
+   
+    font-size: 13px;
+    border-collapse: collapse;
+    margin-bottom: 0px;
+    text-align:center;
+    float:right;
+    direction:rtl;
+    width:100%;
+    text-align:center;
+        border-radius:5px;
+}
+.GridStyleDetails tr
+{
+    border: 1px solid #eeeeee;
+color:#555;
+    height: 25px;
+}
+/* Your grid header column style */
+.GridStyleDetails th
+{
+    background-color: #F5F6F7;
+    border: 2px solid #F5F6F7;
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px;
+   color:#555;
+
+}
+/* Your grid header link style */
+.GridStyleDetails tr th a,.GridStyleDetails tr th a:visited
+{
+        color:#555;
+}
+.GridStyleDetails tr th, .GridStyleDetails tr td table tr td
+{
+    border: none;
+}
+
+.GridStyleDetails td
+{
+    border: 1px solid #eeeeee;
+    padding: 2px;
+}

@@ -1,0 +1,91 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="JustPayment.aspx.cs" Inherits="JustPayment" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+
+ </asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+    <div dir="rtl">
+    <table style="width:100%">
+        <tr>
+            <td>
+<asp:Label ID="lblName" runat="server">نام</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtName" runat="server"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label1" runat="server">نام خانوادگی</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtlastName" runat="server"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label2" runat="server">کد ملی</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtNationalcode" runat="server"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label3" runat="server">تلفن همراه</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtMobile" runat="server"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label4" runat="server">پرداخت بابت</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtWhyPayment" runat="server" TextMode="MultiLine"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label5" runat="server">مبلغ</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtPrice" runat="server"></asp:TextBox>
+            </td>
+        </tr>
+
+          <tr>
+            <td>
+<asp:Label ID="Label6" runat="server">بانک</asp:Label>
+            </td>
+            <td>
+<asp:DropDownList ID="drpPayment" runat="server" DataTextField="Text" 
+                                            DataValueField="bankId" Font-Names="Tahoma" Font-Size="8pt"  Visible="false">
+                                        </asp:DropDownList>
+            </td>
+        </tr>
+
+            <tr>
+            <td>
+<asp:Label ID="Label7" runat="server">توضیحات</asp:Label>
+            </td>
+            <td>
+<asp:TextBox ID="txtDescription" runat="server" TextMode="MultiLine"></asp:TextBox>
+            </td>
+        </tr>
+         <tr>
+            <td>
+
+            </td>
+            <td>
+<asp:Button ID="btnSubmit" runat="server" Text="تایید" OnClick="btnSubmit_Click"></asp:Button>
+            </td>
+        </tr>
+    </table></div>
+     </asp:Content>

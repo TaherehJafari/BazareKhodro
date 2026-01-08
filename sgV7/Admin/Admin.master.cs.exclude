@@ -1,0 +1,49 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Configuration;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.HtmlControls;
+using System.Web.UI.WebControls;
+
+public partial class Admin_AdminMaster : System.Web.UI.MasterPage
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        //if (!IsPostBack)
+        //{
+
+//            try
+//            {
+//                DataTable dt = Portal.TbPublic.SelectAll(null, null, new object[] { "Keyword", "Master"});
+     
+//                for (int i = 0; i < dt.Rows.Count; i++)
+//            {
+			 
+			
+//            HtmlGenericControl li = new HtmlGenericControl("li");
+//            HtmlGenericControl div = new HtmlGenericControl("div");
+//            div.Attributes.Add("class","right_li");
+//            Image img=new Image();
+//            img.ImageUrl="~/Themes/Admin/Image/folder1.gif";
+//            HyperLink hf=new HyperLink();
+//            hf.NavigateUrl=dt.Rows[i]["Value1"].ToString();
+//    hf.Text=dt.Rows[i]["Name"].ToString();
+//                div.Controls.Add(img);
+//                div.Controls.Add(hf);
+//            li.Controls.Add(div);
+//    MenuAdmin.Controls.Add(li);
+//}
+//            }
+//            catch
+//            {
+            
+//            }
+
+         //<li><div class="right_li"><img src="../Themes/Admin/Image/folder1.gif" /><a href="User.aspx">مدیریت</a></div></li>
+         
+       // }
+    }
+}

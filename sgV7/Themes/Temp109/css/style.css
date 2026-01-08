@@ -1,0 +1,240 @@
+/*@import url(http://fonts.googleapis.com/css?family=Satisfy);
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,300,700,600,400italic);
+@import url(http://fonts.googleapis.com/css?family=Oswald:300,400,700);*/
+
+@font-face{
+    font-family:'BYekan' ;
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BYekan.woff')format('woff'),
+        url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+body {
+    font-family: BYekan ;
+ 
+}
+.noPad{
+    padding:0px;
+}
+.fix-h{
+    min-height:650px;
+
+}
+.rmm ul{
+    background-color:#fff !important;
+}
+.rmm.style ul{
+    box-shadow:0px 0px 0px !important;
+	    background: #194274 !important;
+
+}
+.rmm.style ul li a{
+   
+    padding: 15px  !important;
+        font-size: 18px !important;
+    display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+
+}
+.rmm.style ul li a:before{
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ff9c0f;
+  -webkit-transform: scaleY(0);
+  transform: scaleY(0);
+  -webkit-transform-origin: 50% 0;
+  transform-origin: 50% 0;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+
+.rmm.style ul li a:hover {
+    color: white !important;
+    background: #fff !important;
+}
+.rmm.style ul li a:hover:before{
+    -webkit-transform: scaleY(1);
+  transform: scaleY(1);
+}
+.rmm.style{
+    margin:0 auto;
+}
+/*.rmm.style ul li:first-child{
+    background: #ff9c0f !important;
+   
+}*/
+/*.rmm.style ul li:first-child a{
+     color:#fff !important;
+}*/
+.link-yellow a{
+    color:#000;
+}
+.link-yellow a:hover{
+    color:#ff9c0f;
+}
+.callout{
+    background: url('/Themes/Temp109/images/px_bg_01.png') center fixed;
+    background-size: cover;
+    color: #ffffff;
+    display: table;
+    height: 650px;
+    width: 100%;
+}
+.callout2{
+    background: url('/Themes/Temp109/images/px_bg_2.jpg') center fixed;
+    background-size: cover;
+    color: #ffffff;
+    display: table;
+    height: 650px;
+    width: 100%;
+	display:none;
+}
+.img-responsive-wrapper{
+    display: block;
+    width: 100%;
+    height:360px;
+}
+.spacer {
+    overflow: hidden;
+    height: 30px;
+    font-size: 0;
+    line-height: 0;
+}
+.footer {
+    position: relative;
+    z-index: 100;
+    padding: 20px 0;
+    border-top: 1px solid #d9d9d9;
+    background: #eee;
+}
+#BlogPost,#News{
+    padding:15px;
+}
+.listCategory {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+a{
+    color:#194274;
+}
+.cd-top {
+  display: inline-block;
+  height: 40px;
+  width: 40px;
+  position: fixed;
+  bottom: 40px;
+  right: 10px;
+  /* image replacement properties */
+  overflow: hidden;
+  text-indent: 100%;
+  white-space: nowrap;
+  background: #ff9c0f url(/Themes/Temp109/images/up-arrow.png) no-repeat center 50%;
+  visibility: hidden;
+  opacity: 0;
+  -webkit-transition: opacity .3s 0s, visibility 0s .3s;
+  -moz-transition: opacity .3s 0s, visibility 0s .3s;
+  transition: opacity .3s 0s, visibility 0s .3s;
+  border-radius: 50%;
+}
+.cd-top.cd-is-visible, .cd-top.cd-fade-out, .no-touch .cd-top:hover {
+  -webkit-transition: opacity .3s 0s, visibility 0s 0s;
+  -moz-transition: opacity .3s 0s, visibility 0s 0s;
+  transition: opacity .3s 0s, visibility 0s 0s;
+}
+.cd-top.cd-is-visible {
+  /* the button becomes visible */
+  visibility: visible;
+  opacity: 1;
+  border-radius: 50%;
+  z-index: 101;
+}
+.cd-top.cd-fade-out {
+  /* if the user keeps scrolling down, the button is out of focus and becomes less visible */
+  /*opacity: .5;*/
+}
+.no-touch .cd-top:hover {
+  background-color: #e86256;
+  opacity: 1;
+}
+.slides-pagination{
+    display:none;
+}
+.menu-me{
+        background: #194274;
+        border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+}
+.rmm-toggled-button{
+    background:#000;
+}
+@media only screen and (min-width: 768px) {
+  .cd-top {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+@media only screen and (min-width: 1024px) {
+  .cd-top {
+    height: 60px;
+    width: 60px;
+    right: 30px;
+    bottom: 30px;
+  }
+}
+.rmm.style ul ul li a{
+        padding: 10px !important;
+}
+.rmm.style ul ul li a:hover{
+    background:none !important
+}
+.rmm.style ul li:hover {
+    background: #f68b1f !important;
+}
+.rmm.style ul ul li {
+    border-bottom: 1px solid #b5b6b7 !important;
+    border-top: 1px solid #b5b6b7 !important;
+    border-right: 1px solid #b5b6b7;
+    border-left: 1px solid #b5b6b7;
+}
+.slides-container a,.slides-control{
+    height:650px !important;
+}
+#slides{
+    height:auto !important;
+}
+.titr-pg{
+	display:none;
+}
+.white{
+	color:#fff;
+}
+.logo-left img{
+	float:left;
+}
+@media(max-width:768px){
+    .slides-container a,.slides-control{
+        height:350px !important;
+    }
+	.logo h1{
+		font-size:16px;
+	}
+}

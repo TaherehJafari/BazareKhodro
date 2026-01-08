@@ -1,0 +1,103 @@
+﻿.img-respnsive-blog {
+    width: 100%;
+}
+
+.link-post {
+    margin-bottom: 15px;
+    width: 100%;
+    float: right;
+}
+
+.listPost {
+    padding: 50px 0;
+}
+
+.post-block {
+    /*margin-bottom: 15px;*/
+    width: 100%;
+    float: right;
+}
+
+.topPost .link-post {
+    background: #fff;
+    border-radius: 8px;
+    color: #616161;
+    background: #f1f1f1;
+    display: block;
+    position: relative;
+    padding: 10px;
+}
+
+    .topPost .link-post:hover {
+        text-decoration: none;
+    }
+
+.topPost .img-respnsive-blog {
+    border-radius: 8px;
+}
+
+.topPost h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    margin-top: 0;
+    background: #38a9a3;
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.topPost .service-box_body {
+    padding: 10px 0 0 0;
+    font-size: 14px;
+    min-height: 90px;
+    float: right;
+    width: 100%;
+}
+
+/*.topPost .service-box_txt p {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}*/
+
+.topPost .service-box {
+    width: 100%;
+    float: right;
+}
+
+.btn-continue {
+    color: #449d39;
+    padding: 2px 8px;
+    border: 1px solid;
+    float: left;
+    background: #fff;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+    .btn-continue:hover {
+        text-decoration: none;
+        color: #fff;
+        background-color: #449d39;
+    }
+
+
+/*.topPost .service-box_txt:after {
+    content: "خواندن مطلب";
+    color: #449d39;
+    padding: 2px 8px;
+    border: 1px solid;
+    float: left;
+    background: #fff;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.topPost .service-box_txt:hover:after {
+    text-decoration: none;
+    color: #fff;
+    background-color: #449d39;
+}*/
+.txt-continue {
+    color: #ababab;
+}

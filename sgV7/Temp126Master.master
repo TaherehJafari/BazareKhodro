@@ -1,0 +1,165 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp126Master.master.cs" Inherits="Temp126Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiResponsive.ascx" TagPrefix="menu" TagName="MenuMultiResponsive" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+<%@ Register Src="~/Module/SearchShop.ascx" TagPrefix="SearchShop" TagName="SearchShop" %>
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+   <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Temp126/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp126/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp126/scripts/date.js")%>' type="text/javascript"></script>
+
+
+
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body class="index">
+    <form id="form1" runat="server">
+        <div class="container-fluid noPad">
+            <header>
+                <div class="container noPad">
+
+                    <div id="header_top" class="col-md-12 col-sm-12 col-xs-12" runat="server">
+                        <div class="col-md-12 col-sm-12 col-xs-12 noPad">
+                            <ul class="my_header_links">
+                                <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                    <li id="lblName1" style="display: none">
+                                        <asp:HyperLink ID="lblNa" runat="server">
+                                            <asp:Image runat="server" ID="gg" ImageUrl="Themes/Public/Paging/images/user.gif" Style="margin: -4px 0 0px -4px;" Height="15" />
+                                        </asp:HyperLink>
+                                        <asp:Label ID="lblName" runat="server"></asp:Label>
+                                        <asp:Label ID="Label2" runat="server" Text="<%$Resources:Resource, Welcome %>"></asp:Label>
+                                    </li>
+                                    <li>
+                                        <asp:Image ID="Image2" Height="15" Style="margin: 0px 7px 0 -6px;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="<%$Resources:Resource, Basket %>" runat="server" />
+                                        <asp:HyperLink ID="lblSabadkala" NavigateUrl="ProductOrder.aspx" runat="server">
+                                            <asp:Label ID="Label1" Text="<%$Resources:Resource, Basket %>" runat="server"></asp:Label>
+                                            <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                        </asp:HyperLink>
+                                    </li>
+                                </div>
+                                <div id="divRegister" class="divRegister" runat="server">
+                                    <li class="loginic">
+                                        <span class="piclog"></span>
+                                        <asp:HyperLink ID="lblReg" Text="<%$Resources:Resource, Register %>" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li class="last registeric">
+                                        <span class="picreg"></span>
+                                        <asp:HyperLink ID="lbllogin" Text="<%$Resources:Resource, Login %>" NavigateUrl="login.aspx" runat="server">                          
+                                        </asp:HyperLink>
+                                    </li>
+                                </div>
+                                <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                                    <li>
+                                        <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="<%$Resources:Resource, EditProfile %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="<%$Resources:Resource, ChangePassword %>" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="lblShop" Text="<%$Resources:Resource, Shopinglist %>" NavigateUrl="ShoppingList.aspx" runat="server"> </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="HyperLink1" Text="<%$Resources:Resource, SubmitTicket %>" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                        <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="hfCreateLink" Text="<%$Resources:Resource, CreateLink %>" NavigateUrl="CreateLink.aspx" runat="server">
+                                        </asp:HyperLink>
+                                    </li>
+                                    <li>
+                                        <asp:HyperLink ID="hfMyCredit" Text="<%$Resources:Resource, MyAccount %>" NavigateUrl="MyCredit.aspx" runat="server">
+                                        </asp:HyperLink>
+
+                                    </li>
+                                    <li>
+                                        <asp:LinkButton runat="server" ID="lbExit" Text="<%$Resources:Resource, Exit %>" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                    </li>
+                                </div>
+                            </ul>
+                        </div>
+
+                    </div>
+                    <div class="col-md-9 col-sm-12 col-xs-8">
+                        <div class="col-md-8 col-sm-12 col-xs-12 noPad dark">
+                            <div class="col-md-4"></div>
+                            <div class="col-md-8">
+                                <SearchShop:SearchShop runat="server" ID="SearchShop" />
+                            </div>
+                        </div>
+                        <div class="col-md-12 col-sm-12 col-xs-12 noPad">
+                            <menu:MenuMultiResponsive runat="server" ID="MenuMultiResponsive" PublicId="2" />
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-4 col-xs-4 pd-logo">
+                        <Image:Image runat="server" ID="Image" PublicId="5" />
+                    </div>
+                </div>
+            </header>
+
+            <div class="col-md-12 noPad">
+                <div id="Master" runat="server">
+                    <div id="Wrraper">
+                        <div class="container-fluid noPad fix-h">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <div class="container-fluid">
+                    <div class="col-md-12 menu-footer">
+                        <div class="col-md-3">
+                            <Info:Info runat="server" ID="Info3" PublicId="9" />
+                        </div>
+                        <div class="col-md-3">
+                            <Info:Info runat="server" ID="Info4" PublicId="28" />
+                        </div>
+                        <div class="col-md-3">
+                            <Info:Info runat="server" ID="Info5" PublicId="29" />
+                        </div>
+                        <div class="col-md-3">
+                            <Info:Info runat="server" ID="Info" PublicId="33" />
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="col-md-12 col-sm-12 col-xs-12 noPad info-footer">
+                <a href="http://webnab.ir/" target="_blank" title="طراحی سایت در اصفهان">
+                    <span style="color: #000000;">طراحی سایت در اصفهان</span>
+                </a>
+                <span>: <a href="http://sepahangostar.com/" target="_blank">سپاهان گستر</a></span>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

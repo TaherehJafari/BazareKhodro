@@ -1,0 +1,145 @@
+﻿.detail-list-concert {
+    color: #fff;
+    padding: 5px
+}
+
+.concert-cat {
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #e80b15;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding: 0 0 5px;
+    font-size: 24px
+}
+
+.concertEvent:hover {
+    text-decoration: none
+}
+
+.concertEvent .thumbnail {
+    background: #383838
+}
+
+.concertEvent {
+    padding-right: 7px;
+    padding-left: 7px
+}
+
+.title-concert-Rate {
+    margin: 5px;
+    color: #de0c16;
+    text-shadow: 0 1px 1px #272727;
+    font-size: 16px
+}
+
+.detail-concert {
+    padding-right: 4%;
+    font-size: 13px;
+    position: relative
+}
+
+.mb-10, .pdf-content1 {
+    margin-bottom: 3%
+}
+
+.icon-concert-black1, .icon-concert-black2, .icon-concert-black3, .icon-concert-black4 {
+    width: 20px;
+    height: 20px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.icon-concert-black1 {
+    background: url(../Concert/images/PDF/ticket-black-min.png) 23px 0
+}
+
+.icon-concert-black2 {
+    background: url(../Concert/images/PDF/ticket-black-min.png) 74px 0
+}
+
+.icon-concert-black3 {
+    background: url(../Concert/images/PDF/ticket-black-min.png)
+}
+
+.icon-concert-black4 {
+    background: url(../Concert/images/PDF/ticket-black-min.png) 47px 0
+}
+
+.endTime {
+    background: #cacaca;
+    font-size: 13px;
+    padding: 3px;
+    margin: 5px 0;
+    color: #d10202;
+    text-align: center;
+    display: block
+}
+
+.moreDetail:hover, .sale-off {
+    color: #fff
+}
+
+.div-off {
+    padding: 5px 0;
+    display: inline-block
+}
+
+.sale-off {
+    border-radius: 5pc;
+    background: #ef5661;
+    padding: 2px 6px 0;
+    display: inherit;
+    margin-top: 1px
+}
+
+.moreDetail, .pad-5 {
+    padding: 5px
+}
+
+.img-TicketRate {
+    max-height: 200px;
+    width: 100%
+}
+
+.moreDetail {
+    display: block;
+    width: 100%;
+    float: right;
+    background: #d91426;
+    text-align: center;
+    bottom: 6px;
+    color: #fff
+}
+
+.soldOut {
+    top: -6px;
+    left: 6px;
+    position: absolute
+}
+
+.comingSoonRate {
+    top: 0;
+    left: 0;
+    position: absolute
+}
+
+@media(max-width:768px) {
+    .title-concert-Rate {
+        font-size: 12px !important
+    }
+
+    .detail-concert {
+        padding-right: 1px;
+        font-size: 10px
+    }
+
+    .endTime {
+        font-size: 10px !important;
+        padding: 1px
+    }
+
+    .moreDetail {
+        font-size: 12px
+    }
+}

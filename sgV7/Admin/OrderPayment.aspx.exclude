@@ -1,0 +1,87 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="OrderPayment.aspx.cs" Inherits="Admin_OrderPayment" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+<link href="../Themes/Admin/Styles/Grid.css" rel="stylesheet" />
+   
+    <title></title>
+       <script type="text/javascript" >
+           function SuccessSubmit() {
+               window.top.window.RefreshPage();
+           }
+
+           function fail(Msg) {
+
+               success(Msg);
+           }
+    </script>
+  
+</head>
+<body   >
+    <form id="form1" runat="server" style="min-height:200px;direction:rtl">
+
+    <asp:ScriptManager ID="ScriptManager1" runat="server">
+</asp:ScriptManager>
+            <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional" >
+
+        <contenttemplate>
+       
+   
+ <asp:GridView ID="grdOrderPayment" runat="server" PagerStyle-CssClass="FooterGrid" AllowPaging="true"
+                        PagerSettings-Visible="false" Width="100%" HeaderStyle-CssClass="HeadGrid" AutoGenerateColumns="False"
+                        DataKeyNames="Id,PayStatus"   OnRowCommand="grdOrderPayment_RowCommand"  OnPageIndexChanging="grdOrderPayment_PageIndexChanging" >
+                        <Columns>
+              
+                            <asp:BoundField DataField="RowNumber" HeaderText="ردیف" SortExpression="RowNumber" />
+<asp:BoundField DataField="Name" HeaderText="وضعیت پرداخت" />
+<asp:BoundField DataField="Description" HeaderText="روش پرداخت" />
+
+                                     <asp:TemplateField HeaderText="قیمت" ItemStyle-HorizontalAlign="Center" >
+                          <ItemTemplate    >
+         <asp:Label ID="lblPrice" runat="server" Font-Names="Tahoma"   ViewStateMode="Enabled" EnableViewState="true"
+                                     Text='<%# Bind("Price") %>'></asp:Label> 
+                         <%#Eval("Price").ToString()!="" ? Eval("priceType"):"-" %>
+                   
+                   </ItemTemplate>
+                   </asp:TemplateField>
+                            <asp:TemplateField>
+                                <ItemTemplate>
+                                    <asp:ImageButton ID="btnEdit" CommandName="EditRow" runat="server" ImageUrl="~/Themes/Admin/Image/Grid/edit.png"
+                                        Width="15px" Height="15px" ToolTip="ویرایش" CommandArgument='<%# Eval("Id")%>' />
+                           
+                                </ItemTemplate>
+                                <ItemStyle></ItemStyle>
+                            </asp:TemplateField>
+                        </Columns>
+                        <EmptyDataTemplate>
+                            تاکنون هیچ اطلاعاتی ثبت نشده است
+                        </EmptyDataTemplate>
+                        <HeaderStyle CssClass="HeadGrid" />
+                        <PagerSettings Position="TopAndBottom" />
+                    </asp:GridView>
+            
+            <asp:HiddenField ID="hfId" runat="server" />
+            <asp:Panel ID="PnlEdit" GroupingText="ویرایش"  Visible="false"  runat="server"  >
+ 
+    <div class="DivFieldsContainerSection">
+      <div id="NameFieldSection" class="DivFieldSection">
+        <div  class="Label">وضعیت: </div>
+    
+          <asp:DropDownList ID="drpStatus" runat="server">
+
+          </asp:DropDownList>
+          
+      </div>
+      <asp:Button ID="btnSubmit" runat="server" Text="ثبت" CssClass="Submit"  onclick="btnSubmit_Click" />
+
+      </div>
+    </asp:Panel>
+  </contenttemplate>
+  </asp:UpdatePanel>
+
+    </form>
+  <%--  id="Button2" type="button" onclick="window.top.window.Test();"    value="button" />--%>
+</body>
+</html>

@@ -1,0 +1,34 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class ShoppingList : System.Web.UI.Page
+{
+    //------------------------صفحه لیست خریدهای هر شخص در سایت و وضعیت خرید شخص---------------------
+    protected void Page_Load(object sender, EventArgs e)
+   {
+        if (!IsPostBack)
+        {
+            if (Session["UserId"] != null)
+            {
+                grdProductOrder.DataSource = Portal.ProductOrder.SelectAll(null, null, new object[] { "UserId", Function.GetIntegerValue(Session["UserId"].ToString()), });
+                grdProductOrder.DataBind();
+            }
+            else {
+                lblalert.Text = "کاربر گرامی ابتدا وارد شوید.";
+            }
+           // UpdatePanel.Update();
+        }
+
+    }
+    protected void grdProductOrder_RowCommand(object sender, GridViewCommandEventArgs e)
+    {
+        if (e.CommandName == "FactorRow")
+        {
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "aa", string.Format("OpenFactor('{0}')", e.CommandArgument), true);
+        }
+    }
+}

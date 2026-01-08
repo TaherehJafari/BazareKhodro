@@ -1,0 +1,128 @@
+  @font-face
+{
+    font-family: 'yekan';
+    src: url('./fonts/web_Yekan.eot'),
+    url('./fonts/web_Yekan.TTF') format("truetype"),
+     url('./fonts/web_Yekan.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.FB-Form  , input {
+font-family:yekan;
+font-size:14px;
+text-align:right;
+direction:rtl;
+}
+h1 {
+  font-size: 27px;
+  float:right;
+  width:100%;
+}
+option {
+font-family:yekan;
+}
+.dvForm {
+direction:rtl;
+
+}
+#dvFormInfo {
+  direction: rtl;
+  text-align: right;
+
+}
+
+
+#dvFields > div , .dvFields > div {
+margin-top:5px;
+margin-bottom:5px;
+border-bottom:dashed 1px #eee;
+
+}
+textarea ,input , select  {
+   font-family:yekan;
+}
+
+
+.dvFields {
+/*text-align:right;
+direction:rtl;*/
+}
+    input[type="radio"] , input[type="checkbox"]  {
+    margin-left:5px;
+    }
+
+
+
+
+.dvFields label {
+display:unset;
+}
+
+.dvFields [class*="span"] {
+float:none;
+}
+input[type="text"], select, input[type="textarea"] {
+  width: 180px;
+  min-height: 25px;
+  border-radius: 3px;
+  -o-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -khtml-border-radius: 3px;
+  border: solid 1px #ddd;
+  padding:2px;
+}
+   
+    input[type="submit"] 
+
+    {
+    /*background-color:#eee;
+    border:solid 1px #ddd;
+    color:#333;*/
+}
+.FB-Dvcaptcha > input {
+  margin-top: 10px;
+}
+
+.divfrm {
+  background-color: #fff;
+  float: right;
+  padding: 1%;
+  width: 98%;
+}
+.FB-TxtCaptcha {
+  background-image: url("refresh.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  border: 1px solid #357ebd;
+  border-radius: 3px;
+  margin-right: 7px;
+  margin-top: 0 !important;
+  padding: 3px;
+  width: 39px !important;
+}
+
+.FB-Dvseprator {
+  float: right;
+  width: 99%;
+}
+
+.FB_lsb .FB-desc , .FB-txt  .FB-desc ,.FB_drp .FB-desc , .FB-Dvflp .FB-desc{
+ font-size:12px;
+}
+.FB-flp-download {
+  margin-left: 5px;
+}
+.txt-formbuild{
+    min-width:100px;
+    
+}
+.dvFields .w-label,.txt-formbuild1{
+    display:inline-block;
+    min-width:100px;
+}
+.full-width{
+    width:100% !important;
+}

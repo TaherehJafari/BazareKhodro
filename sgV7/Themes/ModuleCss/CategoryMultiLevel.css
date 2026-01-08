@@ -1,0 +1,35 @@
+﻿.submenu_category {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.submenu_category_title {
+    margin-bottom: 15px;
+}
+
+    .submenu_category_title a {
+        color: #333;
+    }
+
+        .submenu_category_title a:hover {
+            color: #067788;
+        }
+
+.submenu_category li a {
+    color: #777;
+    font-size: 13px;
+}
+
+    .submenu_category li a:hover {
+        color: #067788;
+    }
+
+.pd-15 {
+    padding: 15px;
+}
+
+.img-responsive-cat {
+    width: 100%;
+    height: 110px;
+}

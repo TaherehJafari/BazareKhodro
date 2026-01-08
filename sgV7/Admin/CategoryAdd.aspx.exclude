@@ -1,0 +1,118 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="CategoryAdd.aspx.cs" Inherits="Admin_Category" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<%@ Register Assembly="DevExpress.Web.ASPxHtmlEditor.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web.ASPxHtmlEditor" TagPrefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxEditors.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" namespace="DevExpress.Web.ASPxEditors" tagprefix="dx" %>
+<%@ Register assembly="DevExpress.Web.ASPxSpellChecker.v12.1, Version=12.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" namespace="DevExpress.Web.ASPxSpellChecker" tagprefix="dx" %>
+<%@ Register TagPrefix="dx" Namespace="DevExpress.Web.ASPxEditors" Assembly="DevExpress.Web.ASPxEditors.v12.1" %>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <link href="../Themes/Admintheme/Styles/Grid.css" rel="stylesheet" type="text/css" />
+    <script src="../Themes/Admintheme/Js/jquery.min.js"></script>
+    <script src="../Themes/Admintheme/Js/jquery.blockUI.js"></script>
+    <title></title>
+
+    <script type="text/javascript" >
+        $(document).ready(function () {
+            $.blockUI({ message: null });
+
+        });
+        function disable() {
+            $.unblockUI();
+        }
+
+        function SuccessSubmit() {
+            window.top.window.RefreshPage();
+        }
+
+        function fail(Msg) {
+            alert(Msg);
+        }
+    </script>
+       <script type="text/javascript" >
+           $(document).ready(function () {
+               $(window).load(function () { $.unblockUI(); });
+           });
+    </script>
+</head>
+<body   style=""  >
+    <form id="form1" runat="server">
+    <asp:ScriptManager ID="ScriptManager1" runat="server">
+</asp:ScriptManager>
+        <asp:UpdatePanel ID="UpdatePanel" runat="server" UpdateMode="Conditional"  >
+        <contenttemplate>
+    <asp:HiddenField ID="hfImagename" runat="server" />
+   <div class="DivFieldsContainerSection">
+    
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">عنوان</div>
+        <asp:TextBox runat="server" ID="txtTitle"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+        <asp:RequiredFieldValidator runat="server" ForeColor="Red"   ClientIDMode="Static" ID="vldRqTitle" Display="Dynamic" ControlToValidate="txtTitle" ErrorMessage="*"></asp:RequiredFieldValidator>
+      </div>
+            </div>
+         </div>
+       <br />
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">کلمات کلیدی</div>
+        <asp:TextBox runat="server" ID="txtKeyword"  Width="400px" style="font-family:Tahoma; border:1px solid #000000;" ToolTip="" />
+           <p>کلمات کلیدی با کاما از هم جداکنید مثال(شرکت،دانلود) </p>
+       <%-- <asp:RequiredFieldValidator runat="server" ForeColor="Red"   ClientIDMode="Static" ID="RequiredFieldValidator1" Display="Dynamic" ControlToValidate="txtTitle" ErrorMessage="*"></asp:RequiredFieldValidator>--%>
+      </div>
+            </div>
+         </div>
+         <br />          <div class="DivFieldSection" style="direction:rtl">
+                   سایز عکس 
+                         عرض: <asp:Label ID="lblSizeImageW" runat="server" Style="direction:rtl" Text="600"></asp:Label>px
+                        طول:<asp:Label ID="lblSizeImageH" runat="server" Style="direction:rtl" Text="600"></asp:Label>px باشد    
+                         <asp:HiddenField ID="lblSizeImageSmall" Value="50*50" runat="server" />
+                         </div>
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+          <div  class="Label">عکس: </div>
+          <asp:FileUpload ID="FileUpload" runat="server" />
+       <asp:Image ID="ProductImage" Visible="false"  runat="server" />
+      </div>
+            </div>
+         </div>
+         <br />
+        <div class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  class="Label">توضیحات: </div>
+              <dx:ASPxHtmlEditor ID="txtDescription"  Width="600px"  RightToLeft="True"     runat="server">
+                              <SettingsImageUpload UploadImageFolder="~/Upload/Category"  />
+                            </dx:ASPxHtmlEditor>
+      </div>
+            </div>
+         </div>
+        <br />
+       <div id="Show"  class="Clear">
+               <div class="divRight" style="width:600px"  >
+      <div class="DivFieldSection"  >
+        <div  id="txtShow" runat="server"  class="Label">نمایش </div>
+      <asp:CheckBox ID="chbShow" runat="server" />
+      </div>
+                   
+            </div>
+         </div>
+        
+      <br />
+          <div id="Div3" class="DivFieldSection">
+<asp:Button ID="btnSubmit" runat="server" Text="ثبت" CssClass="Submit"  onclick="btnSubmit_Click" />
+<asp:Button ID="btnDeleteImage" runat="server" Text="حذف عکس" CssClass="Submit" Visible="false" 
+                  onclick="btnDeleteImage_Click1" />
+          </div>
+</contenttemplate>
+          <Triggers>
+        <asp:PostBackTrigger ControlID = "btnSubmit"/>
+        <asp:PostBackTrigger ControlID = "btnDeleteImage"/>
+    </Triggers>
+       </asp:UpdatePanel>
+    </form>
+</body>
+</html>

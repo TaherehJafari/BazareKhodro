@@ -1,0 +1,472 @@
+﻿@font-face{
+    font-family:'BYekan' ;
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BYekan.woff')format('woff'),
+        url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+
+body{
+    font-family:BYekan !important;
+}
+.Chair, .chair, .chairBuy, .chairReserve, .chairSelect,
+.chairGreen, .chairPurple, .chairBrown, .chairOrange, .chairGreen1, .chairGreen2, .chairGreen3, .chairGray, .chairPink, .chairChocolate, .chairViolet, .chairAqua,.chairRedNew {
+    background: url("/Themes/Concert/images/Chair.png") no-repeat scroll 0 0;
+    background-size: 100% 100%;
+}
+
+.chairSelectBuy {
+    background: url("/Themes/Concert/images/ChairSale.png") no-repeat scroll 0 0 !important;
+    background-color:#f00b00 !important; 
+} 
+
+
+.chairSelectReserve {
+    background: url("/Themes/Concert/images/ChairSale.png") no-repeat scroll 0 0 !important;
+    background-color:#ffd400  !important; 
+}
+
+.ChairNoExist, .Chair, .chair, .chairBuy, .chairReserve, .chairSelect,
+.chairGreen, .chairPurple, .chairBrown, .chairOrange, .chairSelectReserve, .chairSelectBuy, .chairGreen1, .chairGreen2, .chairGreen3, .chairGray, .chairPink, .chairChocolate, .chairViolet, .chairAqua, .chairRedNew {
+    float: right;
+    height: 20px;
+    text-align: center;
+    width: 23px;
+    font-size: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white !important;
+    line-height: 12px;
+}.chairSelect {
+background-color: #114fba;
+color:white;
+}
+
+ .chairBuy {
+
+background-color: #f00b00 !important;
+}
+
+
+
+.chairReserve {
+
+background-color:#ffd400 !important; 
+}
+
+
+
+
+.chairGray {
+    color:#fff;
+background-color:#808080;
+}
+.chairPink {
+    background-color: deeppink;
+    color: white;
+}
+.chairChocolate {
+    background-color: chocolate;
+    color: white;
+}
+.chairViolet {
+    background-color: darkmagenta;
+    color: white;
+}
+.chairAqua {
+    background-color: #009fad;
+    color: white;
+}
+
+
+
+
+.chairGreen {
+background-color: rgb(50, 117, 58);
+color:white;
+}
+.chairGreen1 {
+background-color: rgb(45, 154, 58);
+color:white;
+}
+.chairGreen2 {
+background-color:rgb(35, 197, 53);
+color:white;
+}
+.chairGreen3 {
+background-color:rgb(23, 228, 45);
+color:white;
+}
+
+
+.chairPurple {
+background-color:rgb(147, 59, 149);
+color:white;
+}
+
+.chairBrown {
+background-color: #712f28;
+color:white;
+}
+
+
+.chairOrange {
+background-color: rgb(255, 93, 32);
+}
+
+
+.seatRowHeaderR,.seatRowHeaderL  {
+    width:10px;
+    font-size:10px;
+}
+.seatRowHeaderR{
+float:right
+
+}
+
+.seatRowHeaderL{
+display:inline-block;
+    float: right;
+}
+
+.gridHeader {
+   background-color:#A7DBCF;
+
+}
+.gridHeader1 {
+    background-color: #216386;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+.gridHeader2 {
+    background-color: #2278a5;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+.gridHeader3 {
+    background-color: #228BC2;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+.gridHeader4 {
+    background-color: #3E9DCF;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+.gridHeader5 {
+    background-color: #58B4E4;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+.gridHeader6 {
+    background-color: #58B4E4;
+    text-decoration: none;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(147, 149, 152);
+    color: white;
+}
+
+.gridRow,.gridHeader td {
+border: 1px solid #d1d1d1;
+text-align: center;
+}
+.seprate{
+    padding:6px 0;
+    font-size:13px
+}
+.hr-sp{
+        display: inline-block;
+    padding: 5px;
+    border-bottom: 1px dotted #e3e4e3;
+}
+
+.listReserv{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    padding: 10px 15px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    font-size: 13px;
+}
+.list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover {
+    z-index: 2;
+    color: #fff;
+    background-color: #337ab7;
+    border-color: #337ab7;
+}
+.list-group-width{
+    width:100%;
+    float:right;
+}
+.btn-success,.btn-danger{
+        padding: 4px;
+    font-size: 12px;
+}
+.primary-wrapper{
+    padding: 4px;
+    font-size: 13px;
+    color: #fff;
+    background-color: #cc5d1c;
+    border-color: #b74f12;
+}
+.primary-wrapper:hover{
+    color: #fff;
+}
+#block img{
+    cursor:pointer;
+}
+.modal-title {
+    margin: 0 0 15px 0;
+    color: #e21414;
+    border-bottom: 1px solid #cccccc;
+    text-shadow: 1px 1px 1px #9a9a9a;
+}
+.EventName{
+    display: block;
+    color: #1390e8;
+    font-size: 14px;
+    text-shadow: 1px 1px 1px #bbbbbb;
+    margin-top: 5px;
+}
+.modal-body {
+    padding: 10px 8px;
+}
+.modal-dialog {
+    width: 1115px !important;
+    overflow: auto;
+}
+.table{
+    width:auto;
+}
+.form-wrapper .form-control{
+    width:50%;
+}
+.chapta{
+    border: 1px solid #868686;
+    margin: 5px 0;
+    border-width: 1px !important;
+        max-width: 100%;
+}
+.showChair{
+    text-align: center;
+}
+.showChair .row{
+    display: table;
+    text-align: center;
+    margin: 0 auto;
+}
+.ListConcert{
+        margin-top: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    padding: 10px 15px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+.list-concert-img{
+    width:100%;   
+}
+.detail-list-concert{
+    
+    color: #fff;
+    text-align: center;
+    padding: 5px;
+}
+.concertEvent .thumbnail{
+    background: rgb(56, 56, 56);
+}
+.title-concert{
+    margin:3px 0;
+   color: #ffcb05;
+   text-shadow: 0px 1px 1px #272727;
+}
+.title-concert::after {
+    content: " ";
+    display: block;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg,transparent,#d9d9d9,transparent);
+    z-index: 10;
+}
+.concert-cat{
+       text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #ed4a04;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding-bottom: 5px;
+    font-size: 24px;
+}
+.soldOut{
+    position:absolute;
+    top: -6px;
+    left: 6px;
+}
+.endTime{
+    background: #bbb;
+    font-size: 13px;
+    padding: 3px;
+    margin: 5px;
+    color: #d10202;
+}
+.concertEvent:hover{
+    text-decoration:none;
+}
+.comingSoon{
+        background: #e2e2e2;
+    padding: 3px;
+    margin: 5px;
+    color: #d10102;
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 1px 1px 1px #909090;
+}
+.title-concert-Day {
+    color: #0c5244;
+    font-weight: bold;
+    margin: 10px 0;
+    font-size: 20px;
+    border-right: 3px solid #e20e0e;
+    padding: 5px;
+    background: #f0fffd;
+}
+.concertEventDay{
+    padding: 10px 0;
+    border: 2px solid #c5c5c5;
+}
+.endBelit{
+    background: #e2e2e2;
+    padding: 3px;
+    color: #d10102;
+    font-weight: bold;
+    font-size: 15px;
+    border: 1px solid #d10102;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+.dateConcert{
+    background: #1ab99b url(/Themes/Concert/images/point.png) no-repeat scroll left center;
+    padding: 4px 5px 4px 35px;
+    font-size: 12px;
+    color: #fff;
+    margin-bottom: 3px;
+    display: inline-block;
+}
+.dateConcert:hover{
+    text-decoration:none;
+    color:#fff;
+}
+.endTimeDay{
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+.comingSoonDay img{
+    margin:0 auto;
+}
+.disabled{
+    cursor: not-allowed;
+    background: #bababa url(/Themes/Concert/images/point.png) no-repeat scroll left center;
+}
+.disable-block {
+    cursor: not-allowed;
+}
+.pdf-content{
+    border:1px solid #a5a5a5;
+    border-radius: 10px;
+     padding: 15px;
+   margin-bottom: 10px;
+}
+.pdf-content1{
+     border:1px solid #a5a5a5;
+    border-radius: 10px;
+    padding: 8px;
+    margin-bottom: 10px;
+    margin-top:10px;
+}
+.mb-10{
+     margin-bottom:10px;
+ }
+.mt-10{
+    margin-top:10px;
+}
+.img-pdf{
+    margin: 0 auto;
+    max-width: 100%;
+    display: block;
+    height: 236px;
+}
+.info-factor{
+    border-bottom: 1px dashed #5d5d5d;
+    padding: 5px 15px;
+}
+.info-price{
+    background-color: #000;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    border:1px solid #a5a5a5;    
+}
+.font-13{
+    font-size:13px;
+}
+.head-decoration{
+    border:1px solid #ccc;
+    border-radius:8px !important;
+    padding:0 !important;
+}
+.title-ttt{
+    background:#337ab7;
+    text-align:center;
+    margin: 0;
+padding: 7px;
+color: #fff;
+border-radius:8px 8px 0 0;
+}
+.selectChair{
+    display:inline-block;
+    width:27%;
+}
+.selectChair2{
+    display:inline-block;
+    width:21%;
+}  
+label {
+color:#222 !important;
+
+}

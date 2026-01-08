@@ -1,0 +1,92 @@
+﻿using Portal;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Admin_ReagentCreditPayment : System.Web.UI.Page
+{
+    public bool ChecKUser()
+    {
+        if (Session["Admin"] == null)
+        {
+            Response.Redirect("Login.aspx", false);
+            return false;
+        }
+        else
+            return true;
+    }
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        ScriptManager sm = ScriptManager.GetCurrent(this.Page);
+        sm.RegisterAsyncPostBackControl(btnRefreshCredit);
+        if (!ChecKUser())
+            return;
+        if (!IsPostBack)
+        {
+            BindgridCredit(false);
+        }
+    }
+
+    protected void custPagerCredit_PageChanged(object sender, CustomPageChangeArgs e)
+    {
+        grdCreditDetail.PageSize = e.CurrentPageSize;
+        grdCreditDetail.PageIndex = e.CurrentPageNumber;
+        BindgridCredit(false);
+    }
+
+    public void BindgridCredit(bool Paging = true)
+    {
+        int totalPages = Reagent.GetCountDetail(new object[] { "ReagentId", Function.GetNullString(Request.QueryString["Id"]), "StartDate", Function.GetNullString(txtStartDateCredit.Text), "EndDate", Function.GetNullString(txtEndDateCredit.Text) });
+
+        int Start = ((grdCreditDetail.PageIndex == 0 ? 1 : grdCreditDetail.PageIndex) * grdCreditDetail.PageSize) - grdCreditDetail.PageSize;
+        int End = ((grdCreditDetail.PageIndex == 0 ? 1 : grdCreditDetail.PageIndex) * grdCreditDetail.PageSize);
+        int Pages = totalPages % grdCreditDetail.PageSize == 0 ? totalPages / grdCreditDetail.PageSize : totalPages / grdCreditDetail.PageSize + 1;
+        custPagerCredit.TotalPages = Pages;
+        grdCreditDetail.DataSource = Reagent.SelectAllDetail(Start + 1, End, new object[] { "ReagentId", Function.GetNullString(Request.QueryString["Id"]), "StartDate", Function.GetNullString(txtStartDateCredit.Text), "EndDate", Function.GetNullString(txtEndDateCredit.Text) });
+        grdCreditDetail.DataBind();
+        if (Paging)
+        {
+            Pager p = (Pager)PgCredit.FindControl("custPager"); p.BindPaging(Pages);
+        }
+
+        UpdatePanelCredit.Update();
+    }
+
+    protected void btnRefresh_Click(object sender, ImageClickEventArgs e)
+    {
+        txtStartDateCredit.Text = "";
+        txtEndDateCredit.Text = "";
+        BindgridCredit();
+    }
+    protected void grdCreditDetail_PageIndexChanging(object sender, GridViewPageEventArgs e)
+    {
+        grdCreditDetail.PageIndex = e.NewPageIndex;
+        BindgridCredit();
+    }
+
+
+    #region Opretion
+    protected void grdCreditDetail_RowCommand(object sender, GridViewCommandEventArgs e)
+    {
+        if (e.CommandName == "Active")
+        {
+            Reagent.UpdateActive(Convert.ToInt32(e.CommandArgument), true);
+            BindgridCredit();
+        }
+        else if (e.CommandName == "Deactive")
+        {
+            Reagent.UpdateActive(Convert.ToInt32(e.CommandArgument), false);
+            BindgridCredit();
+        }
+    }
+    #endregion
+
+    protected void btnSubmitCredit_Click(object sender, EventArgs e)
+    {
+        BindgridCredit();
+    }
+}

@@ -1,0 +1,104 @@
+﻿.buy-ticket, .endTime {
+    display: block;
+    text-align: center
+}
+
+.concert-cat {
+    text-shadow: 0 1px 1px rgba(0,0,0,.3);
+    font-weight: 400;
+    color: #e80b15;
+    margin: 10px 0 15px;
+    border-bottom: 1px solid;
+    padding: 0 0 5px;
+    font-size: 24px
+}
+
+.endTime, .f-13 {
+    font-size: 13px
+}
+
+.concertEvent:hover {
+    text-decoration: none
+}
+
+.concertEvent .thumbnail {
+    background: #383838
+}
+
+.concertEvent {
+    padding-right: 7px;
+    padding-left: 7px
+}
+
+.disable-block {
+    cursor: not-allowed
+}
+
+.pad-5 {
+    padding: 5px
+}
+
+.img-TicketRate {
+    max-height: 200px;
+    width: 100%
+}
+
+.soldOut {
+    top: -6px;
+    left: 6px;
+    position: absolute
+}
+
+.comingSoonRate {
+    top: 0;
+    left: 0;
+    position: absolute
+}
+
+.detail-list-concert {
+    color: #fff;
+    text-align: center;
+    padding: 5px
+}
+
+.detail-concert {
+    padding-right: 7%;
+    font-size: 13px;
+    position: relative
+}
+
+.endTime {
+    background: #cacaca;
+    padding: 3px;
+    margin: 5px 0;
+    color: #d10202
+}
+
+.buy-ticket {
+    background: #de0c16;
+    bottom: 0;
+    padding: 3px 8px;
+    font-size: 14px;
+    margin: 5px auto;
+    max-width: 85px
+}
+
+@media(max-width:768px) {
+    .f-13 {
+        font-size: 9px !important
+    }
+
+    .detail-concert {
+        padding-right: 0;
+        font-size: 10px !important
+    }
+
+    .title-cinema-Rate {
+        font-size: 12px !important
+    }
+
+    .endTime {
+        font-size: 10px !important;
+        padding: 1px
+    }
+}

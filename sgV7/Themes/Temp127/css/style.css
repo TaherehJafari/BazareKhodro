@@ -1,0 +1,349 @@
+﻿@font-face {
+    font-family: iransans;
+    src: url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.eot?#iefix) format('embedded-opentype'), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.woff) format('woff'), url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.ttf) format('truetype')
+}
+
+@font-face {
+    font-family: 'BYekan';
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('/Themes/Public/Fonts/BYekan.woff')format('woff'), url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+
+
+body {
+    height: 100%;
+    width: 100%;
+    font-family: iransans;
+    color: #000;
+    line-height: 30px;
+    font-size: 15px;
+    background-color: #e9e9e9;
+}
+
+.noPad {
+    padding: 0px;
+}
+
+.fix-h {
+    min-height: 600px;
+}
+
+a {
+    cursor: pointer;
+}
+
+#slides a {
+    cursor: default !important;
+}
+/*.slider-home #slider,.slider-home #slider img{
+    height:550px !important;
+}*/
+.slider-home .nivo-controlNav {
+    display: none;
+}
+
+.slider-home1 #slider1 img {
+    height: 300px !important;
+}
+
+.slider-home1 #slider2 img {
+    height: 300px !important;
+}
+
+.slider-home1 #slider3 img {
+    height: 300px !important;
+}
+
+.slider-home1 #slider4 img {
+    height: 300px !important;
+}
+
+.slider-home1 .theme-default .nivo-directionNav a {
+    display: none !important;
+}
+
+
+.rmm.style ul {
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.15) !important;
+}
+
+    .rmm.style ul li:hover {
+        background: none !important;
+    }
+
+        .rmm.style ul li:hover a {
+            color: #dcdcdc !important;
+        }
+
+    .rmm.style ul ul li {
+        border-top: 0px solid #6B727C !important;
+        background: #01539d;
+        color: #fff !important;
+    }
+
+    .rmm.style ul li:hover ul li a {
+        color: #fff !important;
+        font-size: 13px;
+        padding: 0 10px 0 5px !important;
+        text-align: right;
+    }
+
+        .rmm.style ul li:hover ul li a:hover {
+            color: #2cfd7c !important
+        }
+
+    .rmm.style ul ul li {
+        border-bottom: 0px solid #bdc5ca !important;
+    }
+
+        .rmm.style ul ul li a:hover {
+            background: #01539d !important;
+            color: #fff !important;
+        }
+
+.rmm-toggled-button {
+    background: #7f7f7f;
+}
+
+.rmm.style .rmm-mobile {
+    position: absolute;
+    z-index: 10;
+    top: 27px;
+    left: 0;
+}
+
+    .rmm.style .rmm-mobile li > a:not(:only-child):after {
+        margin-right: -10px !important;
+    }
+
+    .rmm.style .rmm-mobile li {
+        background: #0065fc !important;
+    }
+
+        .rmm.style .rmm-mobile li a {
+            color: #fff !important;
+        }
+
+.rmm ul {
+    background: none !important;
+}
+
+.rmm.style ul li a {
+    padding: 5px 10px !important;
+    position: relative;
+    color: #e9e9e9 !important;
+    font-weight: normal !important;
+}
+
+.zoominner img, .zoomContainer {
+    height: 300px !important;
+    width: 300px !important;
+}
+
+.zoomWindowContainer {
+    width: 100%;
+}
+
+.my_header_links {
+    padding-right: 0px;
+    margin-bottom: 0px
+}
+/*.slides-pagination{
+    display:none;
+}*/
+.nivo-caption {
+    position: static !important;
+    opacity: 1 !important;
+    text-align: center;
+}
+
+
+footer {
+    width: 100%;
+    float: right;
+    padding: 20px 0 0;
+    color: #fff;
+    font-size: 14px;
+    line-height: 26px;
+    background: #333;
+    background-size: 100% 100%;
+    min-height: 170px;
+}
+
+.info-footer {
+    background-color: #191919;
+    font-size: 14px;
+    text-align: center;
+    color: #fff;
+}
+
+    .info-footer a {
+        color: rgb(73, 145, 255);
+    }
+
+hr {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border-top: 3px solid #ccc;
+    width: 60%;
+}
+
+.pdtb-40 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+header {
+    background: #01539d;
+    -webkit-box-shadow: 0 6px 10px #bebebe;
+    -moz-box-shadow: 0 6px 10px #bebebe;
+    box-shadow: 0 6px 10px #bebebe;
+}
+
+.my_header_links ul li a {
+    font-size: 13px;
+    padding: 6px 10px !important;
+}
+
+#header_top {
+    background: #01539d;
+}
+
+    #header_top a {
+        /*color:#0e4e9b !important;*/
+        color: #fff !important;
+    }
+
+        #header_top a:hover {
+            text-decoration: none;
+        }
+
+.rmm-menu {
+    padding-top: 12px !important;
+}
+
+.rmm.style {
+    float: left;
+}
+
+.product_titlepr {
+    background: #2958a0 !important;
+    color: #fff !important;
+    padding: 0px 10px !important;
+}
+
+.product_details {
+    padding: 0px !important;
+    font-size: 14px !important;
+}
+
+.off-color {
+    font-size: 14px !important;
+}
+
+#header_top ul li a {
+    padding: 2px 3px 0 !important;
+    font-size: 12px;
+}
+
+.divRegister li a {
+    font-size: 16px !important;
+}
+
+.divRegister {
+    padding-left: 15px;
+}
+
+.panel-primary > .panel-heading {
+    background-color: #2958a0 !important;
+    border-color: #2958a0 !important;
+    padding: 2px 15px !important;
+}
+
+.pd-logo {
+    padding: 7px 15px;
+}
+
+    .pd-logo img {
+        margin: 0 auto;
+    }
+
+.DivSearch {
+    padding-top: 5px;
+}
+
+.slidesjs-pagination {
+    padding: 0;
+}
+
+marquee {
+    max-height: 200px;
+}
+
+#lookup {
+    top: 47px !important;
+}
+
+.main-news {
+    color: #626262;
+}
+
+.news-Date {
+    color: #929292;
+    font-size: 14px;
+}
+
+.news-Summary {
+    font-size: 14px;
+}
+
+.main-img-news {
+    width: 120px;
+    height: 90px;
+}
+
+.blk-reg {
+    display: none;
+}
+
+.pdb-7 {
+    padding-bottom: 7px;
+}
+
+.fullPage {
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+    background: none !important;
+    padding: 0px !important;
+    border: 0px solid #e2e2e2 !important;
+}
+
+.titr-pg {
+    background: none !important;
+    border-bottom: 2px solid #c8c8c8;
+    width: 60%;
+    margin: 0 20% 15px !important;
+}
+
+
+
+
+
+@media(max-width:786px) {
+    .divRegister {
+        padding: 0;
+    }
+
+    .pd-logo {
+        padding: 5px;
+    }
+}
+
+@media(max-width:425px) {
+    .zoominner img, .zoomContainer {
+        height: 230px !important;
+    }
+
+    .slider-home #slider, .slider-home #slider img {
+        height: 230px !important;
+    }
+}

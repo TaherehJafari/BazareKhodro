@@ -1,0 +1,60 @@
+﻿using Portal;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Get_followCode : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+            Pg.Visible = false;
+        }
+    }
+
+    protected void custPager_PageChanged(object sender, CustomPageChangeArgs e)
+    {
+        grdProductOrder.PageSize = e.CurrentPageSize;
+        grdProductOrder.PageIndex = e.CurrentPageNumber;
+        Bindgrid(false);
+    }
+
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+
+        Bindgrid();
+      
+    }
+    protected void grdProductOrder_PageIndexChanging(object sender, GridViewPageEventArgs e)
+    {
+        grdProductOrder.PageIndex = e.NewPageIndex;
+        Bindgrid();
+    }
+
+    public void Bindgrid(bool Paging = true)
+    {
+        int totalPages = Portal.ProductOrder.GetCount(new object[] { "TrackingCode",txtCode.Text});
+     
+            Pg.Visible = true;
+            int Start = ((grdProductOrder.PageIndex == 0 ? 1 : grdProductOrder.PageIndex) * grdProductOrder.PageSize) - grdProductOrder.PageSize;
+            int End = ((grdProductOrder.PageIndex == 0 ? 1 : grdProductOrder.PageIndex) * grdProductOrder.PageSize);
+            int Pages = totalPages % grdProductOrder.PageSize == 0 ? totalPages / grdProductOrder.PageSize : totalPages / grdProductOrder.PageSize + 1;
+            custPager.TotalPages = Pages;
+            grdProductOrder.DataSource = Portal.ProductOrder.SelectAll(Start + 1, End, new object[] { "TrackingCode", txtCode.Text });
+            grdProductOrder.DataBind();
+             if (totalPages > 0)
+        {  if (Paging)
+            {
+
+                Pager p = (Pager)Pg.FindControl("custPager"); p.BindPaging(Pages);
+            }
+        }
+
+        UpdatePanel.Update();
+    }
+}

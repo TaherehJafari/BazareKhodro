@@ -1,0 +1,142 @@
+﻿.NewAdvertise-pg {
+    min-height: 500px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    padding: 10px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+.title-NewAdvertise {
+    background: url(/Themes/Public/img/تیتر5.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 40px;
+    text-align: center;
+    margin: 0 0 10px 0;
+    padding-top: 6px;
+    color: #3e3e3e;
+    text-shadow: 3px 3px 2px silver;
+}
+nav.powerlistmenu {
+    position: relative;
+   
+    height: 400px; /* height of menu */
+    overflow: hidden;
+    border: 1px solid gray;
+    border-right: 4px solid gray;
+}
+
+nav.powerlistmenu div.loadingscreen { /* DIV that temporarily covers menu while Ajax content being fetched */
+    position: absolute;
+    z-index: 1001;
+    width: 100%;
+    height: 100%;
+    background: black;
+    color: white;
+    font-weight: bold;
+    opacity: 0.7;
+    text-align: center;
+    vertical-align: middle;
+}
+
+nav.powerlistmenu div.loadingscreen > * { /* center any text/ image inside this DIV */
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+nav.powerlistmenu div.drawer { /* DIV that surrounds each UL after being flattened */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* set y overflow to scroll if needed */
+    left: 0;
+    top: 0;
+    background: white;
+    font-weight: bold;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+nav.powerlistmenu div.drawer.submenu { /* Targets all but top level UL menu */
+}
+
+nav.powerlistmenu div.drawer div.breadcrumb { /* Breadcrumb DIV that gets added to top of each sub level UL menu */
+    position: relative;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    background: #e6edef;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+nav.powerlistmenu div.drawer div.breadcrumb span.left { /* SPAN inside breadcrumb containing "left" arrow markup */
+    margin-right: 5px;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: darkred;
+}
+
+nav div.drawer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav.powerlistmenu div.drawer ul li {
+}
+
+nav.powerlistmenu div.drawer ul li a {
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    color: black;
+    border-bottom: 1px solid #eee;
+}
+
+nav.powerlistmenu div.drawer ul li a:hover {
+    background: #f0f5f1;
+}
+
+nav.powerlistmenu div.drawer ul li a span.right { /* SPAN inside LI headers containing "right" arrow markup */
+    position: absolute;
+    left: 8px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+.div-main-adv {
+    background: #fff;
+    border: 2px solid #cacaca;
+}
+.alert-pay {
+    padding: 6px 10px;
+    position: relative;
+    bottom: -20px;
+}
+
+.div-inline [class*="col-"] {
+    float: none;
+    display: inline-block;
+    vertical-align: top;
+}
+input[type=radio] {
+    margin: 4px 0 0 5px;
+}
+.checkbox {
+    margin-top: 30px;
+}
+.rdbPrice tr {
+    display: inline-block;
+    padding-left: 15px;
+    padding-top: 4px;
+}
+.rdbPrice tr td label{
+    font-weight:normal;
+}

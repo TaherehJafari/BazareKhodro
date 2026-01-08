@@ -1,0 +1,20 @@
+﻿.rating-star-black .star.outline {
+    background: url("/Module/imageModule/blank_star.png") no-repeat scroll 0 0 rgba(0,0,0,0);
+}
+
+.rating-star-black .star.filled {
+    background: url("/Module/imageModule/shining_star.png") no-repeat scroll 0 0 rgba(0,0,0,0);
+}
+
+.rating-star-black .star {
+    color: rgba(0,0,0,0);
+    display: inline-block;
+    /*height: 24px;*/
+    overflow: hidden;
+    width: 16px;
+}
+
+a {
+    color: #005782;
+    text-decoration: none;
+}

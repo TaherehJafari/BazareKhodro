@@ -1,0 +1,240 @@
+﻿.col-xs-12,
+.col-xs-11,
+.col-xs-10,
+.col-xs-9,
+.col-xs-8,
+.col-xs-7,
+.col-xs-6,
+.col-xs-5,
+.col-xs-4,
+.col-xs-3,
+.col-xs-2,
+.col-xs-1,
+.container {
+    padding-left: 15px;
+    padding-right: 15px
+}
+
+.col-xs-12,
+.col-xs-11,
+.col-xs-10,
+.col-xs-9,
+.col-xs-8,
+.col-xs-7,
+.col-xs-6,
+.col-xs-5,
+.col-xs-4,
+.col-xs-3,
+.col-xs-2,
+.col-xs-1{
+    position: relative;
+    min-height: 1px
+}
+
+body,
+div,
+h4,
+p {
+    display: block
+}
+
+@font-face {
+    font-family: BYekan;
+    src: url(/Themes/Public/Fonts/BYekan.eot?#) format('eot'), url(/Themes/Public/Fonts/BYekan.woff) format('woff'), url(/Themes/Public/Fonts/BYekan.ttf) format('truetype')
+}
+
+body {
+    direction: rtl;
+    height: 100%;
+    width: 100%;
+    font-family: BYekan;
+    font-size: 14px;
+    margin: 0;
+
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+.col-xs-12 {
+    width: 100%;
+    float: right
+}
+.col-xs-10 {
+    width: 83.33333333%;
+    float: right
+}
+.col-xs-3 {
+    width: 25%;
+    float: right
+}
+.col-xs-9 {
+    width: 75%;
+    float: right
+}
+.pdf-content {
+    border: 1px solid #a5a5a5;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #fff
+}
+
+.col-xs-7 {
+    width: 58.33333333%;
+    float: right
+}
+
+.col-xs-5 {
+    width: 41.66666667%;
+    float: right
+}
+
+h4 {
+    font-size: 18px;
+    margin-bottom: 10px!important;
+    font-family: inherit;
+    font-weight: 500;
+    line-height: 1.1;
+    color: inherit;
+    -webkit-margin-before: 1.33em;
+    -webkit-margin-after: 1.33em;
+    -webkit-margin-start: 0;
+    -webkit-margin-end: 0
+}
+
+.mb-10 {
+    margin-bottom: 10px
+}
+
+img {
+    vertical-align: middle
+}
+
+.img-print img {
+    margin: 0;
+    display: block;
+    max-width: 100%
+}
+
+.col-xs-4 {
+    width: 33.33333333%;
+    float: right
+}
+.col-xs-2 {
+    width: 16.66666667%;
+    float: right
+}
+strong {
+    font-weight: 700
+}
+
+.text-center {
+    text-align: center
+}
+
+.text-left {
+    text-align: left
+}
+
+
+.pull-left {
+    float: left!important
+}
+
+.info-factor {
+    padding: 15px 0px
+}
+
+.info-price {
+    background-color: #464646;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #a5a5a5;
+    font-size:16px;
+}
+
+.col-xs-6 {
+    width: 50%;
+    float: right;
+    padding-left: 15px;
+    padding-right: 15px
+}
+
+p {
+    margin: 0 0 10px;
+    -webkit-margin-before: 1em;
+    -webkit-margin-after: 1em;
+    -webkit-margin-start: 0;
+    -webkit-margin-end: 0
+}
+.pdf-content2 {
+    border: 1px solid #a5a5a5;
+    border-radius: 10px;
+    padding:5px 8px;
+    margin-bottom: 10px;
+    background: #fff
+}
+.noPad{
+    padding:0;
+}
+.logoBelit{
+        max-width: 90px;
+    max-height: 50px;
+    margin-left: 3px;
+}
+.pdr-0{
+    padding-right:0;
+}
+.center-block {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.img-responsive-QRcode{
+    max-width:175px;
+    height:auto;
+    display:block;
+    float: left;
+}
+@media (min-width:768px) {
+    .container {
+        width: 750px
+    }
+}
+
+@media (min-width:992px) {
+    .container {
+        width: 970px
+    }
+}
+
+@media (min-width:1200px) {
+    .container {
+        width: 1170px
+    }
+}
+
+    .table-responsive > .table-bordered {
+		border: 1px solid #ddd !important;
+	}
+
+
+    .printBreak {
+        clear:both ;
+       page-break-after: always;
+    }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+/*.page-break	{ page-break-before: always }*/
+@media print {
+    .printBreak {
+    }
+}

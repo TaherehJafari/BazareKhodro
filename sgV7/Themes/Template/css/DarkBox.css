@@ -1,0 +1,33 @@
+﻿.dark-block {
+    text-align: center;
+    background: #333;
+    padding: 15px;
+    color: #fff;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    border-radius: 8px;
+    min-height: 200px;
+    margin: 20px 0;
+}
+
+    .dark-block hr {
+        margin-top: 15px;
+        margin-bottom: 15px;
+        border-top: 1px solid #828282;
+        width: 60%;
+    }
+
+.dark-img {
+    width: 40px;
+    height: 35px;
+}
+ .nav-tabs > li.active > a {
+    color: #ffffff !important;
+    background-color: #333333 !important;
+    border: 1px solid #ddd !important;
+    border-bottom-color: transparent !important;
+}
+
+.nav-tabs > li > a {
+    color: #000 !important;
+}

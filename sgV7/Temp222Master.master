@@ -1,0 +1,506 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp222Master.master.cs" Inherits="Temp222Master" %>
+
+<%@ Register Src="~/Module/MenuMultipurpose.ascx" TagPrefix="MenuMultipurpose" TagName="MenuMultipurpose" %>
+<%@ Register Src="~/Module/HorizontalMenu.ascx" TagPrefix="HorizontalMenu" TagName="HorizontalMenu" %>
+<%@ Register Src="~/Module/Image.ascx" TagPrefix="Image" TagName="Image" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" class="rtl fa" dir="rtl" lang="fa-IR">
+
+<head runat="server">
+    <title>برگه نخست - .:مدیریت آموزش و پرورش ناحیه یک یزد:.</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;" name="viewport" />
+    <meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+    <link href="/yazdedu-rsp-theme/Themes/Temp222/images/favicon.ico" rel="Shortcut Icon" />
+    <%--<link href="Themes/Temp222/css/main.css" rel="stylesheet" type="text/css" />--%>
+    <%--<link href='<%# ResolveUrl("~/Themes/Temp222/css/main.css")%>'  rel="stylesheet" type="text/css"/>--%>
+    <link class="lfr-css-file" href="Themes/Temp222/css/main.css" rel="stylesheet" type="text/css" />
+    <link class="lfr-css-file" href="Themes/Temp222/css/yazdedu-rsp.css" rel="stylesheet" type="text/css" />
+    <link href="Themes/Temp222/css/main_1.css" rel="stylesheet" type="text/css" />
+    <link href="Themes/Temp222/css/main_2.css" rel="stylesheet" type="text/css" />
+    <link href="Themes/Temp222/css/main_4.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="Themes/Temp222/js/jquery-3.6.0.min.js"></script>
+    <%-- <script src='<%# ResolveUrl("~/Themes/Temp222/js/jquery-3.6.0.min.js")%>' type="text/javascript"></script>--%>
+    <script type="text/javascript">
+        var Liferay = { Browser: { acceptsGzip: function () { return true }, getMajorVersion: function () { return 0 }, getRevision: function () { return "" }, getVersion: function () { return "" }, isAir: function () { return false }, isChrome: function () { return false }, isFirefox: function () { return false }, isGecko: function () { return false }, isIe: function () { return false }, isIphone: function () { return false }, isLinux: function () { return false }, isMac: function () { return false }, isMobile: function () { return false }, isMozilla: function () { return false }, isOpera: function () { return false }, isRtf: function () { return false }, isSafari: function () { return false }, isSun: function () { return false }, isWap: function () { return false }, isWapXhtml: function () { return false }, isWebKit: function () { return false }, isWindows: function () { return false }, isWml: function () { return false } }, Data: { isCustomizationView: function () { return false }, notices: [null] }, ThemeDisplay: { getCompanyId: function () { return "10155" }, getCompanyGroupId: function () { return "10193" }, getUserId: function () { return "10159" }, getDoAsUserIdEncoded: function () { return "" }, getPlid: function () { return "130092995" }, getLayoutId: function () { return "62" }, getLayoutURL: function () { return "https://n1yazdedu.ir/yazd" }, isPrivateLayout: function () { return "false" }, getParentLayoutId: function () { return "0" }, getScopeGroupId: function () { return "110283" }, getScopeGroupIdOrLiveGroupId: function () { return "110283" }, getParentGroupId: function () { return "110283" }, isImpersonated: function () { return false }, isSignedIn: function () { return false }, getDefaultLanguageId: function () { return "fa_IR" }, getLanguageId: function () { return "fa_IR" }, isAddSessionIdToURL: function () { return false }, isFreeformLayout: function () { return false }, isStateExclusive: function () { return false }, isStateMaximized: function () { return false }, isStatePopUp: function () { return false }, getPathContext: function () { return "" }, getPathImage: function () { return "/image" }, getPathJavaScript: function () { return "/html/js" }, getPathMain: function () { return "/c" }, getPathThemeImages: function () { return "/yazdedu-rsp-theme/images" }, getPathThemeRoot: function () { return "/yazdedu-rsp-theme/" }, getURLHome: function () { return "https://n1yazdedu.ir/web/yazdedu" }, getSessionId: function () { return "BB04DBC5ED3E8BCB8B17A9CA9EF02301" }, getPortletSetupShowBordersDefault: function () { return true } }, PropsValues: { NTLM_AUTH_ENABLED: false } }; var themeDisplay = Liferay.ThemeDisplay; Liferay.AUI = { getBaseURL: function () { return "https://n1yazdedu.ir/html/js/aui/" }, getCombine: function () { return true }, getComboPath: function () { return "/combo/?browserId=other&minifierType=&languageId=fa_IR&b=6100&t=1673091662000&p=/html/js&" }, getFilter: function () { return { replaceStr: function (c, b, a) { return b + "m=" + (c.split("/html/js")[1] || "") }, searchExp: "(\\?|&)/([^&]+)" } }, getJavaScriptRootPath: function () { return "/html/js" }, getLangPath: function () { return "aui_lang.jsp?browserId=other&themeId=yazdedursp_WAR_yazdedursptheme&colorSchemeId=01&minifierType=js&languageId=fa_IR&b=6100&t=1673091662000" }, getRootPath: function () { return "/html/js/aui/" } }; window.YUI_config = { base: Liferay.AUI.getBaseURL(), comboBase: Liferay.AUI.getComboPath(), fetchCSS: true, filter: Liferay.AUI.getFilter(), root: Liferay.AUI.getRootPath(), useBrowserConsole: false }; Liferay.currentURL = "\x2fyazd"; Liferay.currentURLEncoded = "%2Fyazd";
+
+    </script>
+    <%--  <script src="barebone.jsp" type="text/javascript"></script>--%>
+    <script type="text/javascript">
+        Liferay.Portlet.list = ["1_WAR_chatportlet", "118_INSTANCE_0uwLDewA8G9a", "101_INSTANCE_9QB3i3UrCkCF", "101_INSTANCE_gT89wuADKGPx", "101_INSTANCE_4qFbjHVLF3a2", "101_INSTANCE_RbQkLfy3BEHS", "56_INSTANCE_p967OVAIapgW", "101_INSTANCE_2KDUiGkixKRU", "56_INSTANCE_l6bbQGNKGop5", "56_INSTANCE_px5cvTt2kFKU", "101_INSTANCE_vz5sA8NoN5ju", "56_INSTANCE_FSnQvKeQV0sS", "101_INSTANCE_4MRPgRx8wCPy"];
+
+    </script>
+
+    <script src='<%# ResolveUrl("~/Themes/Temp222/js/jquery-migrate-git.min.js")%>' type="text/javascript"></script>
+
+
+    <link class="lfr-css-file" href="Themes/Temp222/css/main_3.css" rel="stylesheet" type="text/css" />
+    <link class="lfr-css-file" href="Themes/Temp222/css/style.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        .banner {
+            background: none !important;
+            height: 185px
+        }
+
+        .over-footer-item {
+            display: none !important
+        }
+
+        #content .portlet,
+        #content .portlet-borderless {
+            border-radius: 22px !important
+        }
+
+        #content .portlet-asset-publisher {
+            background: transparent !important;
+            border-radius: 25px !important
+        }
+
+        placement-of-content {
+            background: transparent !important
+        }
+
+        .placement-of-content {
+            background: #ffffff3d !important;
+            padding: 0 25px !important;
+            -webkit-border-radius: 4px !important;
+            -moz-border-radius: 4px !important;
+            border-radius: 22px !important
+        }
+
+        header.banner #logo {
+            position: absolute !important;
+            top: 10px !important;
+            margin-top: 10px !important;
+            max-width: none !important;
+            max-height: none !important;
+            pointer-events: none !important
+        }
+
+        body {
+            background: #0f2027 !important;
+            background: -webkit-linear-gradient(to bottom, #2c5364, #203a43, #0f2027) !important;
+            background: linear-gradient(to bottom, #2c5364, #203a43, #0f2027) !important
+        }
+
+        .portlet-topper {
+            background: #4a4e59 !important
+        }
+
+        #content .portlet,
+        #content .portlet-borderless {
+            border: 0;
+            margin: 0 0 10px;
+            padding: 0;
+            -webkit-border-radius: 5px;
+            -moz-border-radius: 5px;
+            border-radius: 5px;
+            overflow: hidden;
+            -webkit-box-shadow: 0 0 0 0 #e8e8e8;
+            -moz-box-shadow: 0 0 0 0 #e8e8e8;
+            box-shadow: 0 0 0 0 #e8e8e8;
+            -webkit-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.5);
+            -moz-box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.5);
+            box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.5)
+        }
+
+        .custom-logo {
+            pointer-events: none !important
+        }
+    </style>
+    <style type="text/css">
+        #_101_INSTANCE_gT89wuADKGPx_rad3 .jcarousel span {
+            background-color: rgba(75, 47, 14, 0.3) !important;
+            height: 100px
+        }
+
+        #_101_INSTANCE_gT89wuADKGPx_rad3 .jcarousel img {
+            height: 187px !important
+        }
+
+        .image-item-sliding {
+            height: 187px !important
+        }
+
+        #p_p_id_56_INSTANCE_p967OVAIapgW_ .portlet {
+            border-width: 0;
+        }
+
+        .search-results {
+            display: none
+        }
+
+        .delta-selector {
+            display: none
+        }
+
+        #p_p_id_56_INSTANCE_l6bbQGNKGop5_ .portlet {
+            padding: 0
+        }
+
+            #p_p_id_56_INSTANCE_l6bbQGNKGop5_ .portlet .portlet-content {
+                padding: 0 !important
+            }
+    </style>
+
+    <script src='<%# ResolveUrl("~/Themes/Temp222/js/make-layouts-responsive.js")%>' type="text/javascript"></script>
+    <link rel="stylesheet" href="Themes/Temp222/css/fonts.css" />
+    <link rel="stylesheet" href="Themes/Temp222/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="Themes/Temp222/css/bootstrap-rtl.css" />
+    <link rel="stylesheet" href="Themes/Temp222/css/yazdedu-rsp.css" />
+    <script src='<%# ResolveUrl("~/Themes/Temp222/js/respond.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp222/js/script.js")%>' type="text/javascript"></script>
+
+    <style rel="stylesheet" type="text/css">
+        #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block {
+            padding: 10px 0 0 0;
+            width: 100%;
+            text-align: center;
+        }
+
+            #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block .internet-services-links {
+                display: inline-block;
+                margin: auto;
+                overflow: hidden;
+                width: 22%;
+                -webkit-border-radius: 5px;
+                -moz-border-radius: 5px;
+                border-radius: 5px;
+            }
+
+                #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block .internet-services-links:hover {
+                    background: #F3F3F3;
+                    background: rgba(0, 0, 0, 0.05);
+                }
+
+                #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block .internet-services-links .internet-services-links-link {
+                    text-decoration: none;
+                    display: block;
+                }
+
+                    #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block .internet-services-links .internet-services-links-link img {
+                        max-width: 100%;
+                        height: 35px;
+                        padding: 10px 0 0 0;
+                    }
+
+                    #_56_INSTANCE_xcC7p4xAp08v_ .internet-services-block .internet-services-links .internet-services-links-link .subtext-under-linked-image {
+                        display: block;
+                        font: 12px Byekan;
+                        line-height: 25px;
+                        color: #0e2f4b;
+                    }
+
+        #_56_INSTANCE_xcC7p4xAp08v_ .list-unstyled {
+            margin: 0 -10px;
+        }
+
+        #_56_INSTANCE_xcC7p4xAp08v_ li.title-list:hover {
+            background: #F3F3F3;
+            background: rgba(0, 0, 0, 0.05);
+            border-color: #ec5300;
+            border-color: rgba(255, 89, 0, 0.8);
+        }
+
+        #_56_INSTANCE_xcC7p4xAp08v_ li.title-list {
+            height: auto;
+            margin: 0;
+            padding: 0 10px;
+            clear: both;
+            list-style: none;
+            border-right: 3px solid #F3F3F3;
+            border-right: 3px solid rgba(0, 0, 0, 0);
+        }
+
+            #_56_INSTANCE_xcC7p4xAp08v_ li.title-list a {
+                font: 12px Mirza;
+                line-height: 30px;
+                color: rgba(0, 0, 0, 0.7);
+            }
+    </style>
+
+    <script>
+
+
+        $(document).ready(function () {
+            function date() {
+                $.ajax({
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    url: "/WebService/date.asmx/datetimeWithName",
+                    data: "{}",
+                    dataType: "json",
+                    success: function (data) {
+
+                        var myArr = JSON.parse(data.d);
+                        $(".thisDate").text(myArr[0].date);
+
+
+                    },
+                    error: function (result) {
+                        //  alert("Error");
+                    }
+                });
+            }
+            date();
+
+        });
+    </script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body class="yui3-skin-sam controls-visible signed-out public-page organization-site">
+    <span style="display: none"></span>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+
+        <header class="banner">
+            <div class="icons-on-head collapse navbar-collapse">
+                <a class="icon" href="#"
+                    rel="nofollow" title="ورود"><span class="fa fa-user"></span></a><a class="icon" href="/sitemap"
+                        id="site-map-icon" rel="nofollow" title="نقشه سایت"><span class="fa fa-sitemap"></span></a>
+                <div class="date-c">
+                    <asp:Label runat="server" ID="lblDate" CssClass="thisDate"></asp:Label>
+                </div>
+            </div>
+            <div class="container">
+                <div class="logo custom-logo">
+                    <div id="logo">
+                        <Image:Image runat="server" ID="Image2" PublicId="5" />
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="SettingBut">
+            <button title="بزرگنمايي"
+                onclick="$(body).removeClass('zoomreset zoomout').addClass('zoomin');">
+                <i
+                    class="fa fa-search-plus"></i>
+            </button>
+            <br>
+            <button title="نمايش عادي"
+                onclick="$(body).removeClass('zoomin zoomout').addClass('zoomreset');">
+                <i class="fa fa-search"></i>
+            </button>
+            <br />
+            <button title="كوچكنمايي" onclick="$(body).removeClass('zoomreset zoomin').addClass('zoomout');">
+                <i
+                    class="fa fa-search-minus"></i>
+            </button>
+            <br>
+            <br>
+            <button title="قلم بزرگ" id="btn-increase"
+                class="font-plus">
+                A</button>
+            <br>
+            <button title="قلم عادی" id="btn-orig">A</button>
+            <br>
+            <button
+                title="قلم کوچک" id="btn-decrease" class="font-minus">
+                A</button>
+        </div>
+        <div class="container">
+            <div class="custom-position-of-navigation-menu row">
+                <nav class="navbar navbar-inverse" role="navigation">
+                    <div class="navbar-header">
+                        <button type="button" class="icons-on-head navbar-toggle"
+                            data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                            <span
+                                class="fa fa-bars"></span>
+                        </button>
+                        <div class="icons-on-head navbar-toggle">
+                            <a class="icon" href="/c/portal/login?p_l_id=130092995"
+                                rel="nofollow" title="ورود"><span class="fa fa-user"></span></a>
+                        </div>
+                    </div>
+                    <div class="collapse navbar-collapse" id="pages-menu-on-wide-screen">
+                        <HorizontalMenu:HorizontalMenu runat="server" ID="HorizontalMenu" PublicId="2" /> <%--menu type abshari--%>
+
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="container placement-of-content">
+            <div id="content">
+                <div class="row">
+                    <div id="p_p_id_103_" class="portlet-boundary portlet-boundary_103_ portlet-static portlet-static-end ">
+                        <span id="p_103"></span>
+                        <div class="portlet-body"></div>
+                    </div>
+
+                    <div class="columns-1-2-1" id="main-content" role="main">
+                        <asp:Panel ID="PanelChild" runat="server">
+                            <div class="portlet-layout">
+                                <div class="portlet-column portlet-column-only" id="one-column-1">
+                                    <div class="portlet-dropzone portlet-column-content portlet-column-content-only" id="layout-column_one-column-1">
+                                        <div id="p_p_id_118_INSTANCE_9BHbPZpITzLI_" class="portlet-boundary portlet-boundary_118_ portlet-static portlet-static-end portlet-nested-portlets">
+                                            <span id="p_118_INSTANCE_9BHbPZpITzLI"></span>
+                                            <div class="portlet-body">
+                                                <div class="portlet" id="portlet_118_INSTANCE_9BHbPZpITzLI" xmlns="http://www.w3.org/1999/html">
+                                                    <header class="portlet-topper">
+                                                        <h1 class="portlet-title">
+                                                           
+                                                            <span class="portlet-title-text"></span>
+                                                        </h1>
+                           
+                                                    </header>
+                                                    <div  class="portlet-content">
+                                                        <div class="portlet-content-container" style="">
+                                                            <div class="portlet-body">
+                                                                 <asp:Panel ID="PanelFooter" runat="server">
+                                                                <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                                                                </asp:ContentPlaceHolder>
+                                                                </asp:Panel>
+                                                                  
+                                                     <%-- <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                                                         
+                                                    </asp:ContentPlaceHolder>--%>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                              </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </asp:Panel>
+
+                        <asp:Panel ID="PanelMain" runat="server">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </asp:Panel>
+
+
+
+                    </div>
+                    <div id="p_p_id_1_WAR_chatportlet_"
+                        class="portlet-boundary portlet-boundary_1_WAR_chatportlet_ portlet-static portlet-static-end chat-portlet ">
+                        <span id="p_1_WAR_chatportlet"></span>
+                        <div class="portlet-body"></div>
+                    </div>
+                    <div id="p_p_id_loginnavigator_WAR_definitionportlet_"
+                        class="portlet-boundary portlet-boundary_loginnavigator_WAR_definitionportlet_ portlet-static portlet-static-end login-navigator-portlet ">
+                        <span id="p_loginnavigator_WAR_definitionportlet"></span>
+                        <div class="portlet-body">
+                            <script>$(".redirect-chooser .toggler").on("click", function (a) { a.preventDefault(); $(this).closest(".redirect-chooser").toggleClass("opened") });</script>
+                        </div>
+                    </div>
+                    <!-- CN : portal.yazdedu.ir -->
+                    <!-- UT : 00H -->
+                    <!-- GT : 2023-01-09 11:58:10 -->
+                    <%--<form action="#" id="hrefFm" method="post" name="hrefFm"><span></span></form>--%>
+                </div>
+            </div>
+
+            <footer id="footer" class="footer modal-footer">
+                <div class="row">
+                    <div class="right-block-of-footer col-lg-9 col-md-9 col-sm-8 col-xs-12">
+                        <Info:Info runat="server" ID="Info2" PublicId="2" />
+                    </div>
+            </footer>
+        </div>
+        <hr class="bottom-orange-line" />
+        <div id="bs-example-navbar-collapse-1" class="collapse fade">
+            <div class="responsive-menu-over-page">
+                <div class="btn-group-vertical">
+
+                    <HorizontalMenu:HorizontalMenu runat="server" ID="HorizontalMenu1" PublicId="2" />
+                </div>
+                <button type="button" class="navbar-toggle" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-1">
+                    <span class="fa fa-times"></span>
+                </button>
+            </div>
+        </div>
+
+
+
+
+        <link href="Themes/Temp222/css/main.css" rel="stylesheet" type="text/css" />
+        <script src="/definition-portlet/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=fa_IR&amp;b=6100&amp;t=1673091648000" type="text/javascript"></script>
+        <script type="text/javascript">Liferay.Util.addInputFocus();</script>
+        <script type="text/javascript">Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_103_", portletId: "103", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d103\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d0\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 3, isStatic: "end", namespacedId: "p_p_id_56_INSTANCE_FSnQvKeQV0sS_", portletId: "56_INSTANCE_FSnQvKeQV0sS", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d56_INSTANCE_FSnQvKeQV0sS\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d3\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_56_INSTANCE_l6bbQGNKGop5_", portletId: "56_INSTANCE_l6bbQGNKGop5", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d56_INSTANCE_l6bbQGNKGop5\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 1, isStatic: "end", namespacedId: "p_p_id_56_INSTANCE_p967OVAIapgW_", portletId: "56_INSTANCE_p967OVAIapgW", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d56_INSTANCE_p967OVAIapgW\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-1\x26p_p_col_pos\x3d1\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 1, isStatic: "end", namespacedId: "p_p_id_56_INSTANCE_px5cvTt2kFKU_", portletId: "56_INSTANCE_px5cvTt2kFKU", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d56_INSTANCE_px5cvTt2kFKU\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d1\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.provide(window, "_101_INSTANCE_2KDUiGkixKRU_curupdateCur", function (c) { var a = AUI(); var d = a.one(c).val(); if (true) { var b = "https://n1yazdedu.ir/yazd?p_p_id=101_INSTANCE_2KDUiGkixKRU&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=_118_INSTANCE_0uwLDewA8G9a__column-1&p_p_col_pos=2&p_p_col_count=3&_101_INSTANCE_2KDUiGkixKRU_delta=11&_101_INSTANCE_2KDUiGkixKRU_keywords=&_101_INSTANCE_2KDUiGkixKRU_advancedSearch=false&_101_INSTANCE_2KDUiGkixKRU_andOperator=true&p_r_p_564233524_resetCur=false&_101_INSTANCE_2KDUiGkixKRU_cur=" + d + ""; location.href = b } else { document._101_INSTANCE_2KDUiGkixKRU_fm.cur.value = d } }, ["aui-base"]); Liferay.provide(window, "_101_INSTANCE_2KDUiGkixKRU_deltaupdateDelta", function (c) { var a = AUI(); var d = a.one(c).val(); if (true) { var b = "https://n1yazdedu.ir/yazd?p_p_id=101_INSTANCE_2KDUiGkixKRU&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=_118_INSTANCE_0uwLDewA8G9a__column-1&p_p_col_pos=2&p_p_col_count=3&_101_INSTANCE_2KDUiGkixKRU_keywords=&_101_INSTANCE_2KDUiGkixKRU_advancedSearch=false&_101_INSTANCE_2KDUiGkixKRU_andOperator=true&p_r_p_564233524_resetCur=false&_101_INSTANCE_2KDUiGkixKRU_delta=" + d + ""; location.href = b } else { document._101_INSTANCE_2KDUiGkixKRU_fm.delta.value = d } }, ["aui-base"]); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 2, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_2KDUiGkixKRU_", portletId: "101_INSTANCE_2KDUiGkixKRU", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_2KDUiGkixKRU\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-1\x26p_p_col_pos\x3d2\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 4, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_4MRPgRx8wCPy_", portletId: "101_INSTANCE_4MRPgRx8wCPy", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_4MRPgRx8wCPy\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d4\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_RbQkLfy3BEHS_", portletId: "101_INSTANCE_RbQkLfy3BEHS", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_RbQkLfy3BEHS\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-1\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d3\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 2, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_vz5sA8NoN5ju_", portletId: "101_INSTANCE_vz5sA8NoN5ju", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_vz5sA8NoN5ju\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d2\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_118_INSTANCE_0uwLDewA8G9a_", portletId: "118_INSTANCE_0uwLDewA8G9a", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_vz5sA8NoN5ju\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d_118_INSTANCE_0uwLDewA8G9a__column-2\x26p_p_col_pos\x3d2\x26p_p_col_count\x3d5\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_4qFbjHVLF3a2_", portletId: "101_INSTANCE_4qFbjHVLF3a2", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_4qFbjHVLF3a2\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-4\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_9QB3i3UrCkCF_", portletId: "101_INSTANCE_9QB3i3UrCkCF", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_9QB3i3UrCkCF\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-2\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_101_INSTANCE_gT89wuADKGPx_", portletId: "101_INSTANCE_gT89wuADKGPx", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d101_INSTANCE_gT89wuADKGPx\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-3\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_1_WAR_chatportlet_", portletId: "1_WAR_chatportlet", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3d1_WAR_chatportlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d0\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_loginnavigator_WAR_definitionportlet_", portletId: "loginnavigator_WAR_definitionportlet", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3dloginnavigator_WAR_definitionportlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d0\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); Liferay.Portlet.onLoad({ canEditTitle: false, columnPos: 0, isStatic: "end", namespacedId: "p_p_id_piwikliferayguest_WAR_piwikliferayportlet_", portletId: "piwikliferayguest_WAR_piwikliferayportlet", refreshURL: "\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d130092995\x26p_p_id\x3dpiwikliferayguest_WAR_piwikliferayportlet\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3d\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d0\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fyazd" }); AUI().use("aui-base", "liferay-menu", "liferay-notice", "liferay-poller", function (a) { (function () { Liferay.Util.addInputType(); Liferay.Portlet.ready(function (b, c) { Liferay.Util.addInputType(c) }) })(); (function () { new Liferay.Menu(); var b = Liferay.Data.notices; for (var c = 1; c < b.length; c++) { new Liferay.Notice(b[c]) } })() });</script>
+        <script src='<%# ResolveUrl("~/Themes/Temp222/js/main.js")%>' type="text/javascript"></script>
+        <script type="text/javascript"></script>
+        <script src='<%# ResolveUrl("~/Themes/Temp222/js/bootstrap.min.js")%>' type="text/javascript"></script>
+
+    </form>
+
+
+
+</body>
+
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

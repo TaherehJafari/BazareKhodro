@@ -1,0 +1,111 @@
+﻿body {
+}
+.headerFactor
+{
+    width:100%;
+    background-color:#ddd;
+    border:1px solid #000;
+    border-radius:8px;
+}
+.TitleFactor
+{
+    /*/*font-family:Tahoma;*/*/
+    font-size:14px;
+    font-weight:bold;
+    
+}
+.FactorDetail
+{
+ /*font-family:Tahoma;*/
+    font-size:11px;
+    direction:rtl;
+    /*float:left;*/
+}
+.FactorDetailTitle
+{
+     /*font-family:Tahoma;*/
+    font-size:10px;
+     font-weight:bold;
+     direction:rtl;
+   /*  float:left;*/
+}
+.FactorSellBuyerTitle
+{
+     /*font-family:Tahoma;*/
+    font-size:12px;
+     font-weight:bold;
+}
+.tableSellBuyer
+{
+    direction:rtl;
+    width:100%;
+    border:1px solid #000;
+    float:right;
+}
+    /*.tableSellBuyer tr,.tableSellBuyer tr td
+    {
+        border:1px solid #000;
+    }*/
+.sumFactor
+{
+    direction:initial;
+    float:right;
+    background-color:#ddd;
+    height:30px;
+    width:30%;
+    direction:rtl;
+    border-radius:2px;
+    position:relative;
+    top:20px;
+}
+#divFactorDate
+{
+     width: 38%; 
+     height: 50px;
+     direction:rtl;
+}
+#divHeaderTitle
+{
+  margin-top:8px;
+}
+#divSellBuyer
+{
+  width: 100%;
+  position:relative;
+  top:5px;
+  float:right;
+}
+#divproductDetail
+{
+     width: 100%;
+     position:relative;
+     top:15px;
+     float:right;
+     direction:rtl;
+}
+.divprint
+{
+    float:left;
+    position:relative;
+    top:20px;
+}
+td,th{
+    text-align:center !important;
+        border: 1px solid #ccc;
+}
+.block-fac{
+    border: 1px solid;
+    margin-bottom: 10px;
+    padding: 15px;
+}
+.scroll-wrapper{
+        width: 100%;
+    overflow: auto;
+    float: right;
+}
+.divRight{
+     width: 100% !important; 
+}
+.noPad{
+    padding:0px !important;
+}

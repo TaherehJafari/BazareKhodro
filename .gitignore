@@ -1,0 +1,91 @@
+# =====================
+# Visual Studio
+# =====================
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.cache
+*.ilk
+*.log
+*.obj
+*.pch
+*.pdb
+*.ipch
+*.opensdf
+*.sdf
+*.idb
+*.DS_Store
+
+# =====================
+# Build results
+# =====================
+bin/
+obj/
+Debug/
+Release/
+out/
+TestResults/
+
+# =====================
+# NuGet
+# =====================
+packages/
+*.nupkg
+
+# =====================
+# Web / ASP.NET
+# =====================
+App_Data/
+*.Publish.xml
+*.deploy
+*.dbmdl
+*.mdf
+*.ldf
+
+# =====================
+# IIS Express
+# =====================
+iisexpress/
+
+# =====================
+# Rider / VSCode
+# =====================
+.idea/
+.vscode/
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# Temporary / Backup / Cache
+# =====================
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# =====================
+# Large files / Archives
+# =====================
+*.rar
+*.zip
+*.7z
+*.dep
+sgV7/publish.rar
+sgV7/Upload/BarcodSoft/BarcodSoft.rar
+packages/Select.HtmlToPdf.17.3.0/lib/net20/Select.Html.dep
+
+# =====================
+# Others
+# =====================
+*.scc
+# Ignore large files
+*.rar
+*.dep
+sgV7/Upload/BarcodSoft/BarcodSoft.rar
+packages/Select.HtmlToPdf.17.3.0/lib/net20/Select.Html.dep
+# Ignore Upload folder (images)
+sgV7/Upload/

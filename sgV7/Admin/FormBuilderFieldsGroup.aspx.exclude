@@ -1,0 +1,28 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="FormBuilderFieldsGroup.aspx.cs" Inherits="Admin_FormBuilderFieldsGroup" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div runat="server" id="dvGroup">
+            <div class="Clear" >
+                <div class="divRight" style="width: 600px">
+                    <div class="DivFieldSection">
+                        <div class="DivFieldSection">
+                            <div class="Label">گروه</div>
+                            <asp:DropDownList ID="drpGroup" Width="135px" runat="server">
+                            </asp:DropDownList>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <asp:Button runat="server" ID="btnConfirm" OnClick="btnConfirm_Click" Text="ثبت"/>
+        </div>
+        <asp:Label runat="server" ID="lblMsg" ForeColor="Red" ></asp:Label>
+    </form>
+</body>
+</html>

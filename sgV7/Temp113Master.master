@@ -1,0 +1,195 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Temp113Master.master.cs" Inherits="Temp113Master" %>
+
+<%@ Register Src="~/Module/Image.ascx" TagName="Image" TagPrefix="Image" %>
+<%@ Register Src="~/Module/MenuMultiColum.ascx" TagPrefix="MenuMultiColum" TagName="MenuMultiColum" %>
+<%@ Register Src="~/Module/Info.ascx" TagPrefix="Info" TagName="Info" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link href='<%#"Themes/Public/bootstrap/css/"+(GetLanguage()==true? "bootstrap.rtl.min.css":"bootstrap.min.css" )%>' rel="stylesheet" />
+   <%--<link href="Themes/Public/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/fontawesome-free-5.5.0-web/css/all.css" rel="stylesheet" />
+    <%-- <link href="Themes/Public/animate/css/animate.css" rel="stylesheet" />--%>
+    <link href="Themes/Public/bootsnav-master/css/animate.css" rel="stylesheet" />
+    <link href="Themes/Temp113/css/style.css" rel="stylesheet" />
+    <link href="Themes/Public/shop/css/HeaderTop.css" rel="stylesheet" />
+    <link href="Themes/Temp113/css/main.css" rel="stylesheet" />
+    <script src='<%# ResolveUrl("~/Themes/Public/scripts-main/jquery-1.11.1.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl( "~/Themes/Public/bootstrap/scripts/"+(GetLanguage()==true? "bootstrap.rtl.min.js":"bootstrap.min.js"))%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp113/scripts/pdate.min.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("~/Themes/Temp113/scripts/date.js")%>' type="text/javascript"></script>
+    <script src='<%# ResolveUrl("Themes/slider/nivo-slider/scripts/jquery.nivo.slider.js")%>' type="text/javascript"></script>
+    <link href="Themes/slider/nivo-slider/css/nivo-slider.css" rel="stylesheet" />
+    <link href="Themes/slider/nivo-slider/default/default.css" rel="stylesheet" />
+    <!-- Custom Theme JavaScript -->
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="index">
+    <form id="form1" runat="server">
+        <div class="container-fluid noPad">
+            <div class="container main-top" style="display: none">
+                <div class="col-md-12 col-sm-12 col-xs-12">
+                    <div id="header_top" runat="server">
+                        <ul class="my_header_links">
+                            <div id="advertisingGuest" runat="server" visible="false" style="display: inline-block;">
+                                <li id="lblName1" style="display: none">
+                                    <asp:HyperLink ID="lblNa" runat="server">
+                                        <asp:Image runat="server" ID="gg" ImageUrl="Themes/Public/Paging/images/user.gif" Style="margin: 6px 0 0 0; float: right;" Height="15" />
+
+                                    </asp:HyperLink>
+                                    <asp:Label ID="lblName" runat="server" Font-Names="Tahoma"
+                                        Font-Size="9pt"></asp:Label>
+                                    <asp:Label ID="Label2" runat="server" Font-Names="Tahoma"
+                                        Font-Size="9pt" Text=" خوش آمدید."></asp:Label>
+                                </li>
+                                <li>
+                                    <asp:Image ID="Image2" Height="15" Style="margin: 5px -5px 0 0; float: left;" ImageUrl="Themes/Public/Paging/images/shop_cart.png" alt="سبد خرید" runat="server" />
+                                    <asp:HyperLink ID="lblSabad" Text="سبد خرید" NavigateUrl="ProductOrder.aspx" runat="server">
+
+                                        <span>
+                                            <label style="font-weight: bold;">
+                                                <asp:Label ID="lblCountAll" runat="server" Text="0"></asp:Label>
+                                            </label>
+                                            سبـدخریـد
+                                        </span>
+                                    </asp:HyperLink>
+                                </li>
+                            </div>
+                            <div id="divRegister" runat="server" style="display: inline-block;" visible="false">
+                                <li class="loginic">
+                                    <span class="piclog"></span>
+                                    <asp:HyperLink ID="lblReg" Text="عضویت" runat="server" NavigateUrl="register.aspx" class="top-link-checkout">                                                                    
+                                    </asp:HyperLink>
+                                </li>
+                                <li class="last registeric" visible="false">
+                                    <span class="picreg"></span>
+                                    <asp:HyperLink ID="lbllogin" Text="ورود" NavigateUrl="login.aspx" runat="server">                          
+                                    </asp:HyperLink>
+                                </li>
+                            </div>
+                            <div id="Plcresponsepage" runat="server" visible="False" style="display: inline-block;">
+                                <li>
+                                    <asp:HyperLink ID="lblProfile" NavigateUrl="Register.aspx?Reg=1" Text="ویرایش پروفایل" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblChangePass" NavigateUrl="ChangePass.aspx" Text="تغییر رمز عبور" runat="server"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="lblShop" Text="لیست خرید" NavigateUrl="ShoppingList.aspx" runat="server" Visible="false"> </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="HyperLink1" Text="ارسال تیکت" NavigateUrl="ListTicket.aspx" runat="server"> </asp:HyperLink>
+                                    <asp:Label ID="lblfavoritcount" runat="server"></asp:Label>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfCreateLink" Text="ایجاد لینک" NavigateUrl="CreateLink.aspx" runat="server" Visible="false">
+                                    </asp:HyperLink>
+                                </li>
+                                <li>
+                                    <asp:HyperLink ID="hfMyCredit" Text="حساب کاربری من" NavigateUrl="MyCredit.aspx" runat="server" Visible="false">
+                                    </asp:HyperLink>
+
+                                </li>
+                                <li>
+                                    <asp:LinkButton runat="server" ID="lbExit" Text="خروج" OnClick="lbExit_Click"></asp:LinkButton><br />
+                                </li>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <header id="header" runat="server" visible="false">
+                <div class="middle">
+                    <a id="nav-icon" href="#" class="hover-menu">
+                        <Info:Info runat="server" ID="Info2" PublicId="31" />
+                        <%-- <div class="seprate"></div>--%>
+                    </a>
+                </div>
+            </header>
+            <div id="menu-popup">
+                <a id="close-nav" href="#">
+                    <img src="/Themes/Temp113/images/close-icon.png" alt="" />
+                </a>
+                <div class="col-md-3 col-md-offset-1 col-sm-12 col-xs-12 info-logo" >
+                    <Info:Info runat="server" ID="Info1" PublicId="4" />
+                </div>
+                <nav class="nav-menu col-md-6 col-md-offset-1 col-sm-12 col-xs-12">
+                    <MenuMultiColum:MenuMultiColum runat="server" ID="MenuMultiColum" PublicId="1" RepeatColum="3" RepeatCount="10" />
+                </nav>
+            </div>
+            <div class="container noPad Plctopmenu" id="Plctopmenu" runat="server" visible="false">
+                <div class="col-md-9 noPad" style="margin-top: 15px;">
+                    <a href="/home" class="font-rockwell logo" style="font-size: 30px;color:#494949">TERME PHOTOGRAPHY</a>
+					<a href="/Menu/12679/ABOUT" style="color:#494949">Amirmasoud Agharebparast Art Crew</a>
+                </div>
+                <div class="col-md-3 text-right noPad">
+                    <h5 style="margin-top: 35px;" id="nav-icon">
+                        <span style="color:#5b5b5b;cursor:pointer">back to menu
+                       </span>
+                    </h5>
+                </div>
+            </div>
+            <div class="col-md-12 noPad main">
+                <div id="Master" runat="server">
+                    <div id="Wrraper">
+                        <div class="container-fluid noPad fix-h">
+                            <%-- <asp:PlaceHolder ID="PlcBaner" runat="server" Visible="false">
+                                <div class="container baner-post noPad">
+                                    <div class="col-md-6">
+                                        <div class="slider-wrapper theme-default">
+                                            <div id="slider" class="nivoSlider">
+                                                <Image:Image runat="server" ID="Image" PublicId="19" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <Info:Info runat="server" ID="Info" PublicId="30" />
+                                    </div>
+                                </div>
+                            </asp:PlaceHolder>--%>
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                            </asp:ContentPlaceHolder>
+
+
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                            </asp:ContentPlaceHolder>
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <%--<span>&copy;Amirmasoud Agharebparast</span>--%>
+                <Info:Info runat="server" ID="Info" PublicId="2" />
+            </footer>
+        </div>
+        <script>
+            jQuery(function ($) {
+                jQuery("#nav-icon").click(function (e) {
+                    e.preventDefault();
+                    jQuery("#menu-popup").fadeIn();
+                });
+
+                jQuery("#close-nav").click(function (e) {
+                    e.preventDefault();
+                    jQuery("#menu-popup").fadeOut();
+                });
+            });
+        </script>
+        <script type="text/javascript">
+            $(window).load(function () {
+                $('#slider').nivoSlider();
+            });
+        </script>
+    </form>
+</body>
+</html>

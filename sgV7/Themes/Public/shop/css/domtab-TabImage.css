@@ -1,0 +1,107 @@
+﻿.nav-tabs {
+        background: #000;
+    }
+
+        .nav-tabs > li > a {
+            color: #fff;
+            border-radius: 0px;
+        }
+
+        .nav-tabs > li.active > a, .nav-tabs > li.active > a:hover, .nav-tabs > li.active > a:focus {
+            background-color: #ddd;
+            color: #000;
+        }
+
+    .nav > li > a:hover, .nav > li > a:focus {
+        background-color: #000;
+        border: 0px;
+    }
+
+    .tab-content {
+        padding: 10px;
+    }
+
+    .radio-select input[type=radio] {
+        position: absolute;
+        visibility: hidden;
+        display: none;
+    }
+
+    .radio-select label {
+        color: #000;
+        display: inline-block;
+        cursor: pointer;
+        font-weight: bold;
+        /*padding: 5px 20px;*/
+        border: 1px solid #ccc;
+        margin: 3px;
+    }
+
+    .radio-select input[type=radio]:checked + label {
+        /*color: #fff;
+            background: #069;*/
+        box-shadow: 0px 0px 5px 3px #585858;
+    }
+
+    .pd-15 {
+        padding: 10px 15px;
+    }
+
+    .img-radio {
+        max-width: 30px;
+        max-height: 30px;
+    }
+    #lblprice{
+    color:#fff !important;
+}
+    .mb-15{
+        margin-bottom:15px;
+    }
+    .Sitemap h2,.Sitemap h1{
+        font-size:20px;
+         display: inline-block;
+    }
+    .Sitemap h2 a, .Sitemap h1 a{
+        color:#222;
+    }
+    .Sp{
+        font-size:25px;
+       
+    }
+    a:hover{
+        text-decoration:none;
+    }
+    .lblPriceUnit1{
+        border-left: 1px solid;
+            padding-left: 7px;
+    }
+    #lblprice{
+        margin-right:0 !important;
+    }
+    .content_btn{
+        background:#e66 !important;
+        background-image:none !important;
+        padding: 3px !important;
+        border-radius:0px !important;
+    }
+    .add-min{
+        margin-top:10px;
+        text-align: center;
+    }
+    .txtQuantity{
+        width:50px !important
+    }
+    .zoom-wrapper{
+        border-radius:0px !important;
+        background-color: #eaeaea !important;
+    }
+      .zoomContainer{
+           min-width:100px !important;
+            min-height:200px !important;
+        }
+        /*.prodt-tit,*/.prodt-dc{
+            padding-top:0 ;
+        }
+        .product-right{
+                background: #ededed;
+        }

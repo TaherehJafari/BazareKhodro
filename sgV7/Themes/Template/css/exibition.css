@@ -1,0 +1,28 @@
+﻿.img-responsive-rp {
+	max-width: 145px !important;
+    max-height: 115px;
+    width: auto;
+    padding-right: 5px;
+    display: inline-block !important;
+}
+.mb-25{
+	margin-bottom: 15px;
+    margin-top: 15px;
+}
+.noPad{
+	padding:0;
+}
+.black{
+    color:#2c2c2c;
+	position: relative;
+    bottom: -40px;
+}
+.bold{
+	font-weight: bold;
+}
+.exb-h3{
+    margin-top: 0px;
+}
+.mb-2{
+	margin-bottom:2px;
+}

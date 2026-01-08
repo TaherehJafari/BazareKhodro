@@ -1,0 +1,97 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Admin.master.cs" Inherits="Admin_AdminMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>    
+    <link href="../Themes/Admin/Styles/style_admin.css" rel="stylesheet" type="text/css" />
+    <link href="../Themes/Admin/Module/jquery-ui-1.9.1.custom.css" rel="stylesheet"
+        type="text/css" />
+       <link href="../Themes/Admin/Styles/Grid.css" rel="stylesheet" type="text/css" />
+        <script src="../Themes/Admin/Js/jquery.min.js"></script>
+    <script src="../Themes/Admin/Js/jquery.blockUI.js"></script>
+
+      <script type="text/javascript" >
+          $(document).ready(function () {
+              $.blockUI({ message: null });
+          });
+       
+    </script>
+          <script type="text/javascript" >
+              $(document).ready(function () {
+                  $(window).load(function () { $.unblockUI(); });
+              })
+       
+                </script>
+
+
+    <asp:ContentPlaceHolder id="head" runat="server">
+ 
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server" lang="fa">
+    <div>
+
+	
+<asp:ScriptManager ID="ScriptManager" runat="server" ScriptMode="Release">
+               <CompositeScript>
+                   <Scripts>
+                
+                       <asp:ScriptReference Path="~/Themes/Admin/Module/jquery-1.8.2.min.js" />
+                       <asp:ScriptReference Path="~/Themes/Admin/Js/jquery.blockUI.js" />
+                       <asp:ScriptReference Path="~/Themes/Admin/Module/jquery-ui-1.8.24.custom.min.js" />     
+               
+                   </Scripts>
+               </CompositeScript>
+</asp:ScriptManager>
+
+       <div id="bbody">
+  <div id="master">
+     <div id="header">
+    <div id="top" align="center">
+    </div>
+   </div>
+  <div id="right&left"> 
+   <div id="right">
+    <div class="right_head">
+     <div class="right_head_txt">
+      
+     </div>
+     <div  id="right_head_left" style="float:left; margin:10px 0 0 5px;" >
+
+    
+     </div> 
+    </div> 
+     <div class="right_main">
+     <div class="HeadMenu" > </div>
+     <ul runat="server" id="MenuAdmin">
+
+           </ul>
+       </div>
+     
+    </div>
+  
+   </div>
+  
+   <div id="left">
+
+
+    
+  
+  
+
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">  
+        </asp:ContentPlaceHolder>
+
+    </div>
+  </div> 
+ </div>
+</div> 
+
+
+    </div>
+    </form>
+</body>
+</html>

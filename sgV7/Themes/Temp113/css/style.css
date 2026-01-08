@@ -1,0 +1,149 @@
+﻿
+@font-face{
+    font-family:'BKoodakBold' ;
+    src: url('/Themes/Public/Fonts/BKoodakBold.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BKoodakBold.woff')format('woff'),
+        url('/Themes/Public/Fonts/BKoodakBold.ttf')format('truetype');
+}
+@font-face{
+    font-family:'BYekan' ;
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BYekan.woff')format('woff'),
+        url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+body {
+    height:100%;
+    width:100%;
+    font-family: BKoodakBold ;
+    font-size: 16px;
+}
+.noPad{
+    padding:0px;
+}
+.fix-h{
+    min-height:610px;
+}
+a{
+    cursor: pointer;
+}
+#slides a{
+    cursor:default !important;
+}
+
+.rmm.style ul{
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.15) !important;
+}
+.rmm ul{
+    background:#fff !important;
+}
+.rmm.style ul li a{
+    color:#7f7f7f !important;
+}
+.rmm.style ul li:hover{
+    background:none !important;
+    border-bottom:1px solid #7f7f7f;
+}
+.rmm.style{
+    float:left;
+}
+
+
+/*.slider-home #slider,.slider-home #slider img{
+    height:695px !important;
+}*/
+.EmailDiv .form-horizontal .form-group .col-sm-6{
+    width:100%;
+}
+
+.LiteralDivBotoom{
+    display:none;
+}
+.list-product-page{
+    background: #fff !important;
+    padding: 0px !important;
+    border: 0px solid #fff !important;
+    border-radius: 0px !important;
+}
+.zoominner img,.zoomContainer{
+    height:270px !important;
+    width:400px !important;
+}
+.zoomWindowContainer{
+    width:100%;
+}
+.sp2,.sp2:before, .sp2:after{
+    width: 30px !important;
+    height: 30px !important;
+}
+.spicial {
+    font-size: 17px !important;
+    top: 3px !important;
+}
+.rmm-toggled-button{
+    background:#7f7f7f;
+}
+.rmm.style .rmm-mobile li {
+    background: #bbd5de !important;
+}
+.my_header_links{
+    padding-right:0px;
+    margin-bottom: 4px
+}
+.slides-pagination{
+    display:none;
+}
+.main-gallery{
+     min-height: 790px !important; 
+    margin-top: 0px !important; 
+    margin-bottom: 0px !important;
+    padding: 0px !important;
+    border: 0px solid #e2e2e2 !important;
+    border-radius: 0px !important;
+}
+.gallery{
+    width:100% !important;
+    padding: 0;
+}
+#Info1Gallery{
+    display:none;
+}
+.nav-menu h3 a{
+    color:#fff !important;
+    border-bottom: 1px solid;
+}
+.nav-menu h3 a:hover{
+    text-decoration:none;
+}
+.nav-menu h4{
+    margin-top:25px !important;
+}
+.nav-menu h4 a{
+    color:#888 !important;
+}
+.nav-menu h4 a:hover{
+    color:#fff !important;
+     text-decoration:none;
+}
+.theme-default .nivo-controlNav{
+    display:none;
+}
+.baner-post{
+    margin-top:50px;
+}
+#menu-popup .info-txt{
+    color: #ccc;
+    padding-bottom: 15px;
+}
+.LblDate {
+    float: right !important;
+}
+.pull-left{
+    float:right !important;
+}
+.img-respnsive-blog{
+    width:100%;
+    max-height:380px;
+}
+.main-gallery{
+    background:#000 !important;
+}

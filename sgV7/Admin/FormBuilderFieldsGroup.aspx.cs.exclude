@@ -1,0 +1,58 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class Admin_FormBuilderFieldsGroup : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+            BindGroup();
+
+        BindData();
+    }
+
+    private void BindData()
+    {
+       DataTable dt = FormBuilderFields.SelectRow(Convert.ToInt32(Request["Id"]));
+       drpGroup.SelectedValue = dt.Rows[0]["GroupComponentId"].ToString();
+    }
+
+    private void BindGroup()
+    {
+        DataTable dtGroup = FormBuilderFields.SelectALLGroup(Convert.ToInt32(Request["Id"]));
+        if (dtGroup.Rows.Count > 0)
+        {
+            drpGroup.DataSource = dtGroup;
+            drpGroup.DataTextField = "Label";
+            drpGroup.DataValueField = "Id";
+            drpGroup.DataBind();
+            drpGroup.SelectedIndex = 0;
+        }
+        else
+        {
+            dvGroup.Visible = false;
+            lblMsg.Text = "گروهی تعریف نشده است";
+        }
+    }
+
+    protected void btnConfirm_Click(object sender, EventArgs e)
+    {
+        DataRow Dr_Save = FormBuilderFields.UpdateGroup(Convert.ToInt32(Request["Id"]),Convert.ToInt32(drpGroup.SelectedValue));
+
+        if (Dr_Save != null)
+        {
+            if (Convert.ToBoolean(Dr_Save[0]))
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            else
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+        }
+        else
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+
+    }
+}

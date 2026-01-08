@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Home</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <meta name="robots" content="index,follow">
+    <link rel="apple-touch-icon" sizes="x" href="">
+    <link rel="icon" type="image/png" sizes="32x32" href="">
+    <link rel="icon" type="image/png" sizes="16x16" href="">
+    <link crossorigin="use-credentials" rel="manifest" href="">
+    <link rel="mask-icon" href="" color="#F9F7EF">
+    <link rel="shortcut icon" href="">
+    <meta name="msapplication-TileColor" content="#1a1a1a">
+    <meta name="msapplication-config" content="">
+    <meta name="theme-color" content="#F9F7EF">
+
+    <link rel="stylesheet" href="styles/style.css" media="all">
+    <link rel="stylesheet" href="styles/litepicker.css" media="all">
+    <style id="classic-theme-styles-inline-css" type="text/css">
+        .wp-block-button__link {
+            color: #fff;
+            background-color: #32373c;
+            border-radius: 9999px;
+            box-shadow: none;
+            text-decoration: none;
+            padding: calc(.667em + 2px) calc(1.333em + 2px);
+            font-size: 1.125em
+        }
+
+        .wp-block-file__button {
+            background: #32373c;
+            color: #fff;
+            text-decoration: none
+        }
+
+        .container {
+            --section-bg: var(--base-color-off-white);
+        }
+
+        header.main .naviToggles {
+            transition: 3s var(--ttf-4) 1.5s;
+            transition-property: opacity, transform;
+        }
+
+        header.main {
+            --color-text: var(--base-color-off-white);
+            --section-bg: transparent;
+        }
+
+        .spaceToggle .spaces {
+            top: calc(100% + 12px);
+            background: none;
+            --link-hover-color: var(--color-text);
+        }
+
+            .spaceToggle .spaces:after,
+            .spaceToggle .spaces:before {
+                transform: scaleY(0);
+                transform-origin: center top;
+                opacity: 0;
+                transition: 2s var(--ttf-2);
+                transition-property: opacity, transform;
+            }
+
+        body.scrolled-1 .spaceToggle .spaces:after,
+        body.scrolled-1 .spaceToggle .spaces:before {
+            transform: none;
+            opacity: 1;
+            transition-delay: .7s;
+        }
+
+        header.main .select-navi::after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4.827 3.121'%3E%3Cpath fill='%23f9f7ef' d='M2.414 3.121 0 .707.707 0l1.707 1.706L4.121 0l.707.707z'/%3E%3C/svg%3E");
+        }
+
+        .naviOpen header.main {
+            z-index: 103;
+            --color-text: var(--base-color-off-black);
+        }
+
+        body.scrolled-1 header.main {
+            --color-text: var(--base-color-off-black);
+            --section-bg: var(--base-color-off-white);
+        }
+
+            body.scrolled-1 header.main .select-navi::after {
+                background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4.827 3.121'%3E%3Cpath fill='%231a1a1a' d='M2.414 3.121 0 .707.707 0l1.707 1.706L4.121 0l.707.707z'/%3E%3C/svg%3E");
+            }
+
+        html.is-initial-load header.main .naviToggles {
+            transform: translateY(-100%);
+            opacity: 0;
+        }
+
+        @media (min-width: 701px) {
+            .hidden-bsm {
+                display: none !important;
+                visibility: visible;
+            }
+
+            .show-bsm {
+                display: block !important;
+                visibility: visible;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .site-title--header svg.hidden-bsm {
+                width: auto;
+                height: 40px;
+            }
+
+            .main .naviToggles > .spaceToggle {
+                display: none;
+            }
+
+            .site-title--header {
+                left: 50%;
+                transform: translateY(-50%) translateX(-50%);
+            }
+
+            header.main {
+                --color-text: var(--base-color-off-black);
+            }
+        }
+
+        .m_020_newsletter label {
+            white-space: nowrap;
+        }
+
+        .m_020_newsletter h2 {
+            --font-size: 70;
+            --min-font-size: 2.5rem;
+            --max-font-size: 4.375rem;
+            line-height: 1;
+            letter-spacing: -0.015em;
+            font-family: var(--base-font-3-roman);
+            font-size: max(var(--min-font-size, 1rem), min(var(--this-font-size), var(--max-font-size, var(--this-font-size))));
+            --this-font-size: calc(var(--font-size) * (100 / var(--scale-breakpoint)) * 1vw);
+            --scale-breakpoint: 1440;
+        }
+
+        body:is(.scrolled-1, .scrolled-2) .site-title--header {
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body class="home page-template page-template-cms-template-page page-template-cms-template-page-php page page-id-11  page-template-bodrum">
+    <div class="barba-outer sn-pt-enter-active sn-pt-enter" data-barba="wrapper">
+        <div class="barba-container" data-barba="container" data-body-class="home page-template page-template-cms-template-page page-template-cms-template-page-php page page-id-11  page-template-bodrum" data-lang="en">
+            <div class="container">
+                <header class="main" role="banner">
+                    <div class="inner">
+                        <div class="naviToggles">
+                            <a href="#" class="naviToggle">
+                                <span class="burger"></span>
+                                <i class="hidden">
+                                    <span>menu</span>
+                                    <span class="hidden">close</span>
+                                </i>
+                            </a>
+                            <div class="spaceToggle">
+                                <span class="select-navi"> Bodrum </span>
+                                <div class="spaces">
+                                    <a href="">Mykonos</a>
+                                    <a href="">Bodrum</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="site-title site-title--header">
+                            <a href="/" aria-label="">
+                                <span class="svg-wrap hidden show-bsm">
+                                    <svg data-name="Layer 1" classesst0 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264.55 34.19">
+                                        <defs>
+                                            <style>
+                                                .cls-1
+                                            </style>
+                                        </defs>
+                                        <g id="Ebene_1-2">
+                                            <path id="_240219_final_wordmark" class="cls-1" d="M83.65.83s-.07,0-.11,0h-.06s-.06,0-.06,0c-.04,0-.07,0-.11,0-3.9,0-8.2,1.69-11.5,4.53-3.83,3.29-5.94,7.8-5.94,12.7,0,9.02,6.86,15.83,15.95,15.83.03,0,.07,0,.1,0h.06s.07,0,.07,0c.04,0,.07,0,.11,0,9.42,0,17.08-7.63,17.08-17,0-4.25-1.62-8.26-4.57-11.31-2.96-3.06-6.87-4.74-11.02-4.74ZM91.59,25.05c-1.13,2.26-2.75,4.13-4.69,5.39-.63.41-1.37.63-2.14.65-7.34-.12-12.88-5.88-12.88-13.39,0-4.92,1.36-8.81,4.14-11.91.36-.4.79-.67,1.24-.78.98-.24,2.15-.38,3.29-.39,3.69.04,6.87,1.32,9.2,3.69,2.33,2.38,3.56,5.61,3.56,9.35,0,2.58-.6,5.14-1.73,7.4ZM219.17.83s-.07,0-.11,0h-.06s-.06,0-.06,0c-.04,0-.07,0-.11,0-3.9,0-8.2,1.69-11.5,4.53-3.83,3.29-5.94,7.8-5.94,12.7,0,9.02,6.86,15.83,15.95,15.83.03,0,.07,0,.1,0h.06s.07,0,.07,0c.04,0,.07,0,.11,0,9.42,0,17.08-7.63,17.08-17,0-4.25-1.62-8.26-4.57-11.31-2.96-3.06-6.87-4.74-11.02-4.74ZM227.11,25.05c-1.13,2.26-2.75,4.13-4.69,5.39-.63.41-1.37.63-2.14.65-7.34-.12-12.88-5.88-12.88-13.39,0-4.92,1.36-8.81,4.14-11.91.36-.4.79-.67,1.24-.78.98-.24,2.15-.38,3.29-.39,3.69.04,6.87,1.32,9.2,3.69,2.33,2.38,3.56,5.61,3.56,9.35,0,2.58-.6,5.14-1.73,7.4ZM14.18,15.64l-4.7-2.91c-2.81-1.72-4.06-2.81-4.06-4.75,0-2.34,1.67-3.68,4.57-3.68,3.51,0,5.34,1.33,6.43,2.13l.08-.11-.08.12c.53.39.91.67,1.3.67.08,0,.16-.01.24-.04.4-.13.68-.58,1-1.58l.63-1.93c.05-.15.06-.4-.14-.68-.8-1.1-4.56-2.18-7.57-2.18-2.81,0-5.63.97-7.73,2.65C1.89,5.16.65,7.61.65,10.26c0,1.75.51,3.13,1.66,4.48,1.03,1.2,2.56,2.39,5.28,4.1l4.34,2.73c3.03,1.88,4.37,2.8,4.37,4.84,0,2.56-1.98,4.04-5.42,4.04-4.22,0-6.41-1.65-7.72-2.63-.59-.45-1.02-.77-1.44-.77-.08,0-.17.01-.25.04-.41.14-.68.61-.96,1.66l-.49,1.87c-.08.29-.01.58.21.87,1.04,1.38,5.82,2.56,8.99,2.56,2.98,0,5.95-1.02,8.15-2.8,2.33-1.88,3.61-4.41,3.61-7.13,0-3.59-2.29-5.68-6.81-8.49ZM190.2,29.32c0-.11-.02-.22-.02-.31-.08-1.92-.12-3.6-.12-5.28v-12.8c0-1.45.03-2.94.09-4.55.02-.08.03-.15.03-.22.03-1.04.26-2.47.63-3.85.06-.24.01-.49-.14-.69-.15-.2-.38-.31-.63-.31h-6.45c-.25,0-.48.11-.63.31-.15.2-.2.45-.14.69.06.21.11.42.17.64.31,1.15.64,2.34.66,3.21,0,.07.01.14.03.22.06,1.61.09,3.1.09,4.55v12.8c0,1.68-.04,3.36-.12,5.28,0,.1-.02.2-.02.32-.06.79-.36,2.01-.64,3.1-.06.24-.01.48.14.68.15.19.38.31.62.31h6.32c.25,0,.47-.11.62-.31.15-.19.2-.44.14-.68-.28-1.09-.58-2.31-.64-3.1ZM133.95,27.56l-4.52-5.28c-1.29-1.51-2.77-3.18-4.08-4.21,1.92-.32,3.66-1.12,4.94-2.26,1.67-1.49,2.52-3.48,2.52-5.9,0-2.78-1.09-4.95-3.23-6.45-1.99-1.39-4.88-2.13-8.35-2.13-.1,0-.2,0-.31,0h-.03c-1.73,0-3.12.04-4.45.07-.41.01-.82.02-1.22.03h-6.23c-.18,0-.35.09-.45.24-.1.15-.11.34-.03.51.21.44.45.78.68,1.1.48.68.94,1.32,1.04,2.8l.03.27c.05,1.74.08,3.12.08,4.63v12.8c0,1.53-.02,2.1-.07,3.24-.01.34-.03.74-.05,1.23,0,.02,0,.04,0,.07,0,.03,0,.06,0,.1,0,.11,0,.26,0,.42-.01.84-.03,2.39-.61,4.12-.04.13-.02.28.06.39.08.11.21.18.35.18h7.24c.14,0,.26-.06.34-.17.08-.11.11-.25.07-.38-.5-1.78-.8-3.51-.85-4.36-.01-.21-.03-.37-.04-.48-.06-1.63-.09-3.01-.09-4.35v-4.65c2.55.07,3.72.45,6.37,3.81l7.83,9.84c.29.36.71.56,1.17.56h5.91c.22,0,.41-.12.49-.32.09-.2.05-.42-.1-.58-.98-1.05-2.84-3.08-4.39-4.88ZM124.28,15.35c-1.33.77-3.41,1.1-6.95,1.1h-.66V6.6c0-1.82.58-2.3,2.81-2.33,2.08.02,3.8.65,4.97,1.84,1.17,1.18,1.79,2.92,1.79,5.01s-.6,3.45-1.96,4.23ZM257.74,14.94l-4.7-2.91c-2.81-1.72-4.06-2.81-4.06-4.75,0-1.14.38-2.04,1.14-2.68.77-.64,1.87-.98,3.28-1,3.39.05,5.18,1.35,6.25,2.13.53.39.91.67,1.3.67.05,0,.11,0,.16-.02.06.01.12.02.17.02.08,0,.16-.01.24-.04.4-.13.68-.58,1-1.58l.63-1.93c.05-.15.06-.4-.14-.68-.8-1.1-4.56-2.18-7.57-2.18-.02,0-.05,0-.07,0-.02,0-.03,0-.04,0-.07,0-.15,0-.22,0-2.81,0-5.63.97-7.73,2.65-2.25,1.81-3.49,4.26-3.49,6.92,0,1.75.51,3.13,1.66,4.48,1.03,1.2,2.56,2.39,5.28,4.1l4.34,2.73c3.03,1.88,4.37,2.8,4.37,4.84,0,2.52-1.92,3.99-5.26,4.03-4.11-.04-6.26-1.66-7.54-2.63-.59-.45-1.02-.77-1.44-.77-.06,0-.11,0-.16.02-.06-.01-.12-.02-.17-.02-.08,0-.17.01-.24.04-.41.14-.68.61-.96,1.66l-.49,1.87c-.08.29-.01.58.21.87,1.04,1.38,5.82,2.56,8.99,2.56.02,0,.05,0,.07,0,.02,0,.03,0,.05,0,.07,0,.15,0,.22,0,2.98,0,5.95-1.02,8.15-2.8,2.33-1.88,3.61-4.41,3.61-7.13,0-3.59-2.29-5.68-6.81-8.49ZM159.83,1.32c-.09,0-.19,0-.28,0h-.06c-1.64,0-2.98.04-4.28.07-.42.01-.83.02-1.23.03h-2.08c-.36,0-1.33,0-1.33,0-.85,0-1.41,0-1.76,0h0s-1.21,0-1.21,0c-.15,0-.3.08-.38.21-.08.13-.09.29-.02.43.22.44.44.77.65,1.09.45.66.87,1.28,1.13,2.86.02.09.03.19.04.28,0,.06.01.12.02.17.05,1.72.07,3.03.07,4.52v12.8c0,1.84-.03,3.69-.1,5.64-.02.16-.03.33-.05.52v.02c-.08.87-.18,1.94-.47,2.92-.05.15-.02.32.08.45.1.13.25.21.41.21h7c.18,0,.34-.08.45-.22.11-.14.14-.32.09-.49-.51-1.85-.85-3.4-.91-4.15,0-.1-.18-3.23-.18-4.88v-2.33c1.29.17,2.55.25,3.74.25.07,0,.15,0,.22,0,0,0,.11,0,.11,0,4.27,0,7.76-1.06,10.09-3.07,2.12-1.83,3.2-4.32,3.2-7.42,0-6.37-4.61-9.88-12.97-9.88ZM164.23,17.24c-1.22,1.06-3.03,1.58-5.54,1.6-.98,0-2.07-.09-3.25-.25V6.6c0-1.82.58-2.3,2.81-2.33,2.38.02,4.36.77,5.73,2.16,1.37,1.4,2.1,3.41,2.1,5.81s-.61,3.92-1.85,5ZM57.59,27.41c-.32-.51-.7-.59-.9-.59-.27,0-.47.13-.88.4l-.1.07c-2.73,1.52-5.3,2.28-7.66,2.28-3.68,0-6.53-1.22-8.95-3.85-2.47-2.67-3.72-5.86-3.72-9.48,0-4.39.87-7.66,2.66-9.99,1.85-1.07,4.32-1.61,7.34-1.61,2.36,0,4.62.99,6.71,2.93.27.26.55.4.85.4s.64-.15.9-.41l2.47-2.72c.26-.26.4-.55.4-.85,0-.49-.33-.82-.62-1.06l-.06-.04c-2.59-1.74-5.73-2.62-9.34-2.62-2.72,0-6.87,1.07-10.36,4.08-4.38,3.87-6.6,8.32-6.6,13.21,0,4.48,1.45,8.42,4.32,11.72,2.88,3.26,6.55,4.92,10.91,4.92,4.59,0,8.69-1.52,12.19-4.52.81-.66.9-1.07.9-1.31,0-.22-.1-.41-.24-.63l-.25-.33Z" />
+                                        </g>
+                                    </svg>
+                                </span>
+                                <svg class="hidden-bsm" id="Ebene_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 149.11 232.17">
+                                    <defs>
+                                        <style>
+                                            .cls-1
+                                        </style>
+                                    </defs>
+                                    <g id="Ebene_1-2">
+                                        <path id="final_Scorpion" class="cls-1" d="M76.04,75.58c-2.81-1.63-3.77-.05-3.47,1.9.18,1.23,1.63,1.87,2.73,1.2,1.18-.71,2.09-2.32.74-3.1ZM149.11,143.41c.06-1.04-.61-2-1.59-2.38-3.13-1.22-6.54-2.1-9.73-2.8-.51-.11-1.03-.13-1.54-.05-3.15.51-6.56,2.76-9.63,2.27-.77-.12-1.45-.58-1.86-1.24-2.87-4.63-8.67-5.63-13.31-7.7.37-1.84.46-3.76.12-5.61-1.88-6.93-6.54-14.31-13.04-17.65-1.12-.58-1.93-1.6-2.24-2.82-.37-1.47-1.6-2.5-2.7-3.56-.5-.48-.69-1.21-.47-1.87,1.95-5.93,8.3,2.72,12.38,3.38,4.31,1.6,8.87,1.7,13.19,3.27,2.31.49,4.41-.47,6.2-1.74,8.14,2.37,15.66-3.19,20.95-8.85,2.95-3.48.47-2.59-.06-2.47-1.15.26-5.28,4.43-9.22,4.27-4.38.88-8.86.27-12.7,2.84-2.77-.32-5.47-.82-8.2-.27-.88.18-1.79.02-2.55-.45-4.84-3.01-9.28-5.01-14.21-7.36-.49-.23-.89-.61-1.14-1.08-2.02-3.9-11.43-5.64-2.45-7.76l3.93-.68c7.84-1.08,14.1,6.24,23.82-.09,8.09-5.26,10.97-14.12,14.68-22.08,9.07-7.43,10.14-20.55,7.33-31.17-3.11-10.42-7.71-23.4-16.93-29.65-.64-.43-1.45.27-1.11.96,4.01,8.27,7.47,18.64,1.06,26.63-5.11,6.07-8.47,15.71-6.19,2.16.08-.48-.48-.81-.85-.5-8.34,6.93-5.81,20.27-1.21,29.06-1.32,5.02-6.19,8.5-8.24,13.66-.18.46-.69.66-1.12.49,0-.02,0-.05,0-.07-.08,0-.15-.02-.23-.04-.11-.06-.27-.13-.49-.22-.04-.03-.08-.05-.12-.08-1.12-.89-2.99-2.13-4.97-3-3.92-1.73-10.52.68-15.09-2.21-.81-.51-2-1.55-2.91-1.86-4.12-1.39-4.96,1.93-6.75,1.82,0,0-.01,0-.02,0-1.13-.5-2.16-1.14-3.01-1.96-.38-.37-1.02.02-1.02.41,0,2.44-2.97,3.02-3.08.1-.02-.42-.38-.73-.77-.58-.28.1-.5.36-.72.66-.49.68-.91,1.62-1.68,1.67-1.78.11-3.05-3.4-7.17-2.01-.91.31-2.23,1.18-2.91,1.86-3.2,3.18-12.44.58-16.35,2.31-1.98.87-2.98,2.01-4.09,2.9-.25.2-.54.31-.83.34-.65.07-1.31-.28-1.62-.93-2.24-4.7-6.57-8.55-7.81-13.24,4.6-8.78,7.13-22.12-1.21-29.06-.37-.31-.93.03-.85.5,2.28,13.55-1.08,3.92-6.19-2.16-6.42-7.99-2.95-18.35,1.06-26.63.34-.7-.47-1.4-1.11-.96C11.34,6.38,6.74,19.36,3.64,29.78c-2.81,10.62-1.74,23.74,7.33,31.17,3.71,7.95,6.59,16.81,14.68,22.08,9.72,6.33,15.99-.99,23.83.09l4.32.68c8.76,2.07.01,3.78-2.3,7.48-.42.67-1,1.22-1.71,1.55-4.85,2.3-9.26,4.31-14.06,7.33-.61.38-1.34.49-2.04.34-2.82-.63-5.59-.11-8.44.22-3.84-2.57-8.32-1.96-12.7-2.84-3.95.16-8.18-4.02-9.33-4.27-.52-.12-2.91-1.01.05,2.47,5.3,5.66,12.81,11.22,20.96,8.85,1.78,1.26,3.89,2.23,6.19,1.74,4.32-1.58,8.88-1.68,13.19-3.27,4.01-.65,10.19-8.99,12.26-3.71.32.81.12,1.74-.51,2.33-1.07,1.02-2.22,2.04-2.56,3.47-.28,1.19-1.08,2.18-2.17,2.74-6.53,3.33-11.2,10.73-13.09,17.68-.33,1.85-.25,3.77.12,5.61-4.64,2.08-10.44,3.07-13.31,7.7-.41.67-1.09,1.12-1.86,1.24-3.07.48-6.48-1.77-9.63-2.27-.51-.08-1.03-.06-1.54.05-3.2.7-6.61,1.58-9.73,2.8-.97.38-1.65,1.33-1.59,2.38.06,1.1-.66,2.12,4.32.25,7.63-2.87,15.87,2.39,23.92,0,6.82-1.11,11.68-6.64,17.12-10.5,1.82-1.29,3.2-3.14,3.82-5.29.81-2.77,1.14-5.73,1.83-8.51.09-.35.13-.7.17-1.06.21-2.29,1.4-4.77,3.05-3.32.64.57.78,1.52.35,2.26-1.15,1.96-1.66,2.73-.83,6.27,1.23,4.23-.87,8.9-.26,13.4.07.55.13,1.1.16,1.65.3,5.15,3.09,10.19.82,15.25-1.72,4.34-2.76,9.03-4.39,13.34-2.65.26-5.32.26-7.92.87-2.69.68-6.33,2.07-6.23,5.39-3.32,2.37-6.91,6.02-5.58,10.56.55,1.75,8.1-4.19,8.7-6.38.44-.79.48-.61,1.35-.51,5.95.16,11.85-3.76,16.3-7.24,1.68-2.01,1.43-6.24,3.3-7.96.6-.55,1.52-.53,2.1.04,1.64,1.57,2.5,4.43,3.16,6.81.29,1.04.31,2.14.05,3.2-.75,2.99-1.63,6.03-.69,9.09.05,1.12.95,2.01,1.77,2.8.49.47.64,1.35.33,1.95-1.98,3.63.16,8.24,1.23,9.64.25.47.53.93.83,1.38.5.75.4,1.75-.29,2.33-4.49,3.76-8.93,5.29-5.59,13.13-7.57,2.51-10.45,4.27-11.76,11.38-8.95-7.26-16.45-2.51-16.45-2.51-11.2-6.19-.64-11.85,1.89-11.01,4.25,1.41,7.98.72,12.02-6.25,1.12-2.33,1.03-3.38-.3-2.51-1.82,1.19-5.02,1.87-7.14,1.39-11.92-2.72-14.56-23-28.15-18.18-17.07,6.7-.82,29.32,8.13,37.93,2.05,1.82,4.64,5.26,7.52,5.04.88-.07,1.75.22,2.39.84,3.11,3.01,8.39,3.49,12.38,3.77l1.96.06c3.5-.13,6.89-1.41,9.72-3.37,6.39,2.05,15.34-5.9,13.82-13.16.08-.09.1-.13.18-.22,6.49.06,13.4-10.33,10.63-16.83-.13-.3-.11-.64.07-.91,0,0,0,0,0-.01.1-.12.19-.24.29-.36.84-.94,3.36-2.77,2.97-6.8.05-.71.01-1.39-.14-2.06-.07-.52-.15-1.05-.24-1.57-.06-.34-.18-.66-.36-.94-.39-.64-.33-1.46.22-1.97.87-.82,1.88-1.75,1.93-2.95.86-2.8.19-5.59-.5-8.33-.39-1.55-.37-3.18.07-4.71.65-2.26,1.52-4.76,3.06-6.15.51-.46,1.3-.5,1.84-.07,2.04,1.62,1.73,6.04,3.46,8.1,4.45,3.48,10.35,7.4,16.3,7.24.87-.1.91-.28,1.35.51.61,2.19,8.15,8.13,8.7,6.38,1.33-4.54-2.26-8.18-5.58-10.56.1-3.32-3.54-4.71-6.23-5.39-2.6-.61-5.28-.61-7.92-.87-1.63-4.31-2.67-9-4.39-13.34-2.18-4.87.24-9.72.68-14.67.07-.82.14-1.65.23-2.47.51-4.43-1.4-9-.2-13.15.83-3.55-1.1-7.96-.52-8.49,1.65-1.51,2.84.89,3.08,3.17.06.52.15,1.04.27,1.55.63,2.66.97,5.48,1.74,8.11.62,2.14,2,3.99,3.82,5.29,5.43,3.86,10.3,9.39,17.12,10.5,8.05,2.4,16.29-2.87,23.92,0,4.97,1.87,4.25.85,4.32-.25ZM60.71,73.92c-.08-1.58,2.57-3.97,3.33-1.72.18,2.7,1.09,5.16,2.22,7.88.31.75-.72,1.4-1.5,1.11-2.47-.92-4.3-5.02-4.05-7.27ZM68.12,118.84s0-.04,0-.06c0,.02.02.05.03.07,0,0-.02,0-.03-.02ZM82.87,100.63c-.51,4.51-3.22,25.43-5.75,33.61-.7,2.27-4.06,2.25-4.74-.02-2.73-9.1-6.64-31.38-7.08-34.39-.15-1.04.59-2.01,1.12-2.4,2.87-1.75,6.64-2.43,6.69-6.49.08-6.01-5.27-13.68-3.67-19.62.1-.39,1.17-1.07,2.17-.7,2.31.86,3.16,1.27,5.43.11.88-.45,2.41.43,2.53.97,1.48,6.16-4.43,13.04-4.51,19.31-.03,2.95,2.69,4.92,5.85,6.31,1.32.58,2.11,1.91,1.96,3.3ZM88.58,74.41c0,5.69-9.17,11.07-4.4,1.71.78-1.98.22-5.49,2.72-4.77,1.15.71,1.75,2.24,1.68,3.06Z" />
+                                    </g>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="reserve-button">
+                            <a href="#" class="btn btn-c" data-venue="templatebodrumgroup" id="bodrum_all">
+                                <span class="inner">
+                                    <span class="wrap">
+                                        <span class="label">
+                                            <span>Reserve</span>
+                                        </span>
+                                    </span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="background"></div>
+                </header>
+                <nav aria-hidden="true" class="showImage" data-desktop>
+                    <div class="lists">
+                        <ul>
+                            <li class="homelink">
+                                <a href="" title="" data-image="images/header.png">Home</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="images/header.png" title="" target="_self">Program</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="images/header.png" title="template Culture" target="_self">Stories</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="images/header.png" title="template Music Label" target="_self">Music Label</a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class=" ">
+                                <a href="" data-image="images/header.png" title="" target="_self">Bodrum</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="" title="" target="_self">Accommodation</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="" title="" target="_self">Spaces</a>
+                            </li>
+                            <li class=" ">
+                                <a href="" data-image="images/header.png" title="" target="_blank">register</a>
+                            </li>
+                            <li class="homelink">
+                                <a href="" title="" data-image=""></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="image-impression"></div>
+                    <footer>
+                        <a target="_blank" href="">Instagram</a>
+                        <a target="_blank" href="">Spotify</a>
+                        <a target="_blank" href="">Youtube</a>
+                    </footer>
+                </nav>
+                <nav aria-hidden="true" class="showImage" data-mobile>
+                    <ul>
+                        <li class=" ">
+                            <a href="" data-image="images/header.png" title="" target="_self">Bodrum</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="" title="" target="_self">Accommodation</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="" title="" target="_self">Spaces</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="images/header.png" title="" target="_blank">register</a>
+                        </li>
+                        <li class="homelink">
+                            <a href="" title="" data-image=""></a>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li class="homelink">
+                            <a href="" title="" data-image="images/header.png">Home</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="images/header.png" title="" target="_self">Program</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="images/header.png" title="template Culture" target="_self">Stories</a>
+                        </li>
+                        <li class=" ">
+                            <a href="" data-image="images/header.png" title="template Music Label" target="_self">Music Label</a>
+                        </li>
+                    </ul>
+                    <footer>
+                        <a target="_blank" href="">Instagram</a>
+                        <a target="_blank" href="">Spotify</a>
+                        <a target="_blank" href="">Youtube</a>
+                    </footer>
+                </nav>
+                <nav aria-hidden="true" data-reservation data-step="1">
+                    <ul>
+                        <li>
+                            <a data-place="mykonos" href="">Mykonos</a>
+                        </li>
+                        <li>
+                            <a data-place="bodrum" href="">Bodrum</a>
+                        </li>
+                    </ul>
+                    <div class="space-panel">
+                        <h3>Select a space</h3>
+                        <div class="spaceInfoTrigger">i</div>
+                        <div class="form-fields checkbox-group">
+                            <!-- MYKONOS -->
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_all" name="space" id="mykonos_all" data-venue="templatemykonosgroup">
+                                <label for="mykonos_all">All spaces</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_restaurant" name="space" id="mykonos_restaurant" data-venue="templatemykonosrestaurant">
+                                <label for="mykonos_restaurant">Restaurant</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_beach" name="space" id="mykonos_beach" data-venue="templatemykonosbeach">
+                                <label for="mykonos_beach">Beach</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_sunsetbeach" name="space" id="mykonos_sunsetbeach" data-venue="templatemykonossunsetbeach">
+                                <label for="mykonos_sunsetbeach">Sunset beach</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_terrace" name="space" id="mykonos_terrace" data-link="https://template.jotform.com/233413669858974">
+                                <label for="mykonos_terrace">Terrace</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_events" name="space" id="mykonos_events" data-link="https://template.jotform.com/233442723708355">
+                                <label for="mykonos_events">Private Event Request</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="mykonos">
+                                <input type="radio" data-space="mykonos_" name="space" id="mykonos_" data-link="https://www.sohohouse.com/de/houses/soho-roc-house">
+                                <label for="mykonos_">Soho Roc House</label>
+                            </div>
+                            <!-- BODRUM -->
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_all" name="space" id="bodrum_all" data-venue="templatebodrumgroup">
+                                <label for="bodrum_all">All spaces</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_restaurant" name="space" id="bodrum_restaurant" data-venue="templatebodrumrestaurant">
+                                <label for="bodrum_restaurant">Restaurant</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_terrace" name="space" id="bodrum_terrace" data-venue="templatebodrumterrace">
+                                <label for="bodrum_terrace">Terrace</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_beach" name="space" id="bodrum_beach" data-venue="templatebodrumbeach">
+                                <label for="bodrum_beach">Beach House</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_beachrestaurant" name="space" id="bodrum_beachrestaurant" data-venue="templatebodrumbeachrestaurant">
+                                <label for="bodrum_beachrestaurant">Beach House Restaurant</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_event" name="space" id="bodrum_event" data-link="https://template.jotform.com/233411589164357">
+                                <label for="bodrum_event">Private Event Request</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_Bungalows" name="space" id="bodrum_Bungalows" data-link="https://be.synxis.com/?Hotel=44624&amp;Chain=31688">
+                                <label for="bodrum_Bungalows">Bungalows</label>
+                            </div>
+                            <div class="form-field form-field-cb checkbox" data-place="bodrum">
+                                <input type="radio" data-space="bodrum_terracerituals" name="space" id="bodrum_terracerituals" data-link="https://template.com/program?place=bodrum">
+                                <label for="bodrum_terracerituals">Terrace Rituals</label>
+                            </div>
+                            <!--
+
+                            -->
+                        </div>
+                        <button id="sr-checkAvailability" class="checkAvailability button primary">Check availability</button>
+                        <button id="lk-checkAvailability" class="checkAvailability button primary">Check availability</button>
+                    </div>
+                    <div class="image-init">
+                        <img src="template-Reserve-Mykonos_007414383df240657a043f.jpg" alt="" data-step="1">
+                    </div>
+                    <div class="image-impression">
+                        <div class="spaceInfoControls">
+                            <span class="title">Information spaces</span>
+                            <span class="closer">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.248 10.927">
+                                    <path fill="currentcolor" d="M10.542 10.928L.322.708 1.027 0l10.22 10.22z" />
+                                    <path fill="currentcolor" d="M0 10.22L10.22 0l.708.707-10.22 10.22z" />
+                                </svg>
+                            </span>
+                            <div class="space-toggles">
+                                <!-- filled by JS -->
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_all">
+                            <img loading="lazy" class="lazyload" src="" alt="" title="" data-src="/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1.jpg" data-srcset="/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_160_213.jpg 160w,/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_320_426.jpg 320w,/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_480_639.jpg 480w,/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_768_1023.jpg 768w,/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_992_1321.jpg 992w,/assets/template-Navigation-Our-Places-Mykonos-2_005356ef2513166579bfd1_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2>All spaces</h2>-->
+                                <p>Check everywhere</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_restaurant">
+                            <img loading="lazy" class="lazyload" src="/Restaurant1400x1000-1_01434323e82513166571a085.jpg" alt="" title="" data-src="/assets/Restaurant1400x1000-1_01434323e82513166571a085.jpg" data-srcset="/assets/Restaurant1400x1000-1_01434323e82513166571a085_160_213.jpg 160w,/assets/Restaurant1400x1000-1_01434323e82513166571a085_320_426.jpg 320w,/assets/Restaurant1400x1000-1_01434323e82513166571a085_480_639.jpg 480w,/assets/Restaurant1400x1000-1_01434323e82513166571a085_768_1023.jpg 768w,/assets/Restaurant1400x1000-1_01434323e82513166571a085_992_1321.jpg 992w,/assets/Restaurant1400x1000-1_01434323e82513166571a085_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2>Restaurant</h2>-->
+                                <p>The beachside lair encompasses a sandy beach, open-plan restaurant, and sunset beach for our music rituals.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_beach">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d.jpg" alt="" title="" data-src="/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d.jpg" data-srcset="/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_160_213.jpg 160w,/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_320_426.jpg 320w,/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_480_639.jpg 480w,/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_768_1023.jpg 768w,/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_992_1321.jpg 992w,/assets/template-Navigation-Reservations-Beach_005356ef2513166579cc6d_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2>Beach</h2>-->
+                                <p>The beachside lair encompasses a sandy beach, open-plan restaurant, and sunset beach for our music rituals.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_sunsetbeach">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5.jpg" alt="" title="" data-src="/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5.jpg" data-srcset="/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_160_213.jpg 160w,/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_320_426.jpg 320w,/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_480_639.jpg 480w,/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_768_1023.jpg 768w,/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_992_1321.jpg 992w,/assets/template-Navigation-Reservations-Sunset-Beach_004a462f251316657b2eb5_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2>Sunset beach</h2>-->
+                                <p>The beachside lair encompasses a sandy beach, open-plan restaurant, and sunset beach for our music rituals.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_terrace">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2.jpg" alt="" title="" data-src="/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2.jpg" data-srcset="/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_160_213.jpg 160w,/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_320_426.jpg 320w,/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_480_639.jpg 480w,/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_768_1023.jpg 768w,/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_992_1321.jpg 992w,/assets/template-Navigation-Reservations-Terrace_005356ef2513166579ccd2_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_events">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd.jpg" alt="" title="" data-src="/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd.jpg" data-srcset="/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_160_213.jpg 160w,/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_320_426.jpg 320w,/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_480_639.jpg 480w,/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_768_1023.jpg 768w,/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_992_1321.jpg 992w,/assets/template-Navigation-Reservations-Event-Request_005356ef2513166579ccfd_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                            </div>
+                        </div>
+                        <div class="img" data-space="mykonos_">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f.jpg" alt="" title="" data-src="/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f.jpg" data-srcset="/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_160_213.jpg 160w,/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_320_426.jpg 320w,/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_480_639.jpg 480w,/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_768_1023.jpg 768w,/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_992_1321.jpg 992w,/assets/template-Navigation-Reservations-Soho-House_005356ef251316657a173f_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_all">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f.jpg" data-srcset="/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_160_213.jpg 160w,/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_320_426.jpg 320w,/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_480_639.jpg 480w,/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-All-Spaces_0553a6ef2513166579d21f_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>Experience template&rsquo; renowned beach concept at a beautiful new peninsula location in T&uuml;rkiye.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_restaurant">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a.jpg" data-srcset="/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Restaurant_05658b6ef2513166579d25a_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>The restaurant is a lively stage for convivial dining and an ideal perch from which to observe our stunning natural surroundings.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_terrace">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d.jpg" data-srcset="/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Terrace_05658b6ef2513166579d29d_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>The terrace is simultaneously a leisurely oasis seating with sunset views, a dancefloor, and a place for vibrant social gatherings.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_beach">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63.jpg" data-srcset="/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Beach_0025531c2513166579fb63_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>The Beach House overlooks the southern part of the Aegean Sea, offering sun loungers and private cabanas for our guests.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_beachrestaurant">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352.jpg" data-srcset="/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Beach-Restaurant_005356ef2513166579d352_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>The Beach House Restaurant draws inspiration from traditional Mediterranean tavernas, serving lighter plates with a focus on seafood.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_event">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2.jpg" alt="Gatherings template Mykonos" title="" data-src="/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2.jpg" data-srcset="/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Event-Request_05658b6ef2513166579d3b2_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>Book template for your private events and ceremonies.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_Bungalows">
+                            <img loading="lazy" class="lazyload" src="/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1.jpg" alt="" title="" data-src="/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1.jpg" data-srcset="/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_160_213.jpg 160w,/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_320_426.jpg 320w,/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_480_639.jpg 480w,/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_768_1023.jpg 768w,/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_992_1321.jpg 992w,/assets/template-Bodrum-Navigation-Suites_05658b6ef2513166579d3d1_1200_1598.jpg 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>Our Bungalows are a harmonious blend of thoughtful design and laid-back elegance, offering a unique retreat that captures the essence of template&rsquo; carefree spirit.</p>
+                            </div>
+                        </div>
+                        <div class="img" data-space="bodrum_terracerituals">
+                            <img loading="lazy" class="lazyload" src="/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708.png" alt="" title="" data-src="/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708.png" data-srcset="/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_160_213.png 160w,/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_320_426.png 320w,/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_480_639.png 480w,/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_768_1023.png 768w,/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_992_1321.png 992w,/assets/Screenshot2024-05-22at14.36.17_231b2ca3b7251316664de708_1200_1598.png 1200w" data-sizes="100vw" sizes="auto">
+                            <div class="text">
+                                <!--<h2></h2>-->
+                                <p>The beating, eclectic heart of template Bodrum, The Terrace is where we gather to dance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+                <main role="main" class="main clearfix">
+                    <div class="inner">
+                        <div class="modules">
+                            <div class="module module-hero mrgn-110 mrgn-0-if-last" data-basic-scroll="hero">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="site-title--hero" aria-hidden="true">
+                                            <span class="svg-wrap">
+                                                <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1010 142.6" width="1000" height="137">
+                                                    <path class="st0" d="M829.5 3.4c-33.6 0-59.4 28.9-59.4 66.2 0 37.5 25.8 66.4 59.4 66.4S889 107.1 889 69.6c0-37.3-25.9-66.2-59.5-66.2zm0 123.3c-23.9 0-35.9-24-35.9-57.1 0-33 12-56.9 35.9-56.9s35.9 23.9 35.9 56.9-12 57.1-35.9 57.1zM692.3 7.3l6.6 14.1v96.2l-6.3 14.4v1.8h34.2V132l-6.1-14.4V21.5l5.8-14.1V5.5h-34.2v1.8zm-86.6-1.8h-47.9v1.8l9.2 12.6v99.6l-8.1 12.6v1.8h38.4V132l-8.5-12.6V84.9l1.8-2h15.2c18.1 0 44.4-5.7 44.4-38.8-.1-33-26.4-38.6-44.5-38.6zm-5.3 68.1h-9.8l-1.8-2V16.8l1.8-2h9.8c18.4 0 27.9 7.7 27.9 29.3s-9.5 29.5-27.9 29.5zm-114.6 6.5l-9.8-2.6c16.3-3 32.5-14.2 32.5-36.2 0-30.9-26.2-35.7-39.6-35.7H415v1.8l7.4 12.6v99.6l-6.9 12.6v1.8h36.9v-1.8l-8.2-12.6V80.4l1.8-2h12.9l25.5 41.4 15 14 16.6 6.7 1.5-1.2-29-57.3c-.5-1-1.5-1.8-2.7-1.9zm-39.8-11l-1.8-2V16.8l1.8-2h17.3c13.1 0 23.4 9.2 23.4 27.5S476.7 69 463.3 69H446zM316.8 3.4c-33.6 0-59.4 28.9-59.4 66.2 0 37.5 25.8 66.4 59.4 66.4s59.4-28.9 59.4-66.4c0-37.3-25.8-66.2-59.4-66.2zm0 123.3c-23.9 0-35.9-24-35.9-57.1 0-33 12-56.9 35.9-56.9s35.9 23.9 35.9 56.9c-.1 33-12 57.1-35.9 57.1zm-133.9 0c-22.8 0-36.5-21.2-36.5-57.1 0-32.5 11.5-56.9 36.5-56.9 17.9 0 27 15.3 30.5 29.2h3.2V11.8c-10.5-6.3-24.4-8.4-33.1-8.4-33.8 0-60.7 28.9-60.7 66.2 0 39.8 21.8 66.4 60.1 66.4 19.9 0 35-11.5 45.7-37.9l-5-3.9c-11 22.8-23.4 32.5-40.7 32.5zm-155-93.3c0-13.8 9.4-20.6 19.9-20.6 14.5 0 25 11.8 27.3 28.5h3.7V11.6C69 5.5 58 3.4 47.2 3.4c-17.3 0-40.7 9.2-40.7 33.7 0 48.3 58.1 33.8 60.2 63.7.9 12-5 25.8-21 25.8-22.8 0-32.1-21-37.1-44.1h-5v35.4c9.2 12.4 27.3 18.1 43 18.1 25.8 0 42.1-17.4 42.1-40.2 0-44-60.8-32.5-60.8-62.4zm917.8.8c0-13.8 9.4-20.6 19.9-20.6 14.5 0 25 11.8 27.3 28.5h3.7V12.4c-9.8-6.1-20.8-8.3-31.7-8.3-17.3 0-40.7 9.2-40.7 33.7 0 48.3 58.1 33.8 60.2 63.7.9 12-5 25.8-21 25.8-22.8 0-32.1-21-37.1-44.1h-5v35.4c9.2 12.4 27.3 18.1 43 18.1 25.8 0 42.1-17.4 42.1-40.2.1-43.9-60.7-32.4-60.7-62.3z"></path>
+                                                </svg>
+                                            </span>
+                                        </div>
+                                        <div class="copy">
+                                            <p class="copy-1 hdln-26">A new chapter unfolds in</p>
+                                            <p class="copy-2 cpy-35 cpy-alt">
+                                                <span>Bodrum, TÜRKİYE</span>
+                                                <span> June 2024</span>
+                                            </p>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <img src="images/img13.png" />
+                                <img src="images/img4.png" style="aspect-ratio: 2892 / 1622;" alt="" loading="lazy" width="2892" height="1622">
+                            </div>
+                            <div class="module module-large-copy mrgn-110">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <p class="cpy-35 cpy-alt-d">The moment has come for template to embark on a new journey. Join us as we take our inspirational gatherings to new creative heights and to a sublime natural peninsula in Bodrum</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-three-portrait-images module-full-width mrgn-110" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img6.png" style="aspect-ratio: 600 / 900;" alt="" loading="lazy" width="600" height="900">
+                                                    </div>
+                                                </div>
+                                                <figcaption class="cpy-14 cpy-alt">Immersive experiences and artistic expression align in new ways to unleash individual and collective inspiration through art, music, talks, sensory rituals and more </figcaption>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img7.png" style="aspect-ratio: 960 / 1380;" alt="" loading="lazy" width="960" height="1380">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                            <figure class="col-3" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img8.png" style="aspect-ratio: 960 / 1380;" alt="" loading="lazy" width="960" height="1380">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <section class="module module-video-teaser module-full-width mrgn-110">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1">
+                                                <div class="video">
+                                                    <video type="video/mp4" src="videos/video.mp4" playsinline autoplay muted loop oncontextmenu="return false;"></video>
+                                                </div>
+                                                <figcaption class="cpy-14 cpy-alt">Dance is the hidden language of the soul — Martha Graham </figcaption>
+                                            </figure>
+                                            <div class="col-2">
+                                                <div class="kicker cpy-11 cpy-mono">/ Opening June 2024</div>
+                                                <h2 class="headline hdln-56">A new chapter unfolds</h2>
+                                                <div class="wysiwyg cpy-18">
+                                                    <p>Here, at the symbolic crossroads of East and West, we have found a new home for our growing community. A place where we can play, connect, and thrive. Undisturbed. Our new location unravels the full template experience, from shared celebration to soulful dining and wellbeing.</p>
+                                                    <p>Join us as we venture beyond Greek shores — going deeper into our inner gardens and higher in our collective inspiration with a seasonal program of revolving artist residencies, immersive live performances, and healing rituals. And for those who wish to extend the moment into memorable days and nights, we have added 12 stunning private bungalows to make our new home yours.</p>
+                                                </div>
+                                                <div class="btn-set">
+                                                    <a href="#" class="btn btn-a btn-reserve-now" data-venue="templatebodrumgroup" id="bodrum_all_3" onclick="reservation.open();reservation.selectPlace('bodrum')">
+                                                        <span class="inner">
+                                                            <span class="wrap">
+                                                                <span class="label">
+                                                                    <span>Reserve now</span>
+                                                                </span>
+                                                            </span>
+                                                        </span>
+                                                    </a>
+                                                    <a href="#" onclick="contentBodrum()" class="btn btn-b">
+                                                        <span class="inner">
+                                                            <span class="wrap">
+                                                                <span class="label">
+                                                                    <span>Stay tuned</span>
+                                                                </span>
+                                                            </span>
+                                                        </span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="caption" aria-hidden="true">
+                                            <figcaption class="cpy-14 cpy-alt">Dance is the hidden language of the soul — Martha Graham </figcaption>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <div class="module module-two-images module-full-width mrgn-110" data-layout="portrait|landscape" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img9.png" style="aspect-ratio: 600 / 900;" alt="" loading="lazy" width="600" height="900">
+                                                    </div>
+                                                </div>
+                                                <figcaption class="cpy-14 cpy-alt">Damian Lazarus – a headline artist and highlight for the upcoming 2024 program </figcaption>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img10.png" style="aspect-ratio: 1680 / 1220;" alt="" loading="lazy" width="1680" height="1220">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-large-image-with-ticker module-full-width mrgn-110 mrgn-0-if-last" data-basic-scroll="parallax-y">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="marquees cpy-14 cpy-alt">
+                                            <div class="marquee-1">
+                                                <div class="marquee" data-marquee>
+                                                    <div class="marquee-inner" data-marquee-inner>
+                                                        <div data-marquee-content>
+                                                            <ul>
+                                                                <li>Beachfront and Indoor Restaurants</li>
+                                                                <li>The Ritual Space</li>
+                                                                <li>12 Private Bungalows</li>
+                                                                <li>The Terrace</li>
+                                                                <li>Clubhouse & Bar</li>
+                                                                <li>template Beach House</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="marquee-2">
+                                                <div class="marquee" data-marquee>
+                                                    <div class="marquee-inner" data-marquee-inner>
+                                                        <div data-marquee-content>
+                                                            <ul>
+                                                                <li>The Terrace</li>
+                                                                <li>Beachfront and Indoor Restaurants</li>
+                                                                <li>The Ritual Space</li>
+                                                                <li>template Beach House</li>
+                                                                <li>Clubhouse & Bar</li>
+                                                                <li>12 Private Bungalows</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <figure>
+                                            <div style="background-image: url('images/img16.png');"></div>
+                                            <img src="images/img16.png" style="aspect-ratio: 2880 / 1783;" alt="" loading="lazy" width="2880" height="1783">
+                                        </figure>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-two-images module-full-width mrgn-110" data-layout="landscape|portrait" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img12.png" style="aspect-ratio: 600 / 900;" alt="" loading="lazy" width="600" height="900">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img11.png" style="aspect-ratio: 1680 / 1220;" alt="" loading="lazy" width="1680" height="1220">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-large-copy mrgn-110">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <p class="cpy-35 cpy-alt-d">Gathered around a communal table at template, we weave memories, embrace cultural flavors, and share our lives.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-two-images-b mrgn-110" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img13.png" style="aspect-ratio: 840 / 1140;" alt="" loading="lazy" width="840" height="1140">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img14.png" style="aspect-ratio: 950 / 840;" alt="" loading="lazy" width="950" height="840">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-full-bleed-copy has-no-button mrgn-110 mrgn-0-if-last" data-basic-scroll="parallax-y">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="copy-wrap">
+                                            <div class="headline hdln-70">A Space to Stay Close By</div>
+                                            <p class="copy cpy-14 cpy-alt">Fully immerse yourself into the template experience. our bespoke private bungalows’ allow you to relax and recharge, while staying a stone’s throw away from our vibrant community spaces and gatherings.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figure aria-hidden="true">
+                                    <img src="images/img17.png" style="aspect-ratio: 2880 / 1620;" alt="" loading="lazy" width="2880" height="1620">
+                                </figure>
+                            </div>
+                            <div class="module module-two-images-d module-full-width mrgn-110" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img20.png" style="aspect-ratio: 840 / 610;" alt="" loading="lazy" width="840" height="610">
+                                                    </div>
+                                                </div>
+                                                <figcaption class="cpy-14 cpy-alt">Deepen your journey in our iconic hideaways </figcaption>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img21.png" style="aspect-ratio: 1680 / 1220;" alt="" loading="lazy" width="1680" height="1220">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-large-copy mrgn-110">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <p class="cpy-35 cpy-alt-d">EMBRACING THE template EXPERIENCE MEANS KNOWING WHEN TO SLOW DOWN, AND LET A MEMORABLE MOMENT STRETCH OUT INTO AN INDULGENT WEEK.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="module module-two-images-c mrgn-110" data-basic-scroll="parallax-y" data-ios>
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <figure class="col-1" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img22.png" style="aspect-ratio: 960 / 1380;" alt="" loading="lazy" width="960" height="1380">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                            <figure class="col-2" data-ios-item>
+                                                <div class="image">
+                                                    <div class="zoom-image">
+                                                        <img src="images/img18.png" style="aspect-ratio: 960 / 1380;" alt="" loading="lazy" width="960" height="1380">
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <section class="module module-slider-teaser mrgn-110" data-splide-position="start">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="col-set">
+                                            <div class="col-1">
+                                                <div class="slider" data-touch-scroll="true">
+                                                    <div class="splide">
+                                                        <div class="splide__track">
+                                                            <ul class="splide__list">
+                                                                <li class="splide__slide">
+                                                                    <figure>
+                                                                        <img src="images/img23.png" style="aspect-ratio: 1680 / 1120;" alt="" loading="lazy" width="1680" height="1120">
+                                                                    </figure>
+                                                                </li>
+                                                                <li class="splide__slide">
+                                                                    <figure>
+                                                                        <img src="images/img23.png" style="aspect-ratio: 1680 / 1120;" alt="" loading="lazy" width="1680" height="1120">
+                                                                    </figure>
+                                                                </li>
+                                                                <li class="splide__slide">
+                                                                    <figure>
+                                                                        <img src="images/img23.png" style="aspect-ratio: 1680 / 1120;" alt="" loading="lazy" width="1680" height="1120">
+                                                                    </figure>
+                                                                </li>
+                                                                <li class="splide__slide">
+                                                                    <figure>
+                                                                        <img src="images/img23.png" style="aspect-ratio: 1680 / 1120;" alt="" loading="lazy" width="1680" height="1120">
+                                                                    </figure>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="slider-navigation">
+                                                    <div class="slider-nav">
+                                                        <button type="button" class="btn-prev" aria-label="Previous image">
+                                                            <span aria-hidden="true" style="--icon-width: 22; --icon-width-px: 22px;">
+                                                                <svg data-name="Gruppe 5645" xmlns="http://www.w3.org/2000/svg" width="22" height="11" viewbox="0 0 21.865 10.822">
+                                                                    <path data-name="Pfad 13180" d="M21.865 6.112v-1.3H5.579L9.456 0a4.452 4.452 0 0 0-1.362.219C5.42 1.906 2.77 3.632 0 5.419c2.769 1.787 5.42 3.515 8.1 5.2a4.221 4.221 0 0 0 1.348.2l-3.8-4.71z"></path>
+                                                                </svg>
+                                                            </span>
+                                                        </button>
+                                                        <button type="button" class="btn-next" aria-label="Next image">
+                                                            <span aria-hidden="true" style="--icon-width: 22; --icon-width-px: 22px;">
+                                                                <svg data-name="Gruppe 5644" xmlns="http://www.w3.org/2000/svg" width="22" height="11" viewbox="0 0 21.865 10.822">
+                                                                    <path data-name="Pfad 13180" d="M0 6.112v-1.3h16.286L12.409 0a4.452 4.452 0 0 1 1.362.219c2.674 1.687 5.324 3.413 8.094 5.2-2.769 1.787-5.42 3.515-8.1 5.2a4.22 4.22 0 0 1-1.348.2l3.8-4.71z"></path>
+                                                                </svg>
+                                                            </span>
+                                                        </button>
+                                                    </div>
+                                                    <ul class="slider-pages">
+                                                        <li>
+                                                            <button type="button" class="btn-slide-page current" aria-label="Go to image 1"></button>
+                                                        </li>
+                                                        <li>
+                                                            <button type="button" class="btn-slide-page" aria-label="Go to image 2"></button>
+                                                        </li>
+                                                        <li>
+                                                            <button type="button" class="btn-slide-page" aria-label="Go to image 3"></button>
+                                                        </li>
+                                                        <li>
+                                                            <button type="button" class="btn-slide-page" aria-label="Go to image 4"></button>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="col-2">
+                                                <div class="kicker cpy-11 cpy-mono">/ Private Bungalows</div>
+                                                <h2 class="headline hdln-56">Stay with us</h2>
+                                                <div class="wysiwyg cpy-18">
+                                                    <p>Whether you wish to deepen your template experience or simply retreat into a mindful hideaway, our private suites will give you that space. Besides their contemporary design, stunning interiors, green islands and endless sea views, each template Bungalow is also equipped with a private pool and a spacious terrace for your own inspired moments and daytime rituals.</p>
+                                                    <p>Come with your own tribe or join our shared celebration, dance under the open sky, and stay.</p>
+                                                </div>
+                                                <div class="btn-set">
+                                                    <a href="https://be.synxis.com/?Hotel=44624&Chain=31688" class="btn btn-a" target="_blank" rel="nofollow noopener">
+                                                        <span class="inner">
+                                                            <span class="wrap">
+                                                                <span class="label">
+                                                                    <span>Book now</span>
+                                                                </span>
+                                                            </span>
+                                                        </span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <div class="module module-full-bleed-copy has-no-button mrgn-0 mrgn-0-if-last" data-basic-scroll="parallax-y">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="copy-wrap">
+                                            <div class="headline hdln-70">A Ritual Space for Our Inner Gardens</div>
+                                            <p class="copy cpy-14 cpy-alt">WELCOME TO OUR CONTEMPORARY TEMPLE FOR SERENITY AND TRANSCENDENCE. THIS IS A SACRED SPACE FOR CONNECTION — WHERE WELLBEING RITUALS MEET CREATIVE EXPERIMENTATION.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figure aria-hidden="true">
+                                    <img src="images/img24.png" style="aspect-ratio: 2880 / 1620;" alt="" loading="lazy" width="2880" height="1620">
+                                </figure>
+                            </div>
+                            <section class="module module-gallery module-full-width mrgn-0 mrgn-0-if-last" data-basic-scroll="parallax-y">
+                                <div class="module-inner">
+                                    <div class="module-wrap">
+                                        <div class="copy-wrap">
+                                            <div class="wysiwyg cpy-18">
+                                                <p>Cultivating our inner gardens is a daily practice of self-discovery, mindfulness and awe on a lifelong journey toward outer awareness and inner peace. This is the journey we invite you on at our Ritual Space. Combining ancient healing methods with modern knowledge and creative practices, our wellbeing program seeks ever deeper pathways through body, mind and multi-sensory experiences that connect us to the source, and to each other.</p>
+                                            </div>
+                                        </div>
+                                        <div class="images">
+                                            <figure class="left-image-1">
+                                                <img src="images/img27.png" style="aspect-ratio: 820 / 1120;" alt="" loading="lazy" width="820" height="1120">
+                                            </figure>
+                                            <figure class="left-image-2">
+                                                <img src="images/img28.png" style="aspect-ratio: 480 / 640;" alt="" loading="lazy" width="480" height="640">
+                                            </figure>
+                                            <figure class="right-image-1">
+                                                <img src="images/img29.png" style="aspect-ratio: 480 / 640;" alt="" loading="lazy" width="480" height="640">
+                                            </figure>
+                                            <figure class="right-image-2">
+                                                <img src="images/img30.png" style="aspect-ratio: 660 / 440;" alt="" loading="lazy" width="660" height="440">
+                                            </figure>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figure aria-hidden="true">
+                                    <img src="images/img25.png" style="aspect-ratio: 3551 / 2200;" alt="" loading="lazy" width="3551" height="2200">
+                                </figure>
+                            </section>
+                            <a id="contentBodrum" />
+                            <section class="m_020_newsletter bg-transparent " style="background-image: url('images/img26.png');">
+                                <div class="inner-section">
+                                    <h2>Join the Community</h2>
+                                    <div class="text">
+                                        <p>Sign up to follow the template journey to new shores, receive inner-circle updates and special offers. Or be the first to hear about the latest releases and goings-on inside the template Music label.</p>
+                                    </div>
+                                    <form action="" target="_blank" method="post">
+                                        <div class="form-fields checkbox-group">
+                                            <div class="form-field form-field-cb checkbox">
+                                                <input type="checkbox" name="tag_1" id="tag_global" value="4640712" checked disabled>
+                                                <label for="tag_global">template World</label>
+                                            </div>
+                                            <div class="form-field form-field-cb checkbox">
+                                                <input type="checkbox" name="tag_2" id="tag_music" value="4640704">
+                                                <label for="tag_music">Music Label</label>
+                                            </div>
+                                        </div>
+                                        <div class="inline-form">
+                                            <div class="form-field">
+                                                <input type="email" id="mce-EMAIL" name="EMAIL" required placeholder="">
+                                                <label for="mce-EMAIL">Email Address*</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="text" id="mce-FNAME" name="FNAME" required placeholder="">
+                                                <label for="mce-FNAME">First name*</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="text" id="mce-LNAME" name="LNAME" required placeholder="">
+                                                <label for="mce-LNAME">Last name*</label>
+                                            </div>
+                                        </div>
+                                        <input type="hidden" name="tags" value="4640712">
+                                        <div aria-hidden="true" style="position: absolute; left: -5000px;">
+                                            <input type="text" name="b_ac5c546c7d7e01d47026008f4_1d17332900" tabindex="-1" value="">
+                                        </div>
+                                        <div class="form-field form-field-cb checkbox gdpr">
+                                            <input type="checkbox" id="gdpr_301" name="gdpr[301]" value="Y" required>
+                                            <label for="gdpr_301">I have read and understood the Privacy Policy of template and agree to the Terms of Use.*</label>
+                                        </div>
+                                        <input type="submit" class="button" name="subscribe" value="SUBSCRIBE" />
+                                        <p class="text-small text-grey"> *required </p>
+                                    </form>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </main>
+                <footer class="dark ">
+                    <div class="inner-section">
+                        <div class="footer">
+                            <div class="content_text">
+                                <div class="footerlogo">
+                                    <a href="/">
+                                        <img src="images/logo.png" alt="Logo">
+                                    </a>
+                                </div>
+                                <h2></h2>
+                                <p>template is a gathering place where free spirits, artists, and changemakers come together to celebrate, collaborate, and recalibrate to the cadence of nature and the beat of our times.</p>
+                                <div class="social flex">
+                                    <a href="" title="Instagram" target="_blank"> Instagram </a>
+                                    <a href="" title="Spotify" target="_blank"> Spotify </a>
+                                    <a href="" title="LinkedIn" target="_blank"> LinkedIn </a>
+                                    <a href="" title="YouTube" target="_blank"> YouTube </a>
+                                </div>
+                            </div>
+                            <div class="footer_main flex">
+                                <div class="footer_col">
+                                    <a href="" target="_self" title="" class="">Mykonos</a>
+                                    <a href="" target="_self" title="" class="">Bodrum</a>
+                                    <a href="" target="_blank" title="" class=""> Where to find us </a>
+                                    <a href="" target="_self" title="" class="morespace">Private Events Bodrum</a>
+                                    <a href="" target="_self" title="" class="">Program</a>
+                                    <a href="" target="_self" title="" class="">Stories</a>
+                                    <a href="" target="_self" title="" class="">template Music Label</a>
+                                </div>
+                                <div class="footer_col">
+                                    <a href="" target="_self" title="" class="">Contact</a>
+                                    <a href="/press" target="_self" title="" class="">Press</a>
+                                    <a href="" target="_self" title="" class="">Careers</a>
+                                    <a href="" target="_blank" title="" class="morespace">Soho Roc House</a>
+                                    <a href="" target="_self" title="" class="">Terms of Use</a>
+                                    <a href="" target="_self" title="" class="">Privacy Policy</a>
+                                    <a href="" target="_self" title="Room Bookings Privacy Policy" class="">Room Bookings Privacy Policy</a>
+                                    <a href="" target="_self" title="" class="">Cookie Policy</a>
+                                </div>
+                            </div>
+                            <div class="copyright text-nonserif">
+                                <p>template 2024 | All rights reserved</p>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+            <div class="transitioner">
+                <div>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <script src="scripts/jquery.js"></script>
+        <script src="scripts/modernizr.js"></script>
+        <script src="scripts/js.js"></script>
+        <script>
+            window.onload = () => {
+                console.clear();
+            }
+        </script>
+    </div>
+</body>
+</html>

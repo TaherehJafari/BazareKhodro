@@ -1,0 +1,171 @@
+﻿.owl-carousel .owl-wrapper:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.owl-carousel {
+    display: none;
+    position: relative;
+    width: 100%;
+    -ms-touch-action: pan-y;
+    margin-bottom: 10px;
+    border: 1px solid #e3e3e3;
+    padding: 5px;
+    box-shadow: 0 1px 10px 0 #c2c2c2
+}
+
+    .owl-carousel .owl-wrapper {
+        display: none;
+        position: relative;
+        -webkit-transform: translate3d(0,0,0)
+    }
+
+    .owl-carousel .owl-wrapper-outer {
+        overflow: hidden;
+        position: relative;
+        width: 100%
+    }
+
+        .owl-carousel .owl-wrapper-outer.autoHeight {
+            -webkit-transition: height 500ms ease-in-out;
+            -moz-transition: height 500ms ease-in-out;
+            -ms-transition: height 500ms ease-in-out;
+            -o-transition: height 500ms ease-in-out;
+            transition: height 500ms ease-in-out
+        }
+
+    .owl-carousel .owl-item {
+        float: left
+    }
+
+.owl-controls .owl-page, .owl-controls .owl-buttons div {
+    cursor: pointer
+}
+
+.owl-controls {
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: rgba(0,0,0,0)
+}
+
+.grabbing {
+    cursor: url(grabbing.png) 8 8,move
+}
+
+.owl-carousel .owl-wrapper, .owl-carousel .owl-item {
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    -ms-backface-visibility: hidden;
+    -webkit-transform: translate3d(0,0,0);
+    -moz-transform: translate3d(0,0,0);
+    -ms-transform: translate3d(0,0,0)
+}
+
+.post-slide {
+    background: #fff
+}
+
+    .post-slide .post-img {
+        position: relative;
+        float: right;
+        width: 50%;
+        height: auto
+    }
+
+    .post-slide .over-layer {
+        background: rgba(0,0,0,0.6);
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        opacity: 0;
+        cursor: pointer;
+        transition: opacity .3s ease 0
+    }
+
+        .post-slide .over-layer:after {
+            color: #fff;
+            content: "+";
+            font-size: 52px;
+            position: absolute;
+            top: 31%;
+            left: 42%
+        }
+
+    .post-slide .post-img:hover .over-layer {
+        opacity: 1
+    }
+
+    .post-slide .post-img img {
+        width: 100%;
+        height: auto;
+        max-height: 300px
+    }
+
+    .post-slide .post-review {
+        float: right;
+        padding: 0 10px;
+        width: 50%;
+        text-align: center
+    }
+
+    .post-slide .post-title a {
+        color: #3498db;
+        font-size: 20px;
+        font-weight: 700;
+        display: block;
+        text-transform: capitalize;
+        transition: color .3s ease;
+        direction: rtl
+    }
+
+.post-title > a:hover {
+    text-decoration: none;
+    color: #333
+}
+
+.post-slide .post-date {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 17px
+}
+
+.post-description {
+    color: #333;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: right
+}
+
+.owl-pagination {
+    margin-top: 5px
+}
+
+.owl-theme .owl-controls .owl-page.active span, .owl-theme .owl-controls.clickable .owl-page:hover span {
+    background: #3498db
+}
+
+@media only screen and (max-width: 990px) {
+    .post-slide .over-layer:after {
+        top: 39%;
+        left: 45%
+    }
+}
+
+@media only screen and (max-width: 640px) {
+    .post-slide .post-img {
+        width: 100%
+    }
+
+    .post-slide .post-review {
+        width: 100%;
+        padding: 10px
+    }
+}

@@ -1,0 +1,442 @@
+﻿
+
+@font-face {
+    font-family: 'BYekan';
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'), url('/Themes/Public/Fonts/BYekan.woff')format('woff'), url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+
+@font-face {
+    font-family: 'IranNastaliq';
+    src: url('/Themes/Public/Fonts/IranNastaliq.ttf')format('truetype');
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    font-family: BYekan;
+    color: #222;
+    line-height: 30px;
+    font-size: 14px;
+    background: url(/Themes/Temp123/images/body.png);
+}
+
+.noPad {
+    padding: 0px;
+}
+
+.fix-h {
+    min-height: 600px;
+}
+
+.rmm-toggled-title {
+    display: block !important;
+}
+
+a {
+    cursor: pointer;
+}
+
+#slides a {
+    cursor: default !important;
+}
+/*.slider-home #slider,.slider-home #slider img{
+    height:350px !important;
+}*/
+
+.rmm.style ul {
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.15) !important;
+}
+
+    .rmm.style ul li:hover {
+        background: #f7941d !important;
+    }
+
+        .rmm.style ul li:hover a {
+            color: #2958a0 !important;
+        }
+
+    .rmm.style ul ul li {
+        border-top: 0px solid #6B727C !important;
+        background: #f7941d;
+        color: #fff !important;
+    }
+
+    .rmm.style ul li:hover ul li a {
+        color: #555 !important;
+    }
+
+    .rmm.style ul ul li {
+        border-bottom: 1px solid #bdc5ca !important;
+    }
+
+        .rmm.style ul ul li a:hover {
+            background: rgb(229, 131, 13) !important;
+            color: #fff !important;
+        }
+
+.rmm-toggled-button {
+    background: #7f7f7f;
+}
+
+.rmm.style .rmm-mobile li {
+    background: #f7941d !important;
+}
+
+.rmm ul {
+    background: none !important;
+}
+
+.rmm.style ul li a {
+    padding: 1px 15px !important;
+    color: #000 !important;
+    font-weight: normal !important;
+    font-size: 17px !important;
+    position: relative;
+}
+
+.zoominner img, .zoomContainer {
+    height: 300px !important;
+    width: 300px !important;
+}
+
+.zoomWindowContainer {
+    width: 100%;
+}
+
+.my_header_links {
+    padding-right: 0px;
+    margin-bottom: 0px
+}
+
+.slides-pagination {
+    display: none;
+}
+
+.nivo-caption {
+    /*left:50% !important;
+    transform: translateX(-50%);
+    top:40% !important;*/
+    width: 50% !important;
+    background: none !important;
+    opacity: 1 !important;
+    text-align: center;
+    font-size: 32px;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: 25%;
+}
+
+.theme-default .nivoSlider {
+    margin-bottom: 0px !important;
+}
+
+.nivo-controlNav {
+    display: none;
+}
+
+footer {
+    width: 100%;
+    float: right;
+    padding: 20px 0 0;
+    color: #fff;
+    font-size: 14px;
+    line-height: 26px;
+    background: url(/Themes/Temp123/images/footer.jpg);
+    background-size: cover;
+    min-height: 170px;
+}
+
+    footer .menu-block {
+        text-align: right;
+    }
+
+        footer .menu-block a {
+            color: #fff;
+        }
+
+            footer .menu-block a:hover {
+                text-decoration: none;
+            }
+
+        footer .menu-block h3 {
+            border-bottom: 1px solid;
+            font-size: 18px;
+            margin: 0;
+            padding: 10px 0;
+        }
+
+        footer .menu-block h4 {
+            font-size: 15px;
+            margin: 15px;
+        }
+
+.info-footer {
+    background-color: #f7941d;
+    font-size: 14px;
+    text-align: center;
+    color: #000;
+}
+
+.my_header_links ul li a {
+    font-size: 13px;
+    padding: 6px 10px !important;
+}
+
+#header_top a {
+    color: #fff !important;
+}
+
+    #header_top a:hover {
+        text-decoration: none;
+    }
+
+.rmm.style {
+    margin: 0 auto;
+}
+
+.product_titlepr {
+    background: #2958a0 !important;
+    color: #fff !important;
+    padding: 0px 10px !important;
+}
+
+.product_details {
+    padding: 0px !important;
+    font-size: 14px !important;
+}
+
+.off-color {
+    font-size: 14px !important;
+}
+
+#header_top ul li a {
+    padding: 2px 3px 0 !important;
+    font-size: 12px;
+}
+
+.divRegister li a {
+    font-size: 16px !important;
+}
+
+.divRegister {
+    padding-top: 50px;
+    padding-left: 15px;
+}
+
+.panel-primary > .panel-heading {
+    background-color: #2958a0 !important;
+    border-color: #2958a0 !important;
+    padding: 2px 15px !important;
+}
+
+header {
+    background: #0099cc;
+    min-height: 100px;
+}
+
+.pd-logo {
+    padding: 5px 50px;
+}
+
+.logo-txt {
+    padding-top: 20px;
+    text-align: center;
+    color: #fff;
+    font-family: IranNastaliq;
+    line-height: 1.5em;
+    font-size: 18px;
+}
+
+.orange {
+    background: #f7941d;
+}
+
+.vdcr-item.product-item {
+    padding: 30px 18px 0;
+}
+
+.show_image img {
+    border-radius: 35px 35px 0 0 !important;
+    -webkit-border-radius: 35px 35px 0 0 !important;
+    -moz-border-radius: 35px 35px 0 0 !important;
+    -ms-border-radius: 35px 35px 0 0 !important;
+    -o-border-radius: 35px 35px 0 0 !important;
+    padding: 0 !important;
+    height: 200px !important;
+}
+
+.show_image {
+    border: 0px solid !important;
+    border-radius: 35px 35px 0 0 !important;
+    -webkit-border-radius: 35px 35px 0 0 !important;
+    -moz-border-radius: 35px 35px 0 0 !important;
+    -ms-border-radius: 35px 35px 0 0 !important;
+    -o-border-radius: 35px 35px 0 0 !important;
+}
+
+.vdcr-item.product-item .title {
+    border-radius: 0px 0px 35px 35px !important;
+    -webkit-border-radius: 0px 0px 35px 35px !important;
+    -moz-border-radius: 0px 0px 35px 35px !important;
+    -ms-border-radius: 0px 0px 35px 35px !important;
+    -o-border-radius: 0px 0px 35px 35px !important;
+}
+
+.vdcr-item.product-item .title {
+    background: #f7941d !important;
+    padding: 4px 0 !important;
+    min-height: 34px;
+}
+
+.content {
+    width: 100%;
+    float: right;
+    border: 2px solid #5f5f5f;
+    border-radius: 35px;
+}
+
+.vdcr-item .content:hover {
+    animation: ease-in pulse 1s;
+}
+
+.title a {
+    color: #fff;
+}
+
+    .title a:hover {
+        text-decoration: none;
+    }
+
+.slides, .slides2 {
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    background: #fff;
+}
+
+.slidesjs-pagination {
+    padding: 0;
+}
+
+marquee {
+    max-height: 200px;
+}
+
+.title-news {
+    background: #f7941d;
+    color: #fff;
+    border-radius: 35px 35px 0 0;
+    text-align: center;
+}
+
+.log .content {
+    background: #fff;
+    border-radius: 0 0 35px 35px;
+    border: 0px;
+    box-shadow: 0px 1px 8px 2px #ccc;
+    margin-bottom: 20px;
+    min-height: 240px;
+}
+
+.log .product_title_top {
+    display: none;
+}
+
+.title-box {
+    background: #f7941d;
+    color: #fff;
+    border-radius: 35px 35px 0 0;
+    text-align: center;
+    font-size: 24px;
+    padding: 8px;
+}
+
+.body-box {
+    background: #fff;
+    border-radius: 0 0 35px 35px;
+    border: 0px;
+    box-shadow: 0px 1px 8px 2px #ccc;
+    margin-bottom: 20px;
+    min-height: 240px;
+}
+
+.title-news h3 {
+    margin: 10px;
+}
+
+.Poll {
+    padding: 15px 0;
+}
+
+.hr {
+    border-bottom: 1px solid;
+    padding-bottom: 9px;
+}
+
+.news {
+    padding: 0 !important;
+}
+
+.lblNewsSummaryTitle {
+    font-size: 14px !important;
+}
+
+.news a {
+    color: #333;
+}
+
+.white {
+    color: #fff;
+}
+
+.titr-pg {
+    background: url('/Themes/Temp123/images/titr.png') !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% 100% !important;
+    height: 65px !important;
+    color: #14708f !important;
+    text-shadow: 3px 3px 2px #cfcccc !important;
+    padding-right: 25px;
+    text-align: inherit !important;
+}
+
+.title-Menu h1 span {
+    text-align: inherit !important;
+}
+
+.title-Menu h1 {
+    font-size: 24px !important;
+}
+
+@media(max-width:786px) {
+    .divRegister {
+        padding: 0;
+    }
+
+    .pd-logo {
+        padding: 5px;
+    }
+
+    .logo-txt {
+        padding: 20px 0 5px;
+    }
+}
+
+@media(max-width:425px) {
+    .nivo-caption {
+        /*top:20% !important;*/
+        width: 100% !important;
+        font-size: 18px;
+    }
+
+    .zoominner img, .zoomContainer {
+        height: 230px !important;
+    }
+
+    .logo-txt {
+        font-size: 14px;
+    }
+}

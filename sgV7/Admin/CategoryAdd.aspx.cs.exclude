@@ -1,0 +1,246 @@
+﻿using System;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Data;
+using Portal;
+using System.Drawing.Imaging;
+using System.Configuration;
+
+public partial class Admin_Category : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["Admin"] == null)
+        {
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            return;
+        } 
+        if (!IsPostBack)
+        {
+            if (Request.QueryString["Id"] != "0")
+                BindData();
+            else
+                GetSizeImage();
+        }
+    }
+
+    public void BindData()
+    {
+        DataTable Dt_Category = Category.SelectRow(Convert.ToInt32(Request.QueryString["Id"]));
+        if (Dt_Category.Rows.Count > 0)
+        {
+
+            txtTitle.Text = Function.GetNullString(Dt_Category.Rows[0]["Title"]);
+            txtKeyword.Text = Function.GetNullString(Dt_Category.Rows[0]["Keyword"]);
+           if (Dt_Category.Rows[0]["Image"] != DBNull.Value)
+            {
+                hfImagename.Value = Dt_Category.Rows[0]["Image"].ToString();
+                btnDeleteImage.Visible = true;
+                ProductImage.ImageUrl = "~/Upload/Category/Small/" + Dt_Category.Rows[0]["Image"].ToString();
+                ProductImage.Visible = true;
+            }
+            else
+            {
+                btnDeleteImage.Visible = false;
+                ProductImage.Visible = false;
+            }
+            txtDescription.Html = Function.GetNullString(Dt_Category.Rows[0]["Description"]);
+            GetSizeImage();
+        }
+    }
+
+    public void GetSizeImage()
+    {
+        try
+        {
+            DataTable dt = Portal.Setting.SelectRow(14, ConfigurationManager.AppSettings["Master"].ToString(), "Image");
+            if (dt.Rows.Count > 0)
+            {
+
+                lblSizeImageW.Text = dt.Rows[0]["ImageLargeW"].ToString();
+                lblSizeImageH.Text = dt.Rows[0]["ImageLargeH"].ToString();
+                lblSizeImageSmall.Value = dt.Rows[0]["ImageSmallW"].ToString() + "*" + dt.Rows[0]["ImageSmallH"].ToString();
+            }
+        }
+        catch
+        { }
+    }
+    private ImageCodecInfo GetEncoder(ImageFormat format)
+    {
+
+        ImageCodecInfo[] codecs = ImageCodecInfo.GetImageDecoders();
+
+        foreach (ImageCodecInfo codec in codecs)
+        {
+            if (codec.FormatID == format.Guid)
+            {
+                return codec;
+            }
+        }
+        return null;
+    }
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        string name = hfImagename.Value;
+
+
+        if (FileUpload.HasFile)
+        {
+            string extension = null;
+            extension = System.IO.Path.GetExtension(FileUpload.FileName).ToLower();
+            if ((extension != ".jpg") && (extension != ".gif") && (extension != ".bmp") && (extension != ".png") && (extension != ".dib") && (extension != ".jpeg") && (extension != ".jpe") && (extension != ".jfif") && (extension != ".tif") && (extension != ".tiff"))
+            {
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "alert", string.Format("ShowAlert('{0}')", "فایل ارسالی باید تصویر باشد"), true);
+                return;
+            }
+            else
+            {
+
+                if (hfImagename.Value == "")
+                    name = FileUpload.FileName.Split('.')[0] + DateTime.Now.Year.ToString() + DateTime.Now.Month + DateTime.Now.Day + DateTime.Now.Hour + DateTime.Now.Millisecond + extension;
+
+                int newWidth = 50;
+                int newHeight = 50;//newWidth / sngRatio;
+                int LargWidth = 200;
+                int LargHeight = 200;
+                //  DataTable dt = Portal.Setting.SelectRow(Convert.ToInt32(drpPublic.SelectedValue), ConfigurationManager.AppSettings["Master"].ToString(), "Image");
+                //if (dt.Rows.Count > 0)
+                //{
+                if (lblSizeImageSmall.Value != "")
+                {
+                    newWidth = Convert.ToInt32(lblSizeImageSmall.Value.Split('*')[0]);
+                    newHeight = Convert.ToInt32(lblSizeImageSmall.Value.Split('*')[1]);
+                }
+                if (lblSizeImageW.Text != "")
+                {
+                    LargWidth = Convert.ToInt32(lblSizeImageW.Text);
+                    LargHeight = Convert.ToInt32(lblSizeImageH.Text);
+                }
+                //}
+
+
+                Bitmap bmp1 = new Bitmap(FileUpload.FileContent);
+                ImageCodecInfo PngEncoder = GetEncoder(ImageFormat.Jpeg);
+                switch (extension)
+                {
+                    case ".gif":
+                        PngEncoder = GetEncoder(ImageFormat.Gif);
+                        break;
+                    case ".png":
+                        PngEncoder = GetEncoder(ImageFormat.Png);
+                        break;
+
+
+                }
+
+
+
+                System.Drawing.Imaging.Encoder myEncoder = System.Drawing.Imaging.Encoder.Quality;
+                EncoderParameters myEncoderParameters = new EncoderParameters(1);
+                EncoderParameter myEncoderParameter = new EncoderParameter(myEncoder, 80L);
+                myEncoderParameters.Param[0] = myEncoderParameter;
+
+                #region small
+
+                string directory = Server.MapPath(@"~\Upload\Category\Small\\");
+                if (extension == ".gif")
+                    bmp1.Save(directory + name);
+                else
+                {
+                    Bitmap lBMPS = new Bitmap(bmp1, newWidth, newHeight);
+                    Graphics oGraphicsS = Graphics.FromImage(lBMPS);
+                    oGraphicsS.SmoothingMode = SmoothingMode.AntiAlias;
+                    oGraphicsS.InterpolationMode = InterpolationMode.HighQualityBicubic;
+                    oGraphicsS.DrawImage(bmp1, 0, 0, newWidth, newHeight);
+                    ImageConverter small = new ImageConverter();
+                    byte[] byS = (byte[])small.ConvertTo(lBMPS, typeof(byte[]));
+                    if (byS.Length >= 150000 || extension == ".jpg")
+                    {
+                        lBMPS.Save(directory + name, GetEncoder(ImageFormat.Jpeg), myEncoderParameters);
+
+                    }
+                    else
+                    {
+                        if (extension == ".png")
+                            lBMPS.Save(directory + name, PngEncoder, myEncoderParameters);
+
+                    }
+                }
+                #endregion small
+
+                #region Large
+
+
+                string directoryNortmal = Server.MapPath(@"~\Upload\Category\Large\\");
+
+
+                if (bmp1.Size.Height == LargHeight && bmp1.Size.Width == LargWidth)
+                {
+                    FileUpload.SaveAs(directoryNortmal + name);
+                }
+                else
+                {
+                    Bitmap lBMP = new Bitmap(bmp1, LargWidth, LargHeight);
+                    if (extension == ".gif")
+                        lBMP.Save(directoryNortmal + name);
+                    else
+                    {
+                        Graphics oGraphicsl = Graphics.FromImage(lBMP);
+                        oGraphicsl.SmoothingMode = SmoothingMode.AntiAlias;
+                        oGraphicsl.InterpolationMode = InterpolationMode.HighQualityBicubic;
+                        oGraphicsl.DrawImage(bmp1, 0, 0, LargWidth, LargHeight);
+                        ImageConverter ss = new ImageConverter();
+                        byte[] by = (byte[])ss.ConvertTo(lBMP, typeof(byte[]));
+
+
+
+                        if (by.Length >= 150000 || extension == ".jpg")
+                        {
+
+                            lBMP.Save(directoryNortmal + name, GetEncoder(ImageFormat.Jpeg), myEncoderParameters);
+
+                        }
+                        else
+                        {
+                            bmp1.Save(directoryNortmal + name, PngEncoder, myEncoderParameters);
+                        }
+                    }
+                }
+                #endregion
+
+
+            }
+        }
+
+        DataRow Dr_Save = Category.InsertRow(Convert.ToInt32(Request.QueryString["IdParent"]), txtTitle.Text,txtKeyword.Text, Function.GetNullString(name), txtDescription.Html, DateTime.Now, Convert.ToInt32(Session["Admin"]), new object[] { "Id", (Request.QueryString["Id"] == "0" ? null : Request.QueryString["Id"])});
+
+        if (Dr_Save != null)
+        {
+            if (Convert.ToBoolean(Dr_Save[0]))
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "SuccessSubmit", string.Format("SuccessSubmit()"), true);
+            else
+                ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+        }
+        else
+            ScriptManager.RegisterStartupScript(Page, typeof(Page), "fail", string.Format("fail('{0}')", "  ثبت رکورد با مشکل مواجه شده است"), true);
+    }
+
+    protected void btnDeleteImage_Click1(object sender, EventArgs e)
+    {
+        if (System.IO.File.Exists(Server.MapPath(@"~\Upload\Category\\Small\" + hfImagename.Value)))
+        {
+            System.IO.File.Delete(Server.MapPath(@"~\Upload\Category\\Small\" + hfImagename.Value));
+        }
+        if (System.IO.File.Exists(Server.MapPath(@"~\Upload\Category\\Large\" + hfImagename.Value)))
+        {
+            System.IO.File.Delete(Server.MapPath(@"~\Upload\Category\\Large\" + hfImagename.Value));
+        }
+        hfImagename.Value = "";
+        Category.DeleteRow(Convert.ToInt32(Request.QueryString["Id"]), new object[] { "ForImageDel", true });
+        ProductImage.ImageUrl = "";
+        UpdatePanel.Update();
+        btnDeleteImage.Visible = false;
+    }
+}

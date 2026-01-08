@@ -1,0 +1,120 @@
+   .sendarti {
+        float:right !important;
+        width:100% !important;
+        }
+
+        .inner-divs {
+        color:#fff;
+        }
+        .settingsub {
+  float: right;
+  width: 100%;
+}
+
+.settingsub label{
+  float: right;
+
+}
+        .txtinp {
+        min-height:33px;
+        }
+
+.pnl {
+  float: right;
+  text-align: right;
+  width:100%;
+  background: rgba(0,0,0,0.5);
+  padding: 1%;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  -o-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -mz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -khtml-border-radius: 5px;
+  border: solid 1px #000;
+}
+.binp input{
+
+min-height:33px;
+}
+ .settingsub input , .binp input {
+  float: right;
+  margin-left: 3px;
+}
+
+        select {
+        width:207px !important;
+        min-height:35px !important;
+        }
+        .pnl .Label {
+  float: right;
+  width: 100%;
+  text-align: right;
+}
+        .bgpic {
+        float:right;
+        margin-right:5px !important;
+        }
+
+
+        .pnl > div {
+        color:#a0eaff;
+        }
+        textarea {
+        display:block;
+        }
+
+.goback {
+background-color:rgba(185, 17, 24, 0.9) !important;
+background-image:url('pervadmin.png');
+background-repeat:no-repeat;
+background-position:left 4px center;
+color:#fff;
+border:solid 1px #044111 !important;
+margin-right:5px;
+padding: 5px 10px 5px 23px;
+border-radius:5px;
+-o-border-radius:5px;
+-ms-border-radius:5px;
+-webkit-border-radius:5px;
+-moz-border-radius:5px;
+-khtml-border-radius:5px;
+}
+.gonext {
+  background-color: rgba(0, 96, 16, 0.9) !important;
+  background-image: url("nextadmin.png");
+  background-position: right 4px center;
+  background-repeat: no-repeat;
+  border: 1px solid #044111 !important;
+  color: #fff;
+  padding:5px 23px 5px 10px;
+  border-radius:5px;
+-o-border-radius:5px;
+-ms-border-radius:5px;
+-webkit-border-radius:5px;
+-moz-border-radius:5px;
+-khtml-border-radius:5px;
+}
+.Label {
+text-align:right !important;
+}
+.topdiv .Label {
+width:75px !important;
+}
+
+
+.Submit {
+  background: #0078ae url("./images/ui-bg_glass_45_0078ae_1x400.png") repeat-x scroll 50% 50%;
+  border: 1px solid #77d5f7;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: yekan;
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 1.9;
+  margin: 0.5em 0.4em 0.5em 0;
+  padding: 1px 10px;
+  width: 100px;
+}

@@ -1,0 +1,227 @@
+﻿.bwizard-steps {
+    display: inline-block;
+	
+	padding: 0;
+	
+}
+
+.bwizard-steps .active {
+	color: #fff;
+	background: #d7b633; 
+	
+}
+
+.bwizard-steps .active:after {
+	border-right-color: #d7b633; 
+}
+	
+.bwizard-steps .active a {
+	color: #fff;
+	cursor: default;
+    background: none;
+}
+	
+.bwizard-steps .label {
+	position: relative;
+	top: -1px;
+	margin: 0 5px 0 0; 
+	padding: 1px 5px 2px; 
+    color: #000;
+        font-size: 85%;
+}
+	
+.bwizard-steps .active .label {
+	    color: #fff;
+}
+	
+.bwizard-steps li {
+	    display: inline-block;
+    position: relative;
+    margin-right: 5px;
+    padding: 12px 25px 10px 17px;
+    background: #cacaca;
+    line-height: 18px;
+    list-style: none;
+    zoom: 1;
+    text-align: center; 
+margin-bottom:7px;
+}
+	
+.bwizard-steps li:first-child {
+	padding-left: 12px;
+    background-image: url(/Themes/Temp146/images/1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+	/*-moz-border-radius: 4px 0 0 4px;
+	-webkit-border-radius: 4px 0 0 4px;
+	border-radius: 4px 0 0 4px;*/ 
+}
+.bwizard-steps li:nth-child(2) {
+    background-image: url(/Themes/Temp146/images/2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}	
+.bwizard-steps li:nth-child(3) {
+    background-image: url(/Themes/Temp146/images/3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.bwizard-steps li:nth-child(4) {
+    background-image: url(/Themes/Temp146/images/4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.bwizard-steps li:nth-child(5) {
+    background-image: url(/Themes/Temp146/images/5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.bwizard-steps li:nth-child(6) {
+    background-image: url(/Themes/Temp146/images/6.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.bwizard-steps li:nth-child(7) {
+    background-image: url(/Themes/Temp146/images/7.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bwizard-steps li:first-child:before {
+	border: none;
+}
+	
+/*.bwizard-steps li:last-child {
+	margin-right: 0;
+	-moz-border-radius: 0 4px 4px 0;
+	-webkit-border-radius: 0 4px 4px 0;
+	border-radius: 0 4px 4px 0; 
+}
+	
+.bwizard-steps li:last-child:after {
+	border: none;
+}*/
+	
+.bwizard-steps li:before {
+	position: absolute;
+	right: 0; top: 0;
+	height: 0; width: 0;
+	border-bottom: 34px inset transparent;
+	border-right: 20px solid #fff;
+	border-top: 34px inset transparent;
+	content: "";
+}
+	
+.bwizard-steps li:after {
+	position: absolute;
+	left: -20px; top: 0;
+	height: 0; width: 0;
+	border-bottom: 34px inset transparent;
+    border-right: 20px solid #cacaca;
+    border-top: 34px inset transparent;
+	content: "";
+	z-index: 2; 
+}
+	
+.bwizard-steps a {
+	color: #333; 
+}
+	
+.bwizard-steps a:hover {
+	text-decoration: none;
+}
+
+.bwizard-steps.clickable li:not(.active) {
+	cursor: pointer;
+}
+
+.bwizard-steps.clickable li:hover:not(.active) {
+	background: #ccc;
+}
+
+.bwizard-steps.clickable li:hover:not(.active):after {
+	border-left-color: #ccc; 
+}
+
+.bwizard-steps.clickable li:hover:not(.active) a {
+	color: #08c; 
+}
+
+@media (max-width: 480px) { 
+	/* badges only on small screens */
+	/*.bwizard-steps li:after,
+	.bwizard-steps li:before {
+		border: none; 
+	}*/
+	
+	.bwizard-steps li,
+	.bwizard-steps li.active,
+	.bwizard-steps li:first-child,
+	.bwizard-steps li:last-child {
+		margin-right: 0;
+		padding: 4px 19px 0px 0px;
+    		margin-bottom: 3px;
+    		/* background-color: transparent; */
+    		font-size: 12px;
+		line-height: 13px;
+	}
+.bwizard-steps li p{
+	margin:0 0 2px 0;
+}
+    .bwizard-steps li:after {
+        position: absolute;
+        left: -19px;
+        top: 0px;
+        height: 0;
+        width: 0;
+        border-bottom: 16px inset transparent;
+        border-right: 20px solid #cacaca;
+        border-top: 16px inset transparent;
+        content: "";
+        z-index: 2;
+    }
+    .bwizard-steps li:before {
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 0;
+        width: 0;
+        border-bottom: 16px inset transparent;
+        border-right: 20px solid #fff;
+        border-top: 16px inset transparent;
+        content: "";
+    }
+}
+
+
+
+.com { color: #93a1a1; }
+.lit { color: #195f91; }
+.pun, .opn, .clo { color: #93a1a1; }
+.fun { color: #dc322f; }
+.str, .atv { color: #D14; }
+.kwd, .prettyprint .tag { color: #1e347b; }
+.typ, .atn, .dec, .var { color: teal; }
+.pln { color: #48484c; }
+
+.prettyprint {
+  padding: 8px;
+  background-color: #f7f7f9;
+  border: 1px solid #e1e1e8;
+}
+.prettyprint.linenums {
+  -webkit-box-shadow: inset 40px 0 0 #fbfbfc, inset 41px 0 0 #ececf0;
+     -moz-box-shadow: inset 40px 0 0 #fbfbfc, inset 41px 0 0 #ececf0;
+          box-shadow: inset 40px 0 0 #fbfbfc, inset 41px 0 0 #ececf0;
+}
+
+/* Specify class=linenums on a pre to get line numbering */
+ol.linenums {
+  margin: 0 0 0 33px; /* IE indents via margin-left */
+}
+ol.linenums li {
+  padding-left: 12px;
+  color: #bebec5;
+  line-height: 20px;
+  text-shadow: 0 1px 0 #fff;
+}

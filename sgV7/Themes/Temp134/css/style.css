@@ -1,0 +1,1660 @@
+﻿@font-face {
+    font-family: iransans;
+    src: url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.eot?#iefix) format("embedded-opentype"),url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.woff) format("woff"),url(/Themes/Public/Fonts/iranian-sans-fontface/IRANSansWeb.ttf) format("truetype")
+}
+
+@font-face {
+    font-family: 'BYekan';
+    src: url(/Themes/Public/Fonts/BYekan.eot?#)format(eot),url(/Themes/Public/Fonts/BYekan.woff)format(woff),url(/Themes/Public/Fonts/BYekan.ttf)format(truetype)
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    font-family: iransans;
+    font-size: 14px
+}
+
+.rmm.style ul {
+    box-shadow: 0 0 0 rgba(0,0,0,0.15) !important
+}
+
+    .rmm.style ul li:hover {
+        background: none !important
+    }
+
+        .rmm.style ul li:hover a {
+            color: #fff !important
+        }
+
+    .rmm.style ul ul li {
+        border-bottom: 0 solid #c6c6c6 !important;
+        background: #7f7f7f;
+        color: #fff !important
+    }
+
+    .rmm.style ul li:hover ul li a {
+        color: #fff !important;
+        font-size: 14px;
+        padding: 5px 10px !important;
+        text-align: right;
+        text-shadow: 1px 1px 1px #2e2e2e
+    }
+
+    .rmm.style ul ul li {
+        border-bottom: 0 solid !important;
+        border-top: 0 solid !important
+    }
+
+        .rmm.style ul ul li a:hover {
+            background: #000 !important;
+            color: #fff !important
+        }
+
+        .rmm.style ul ul li:hover {
+            background: #000 !important
+        }
+
+.rmm-toggled-button {
+    background: #7f7f7f
+}
+
+.rmm.style .rmm-mobile {
+    z-index: 10;
+    top: 0
+}
+
+.bg-menu .navbar-default .navbar-nav > li > a {
+    color: #fff;
+    font-size: 13px;
+    padding: 10px 6px
+}
+
+.mega-dropdown-menu {
+    padding: 15px 0 !important
+}
+
+    .mega-dropdown-menu li ul li a {
+        color: #585858 !important;
+        padding: 3px 10px 3px 0;
+        display: block;
+        transition: all ease-in .2s
+    }
+
+        .mega-dropdown-menu li ul li a:hover {
+            color: #6e51c7 !important;
+            font-size: 15px
+        }
+
+.navbar-default .navbar-nav > .open > a, .navbar-default .navbar-nav > .open > a:hover, .navbar-default .navbar-nav > .open > a:focus {
+    color: #fff;
+    background-color: rgba(0,0,0,0.5) !important
+}
+
+.rmm.style .rmm-mobile li {
+    background: #afafaf !important
+}
+
+    .rmm.style .rmm-mobile li a {
+        color: #fff !important
+    }
+
+.rmm ul {
+    background: none !important;
+    padding: 0 !important
+}
+
+.zoominner img {
+    max-height: 300px !important;
+    width: auto !important;
+    cursor: zoom-in;
+    max-width: 400px !important;
+    border: 0 !important;
+    height: auto !important
+}
+
+.spn-title {
+    padding: 5px 0
+}
+
+.zoomContainer {
+    max-width: 400px !important
+}
+
+.zoomLens {
+    cursor: zoom-in
+}
+
+.noPad {
+    padding: 0
+}
+
+.fix-h {
+    min-height: 600px
+}
+
+a {
+    cursor: pointer
+}
+
+#slides a {
+    cursor: default !important
+}
+
+.slider-home #slider, .slider-home #slider img {
+    height: 500px !important
+}
+
+.slider-home {
+    position: relative;
+    top: -40px
+}
+
+.my_header_links {
+    padding-right: 0;
+    margin-bottom: 0;
+    text-align: center
+}
+
+.slides-pagination {
+    display: none
+}
+
+.theme-default .nivoSlider {
+    margin-bottom: 0 !important
+}
+
+.nivo-controlNav {
+    display: none
+}
+
+footer {
+    width: 100%;
+    float: right;
+    padding: 20px 0 0;
+    color: #fff;
+    font-size: 14px;
+    background-color: #444
+}
+
+    footer p {
+        margin-bottom: 0
+    }
+
+.info-footer {
+    background-color: #34b9c0;
+    color: #000;
+    font-size: 13px;
+    text-align: center;
+    padding: 2px
+}
+
+.my_header_links ul li a {
+    font-size: 13px;
+    padding: 6px 10px !important
+}
+
+#header_top a {
+    color: #393939 !important
+}
+
+    #header_top a:hover {
+        text-decoration: none
+    }
+
+#header_top,#ctl00_header_top {
+    padding: 0 15px;
+    background: #34b9c0;
+    width: 100%;
+    float: right;
+    display: none
+}
+
+.header_top {
+    background: #34b9c0
+}
+
+header_top a {
+    color: #393939 !important
+}
+
+.rmm ul {
+    background: none !important
+}
+
+.rmm.style ul li a {
+    padding: 10px 15px !important;
+    font-weight: 400 !important;
+    font-size: 15px !important;
+    color: #393939 !important
+}
+
+.product_titlepr {
+    background: none !important;
+    padding: 0 !important;
+    font-size: 15px !important;
+    color: #4e4e4e !important;
+    font-weight: 700 !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: white-space 2s ease
+}
+
+.product-link:hover .product_titlepr {
+    text-overflow: clip;
+    white-space: normal
+}
+
+.product-link {
+    overflow: hidden;
+    transition: transform .3s ease-out;
+    height: auto;
+    transform: scaleY(1);
+    border: 1px solid #cbc3e2 !important;
+    color: #6e51c7;
+    padding: 5px 10px
+}
+
+    .product-link:hover {
+        color: #6e51c7
+    }
+
+.Sitemap h2, .Sitemap h1 {
+    font-size: 16px !important;
+    float: none !important;
+    display: inline !important
+}
+
+.Sp {
+    font-size: 20px !important;
+    color: #ee1f1f;
+    margin: 0 4px !important;
+    float: none !important
+}
+
+.prodt-dc {
+    position: relative !important;
+    top: 3px
+}
+
+.product .details {
+    background: none !important
+}
+
+.details .col-md-9, .details .col-sm-9, .details .col-xs-9 {
+    width: 100%
+}
+
+.product_details {
+    color: #fff !important;
+    font-size: 13px !important;
+    font-weight: 700;
+    background: #34b9c0;
+    border-radius: 15px;
+    padding: 5px !important
+}
+
+.addicon {
+    display: none !important
+}
+
+.off-color {
+    background: #f05a88 !important;
+    font-weight: 400 !important;
+    color: #fff !important;
+    border-radius: 15px;
+    padding: 2px;
+    font-size: 14px !important
+}
+
+.off1 {
+    text-align: center
+}
+
+.row {
+    margin-left: 0;
+    margin-right: 0
+}
+
+.prodect-title {
+    font-size: 32px !important;
+    color: #ff5e00 !important;
+    text-shadow: 1px 0 1px #515151 !important
+}
+
+marquee {
+    max-height: 200px
+}
+
+.carousel-control {
+    top: 50% !important
+}
+
+.h-20 {
+    height: auto !important;
+    text-align: center;
+    margin-top: 3px
+}
+
+.product {
+    padding: 0 7px
+}
+
+hr {
+    margin-top: 10px;
+    margin-bottom: 10px
+}
+
+footer a {
+    color: #fff
+}
+
+    footer a:hover {
+        text-decoration: none;
+        color: #34b9c0
+    }
+
+.bg-menu {
+    background: rgba(0,0,0,0.5);
+    position: relative;
+    z-index: 100
+}
+
+.pdtb-20 {
+    padding: 5px 0;
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center
+}
+
+.img-head img {
+    display: inline-block;
+    margin: 0 3px
+}
+
+.search .input-group {
+    padding-top: 0 !important
+}
+
+.search input {
+    min-width: 100% !important
+}
+
+.input-group-btn input {
+    background-image: url(/Themes/Temp134/images/mag.jpg) !important;
+    background-size: 100% 100% !important
+}
+
+.DivSearch .input-group-btn:last-child > .btn, .search-inp {
+    border-radius: 0
+}
+
+.DivSearch #lookup {
+    top: 33px !important
+}
+
+.title {
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 700
+}
+
+.block1 a {
+    color: #6e51c7
+}
+
+a:hover {
+    text-decoration: none
+}
+
+.block1 a img {
+    transition: all ease-in .7s;
+    width: 160px;
+    margin: 0 auto
+}
+
+.block1 a:hover img {
+    transform: rotateY(180deg)
+}
+
+.callout {
+    background: url(/Themes/Temp134/images/Medium.jpg) center fixed;
+    color: #222;
+    min-height: 180px;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    padding-right: 5%;
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    align-items: center
+}
+
+    .callout h1, .callout div, .callout h1 div {
+        -webkit-box-flex: 1;
+        -moz-box-flex: 1;
+        -webkit-flex: 1;
+        -ms-flex: 1;
+        flex: 1
+    }
+
+.main-pr {
+    padding: 20px 15px 0
+}
+
+.title-pr {
+    color: #34b9c0;
+    font-size: 20px;
+    font-weight: 700;
+    padding-right: 50px;
+    padding-bottom: 5px
+}
+
+.sp2 {
+    border-top: 0 !important;
+    border-right: 0 !important;
+    background: url(/Themes/Temp134/images/vizhe.png);
+    background-repeat: no-repeat;
+    background-size: 25% 100%;
+    height: 28px !important;
+    width: 100% !important;
+    left: 5px !important;
+    top: 7px
+}
+
+.product .spicial {
+    display: none
+}
+
+.slides {
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+    background: #fff;
+    margin-bottom: 20px
+}
+
+.two-slide {
+    padding-top: 10px
+}
+
+.cat-product .product_title {
+    background-color: #34b9c0 !important;
+    color: #000 !important
+}
+
+.listitems {
+    margin: 0 !important;
+    padding-top: 11px
+}
+
+.panel-primary > .panel-heading {
+    background-color: #6e51c7;
+    border-color: #6e51c7
+}
+
+.panel-primary {
+    border-color: #6e51c7
+}
+
+.Menutree a {
+    color: #222 !important
+}
+
+.icon-white {
+    color: #34b9c0 !important
+}
+
+.pgwSlider {
+    height: 300px !important
+}
+
+    .pgwSlider .ps-current ul, .pgwSlider .ps-current li {
+        height: 100% !important
+    }
+
+    .pgwSlider .ps-current img {
+        max-height: 300px !important
+    }
+
+.LiteralDivBotoom {
+    background: none !important;
+    border: 0 !important
+}
+
+.list-product-page {
+    padding: 10px !important
+}
+
+.sp-file {
+    padding: 5px 0 0
+}
+
+a, a:hover {
+    color: #6e51c7
+}
+
+.carousel-inner .active a {
+    color: #6e51c7 !important
+}
+
+.titr-pg {
+    background: url(/Themes/Temp134/images/تیتر19.png) !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% 100% !important;
+    height: 70px !important
+}
+
+.blk-reg {
+    display: none
+}
+
+.img-home {
+    position: relative;
+    bottom: 10px
+}
+
+.paged2 {
+    position: relative;
+    top: -9px
+}
+
+.Sp {
+    font-size: 23px
+}
+
+.img-radio {
+    border: 0 !important
+}
+
+.radio-st {
+    float: right;
+    width: 100%
+}
+
+.product_titlesearch {
+    background: none !important;
+    color: #6e51c7 !important;
+    padding: 3px 0 !important
+}
+
+.list-product-page .Sitemap {
+    background: url(/Themes/Temp134/images/تیتر19.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    min-height: 50px;
+    text-align: center
+}
+
+.SimilarProductsLableDiv {
+    color: #fff !important;
+    background-color: #6e51c7 !important;
+    border-bottom: 0 !important
+}
+
+.SimilarProducts {
+    border: 1px solid #6e51c7 !important
+}
+
+.list-product-page .panel-listproduct {
+    display: none
+}
+
+.mt-0 {
+    margin-top: 0
+}
+
+.logo img {
+    margin: 0 auto
+}
+
+.h-title {
+    margin-top: 0;
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    z-index: 10;
+    color: #1d0177;
+    background: rgba(255,255,255,0.5);
+    padding: 10px;
+    border-radius: 8px
+}
+
+    .h-title a {
+        color: #1d0177 !important
+    }
+
+.top-info {
+    background: #fff;
+    border: 1px solid #cbcbcb;
+    border-radius: 4px;
+    -o-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -o-box-shadow: 0 1px 2px #edeef0;
+    -ms-box-shadow: 0 1px 2px #edeef0;
+    -moz-box-shadow: 0 1px 2px #edeef0;
+    box-shadow: 6px -6px 2px 1px #7054c8;
+    padding: 15px;
+    margin-bottom: 15px;
+    color: #5a5a5a
+}
+
+b {
+    color: #000
+}
+
+.mt-10 {
+    margin-top: 10px
+}
+
+.pd-15 {
+    padding: 15px;
+    line-height: 1.8em
+}
+
+    .pd-15 strong {
+        color: #000
+    }
+
+.mega-dropdown-menu ul {
+    padding: 0;
+    list-style: none
+}
+
+.inline {
+    display: inline-block;
+    width: 31%
+}
+
+    .inline img {
+        max-height: 85px
+    }
+
+.navbar-default .navbar-collapse {
+    padding: 0
+}
+
+.navbar-toggle {
+    background-color: #eee
+}
+
+.title-menu {
+    color: #da1414;
+    border-bottom: 1px dotted;
+    padding-bottom: 5px;
+    font-size: 15px
+}
+
+.Menutree ul.nav li.current > a .lbl {
+    padding: 1px 6px !important
+}
+
+.T-post .main-box {
+    padding: 0 0 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: #eaeaea;
+    border-radius: 8px
+}
+
+.T-post .title-box {
+    background: #7054c8;
+    margin-bottom: 8px;
+    padding: 5px 10px;
+    border-radius: 8px 8px 0 0;
+    color: #fff
+}
+
+.prodt-tit {
+    padding-bottom: 0 !important
+}
+
+.azm {
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.ort {
+    background: url(/Themes/Temp134/images/pezashki.png) -306px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.noise {
+    background: url(/Themes/Temp134/images/pezashki.png) -273px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.eye {
+    background: url(/Themes/Temp134/images/pezashki.png) -240px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.khoon {
+    background: url(/Themes/Temp134/images/pezashki.png) -9px -8px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.dializ {
+    background: url(/Themes/Temp134/images/pezashki.png) -142px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.amoz {
+    background: url(/Themes/Temp134/images/pezashki.png) -42px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.leiz {
+    background: url(/Themes/Temp134/images/pezashki.png) -273px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.daroo {
+    background: url(/Themes/Temp134/images/pezashki.png) -240px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.jarahi {
+    background: url(/Themes/Temp134/images/pezashki.png) -74px -42px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.groupA {
+    background: url(/Themes/Temp134/images/darooha.png) -95px -451px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupB {
+    background: url(/Themes/Temp134/images/darooha.png) -95px -339px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupC {
+    background: url(/Themes/Temp134/images/darooha.png) -8px -120px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupD {
+    background: url(/Themes/Temp134/images/darooha.png) -8px -8px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupX {
+    background: url(/Themes/Temp134/images/darooha.png) -184px -227px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupGH {
+    background: url(/Themes/Temp134/images/darooha.png) -8px -338px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupK {
+    background: url(/Themes/Temp134/images/darooha.png) -184px -118px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupAM {
+    background: url(/Themes/Temp134/images/darooha.png) -186px -451px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupE {
+    background: url(/Themes/Temp134/images/darooha.png) -387px -560px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupP {
+    background: url(/Themes/Temp134/images/darooha.png) -387px -9px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupS {
+    background: url(/Themes/Temp134/images/darooha.png) -95px -226px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupالف {
+    background: url(/Themes/Temp134/images/darooha.png) -95px -119px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupب {
+    background: url(/Themes/Temp134/images/darooha.png) -8px -452px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupپ {
+    background: url(/Themes/Temp134/images/darooha.png) 107px -339px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupت {
+    background: url(/Themes/Temp134/images/darooha.png) 284px -226px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupث {
+    background: url(/Themes/Temp134/images/darooha.png) 284px -562px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.groupس {
+    background: url(/Themes/Temp134/images/darooha.png) 107px -7px;
+    width: 88px;
+    height: 105px;
+    vertical-align: bottom
+}
+
+.mede {
+    background: url(/Themes/Temp134/images/pezashki.png) -305px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.tahal {
+    background: url(/Themes/Temp134/images/pezashki.png) -141px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.mogh {
+    background: url(/Themes/Temp134/images/pezashki.png) -42px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.mery {
+    background: url(/Themes/Temp134/images/pezashki.png) -9px -110px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.riye {
+    background: url(/Themes/Temp134/images/pezashki.png) -207px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.govaresh {
+    background: url(/Themes/Temp134/images/pezashki.png) -273px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.asabi {
+    background: url(/Themes/Temp134/images/pezashki.png) -240px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.ravani {
+    background: url(/Themes/Temp134/images/pezashki.png) -75px -110px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.cheshm {
+    background: url(/Themes/Temp134/images/pezashki.png) -140px -110px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.poost {
+    background: url(/Themes/Temp134/images/pezashki.png) -173px -76px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.ghodad {
+    background: url(/Themes/Temp134/images/pezashki.png) -42px -110px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.ofoni {
+    background: url(/Themes/Temp134/images/pezashki.png) -339px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.edrari {
+    background: url(/Themes/Temp134/images/pezashki.png) -107px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.khoni {
+    background: url(/Themes/Temp134/images/pezashki.png) -8px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.goosh {
+    background: url(/Themes/Temp134/images/pezashki.png) -75px -77px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.roomatism {
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -111px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospital {
+    background: url(/Themes/Temp134/images/pezashki.png) 240px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospitalالف {
+    background: url(/Themes/Temp134/images/pezashki.png) 272px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospitalد {
+    background: url(/Themes/Temp134/images/pezashki.png) 305px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospitalش {
+    background: url(/Themes/Temp134/images/pezashki.png) 372px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospitalف {
+    background: url(/Themes/Temp134/images/pezashki.png) 405px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.hospitalم {
+    background: url(/Themes/Temp134/images/pezashki.png) 339px -145px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.tavan {
+    background: url(/Themes/Temp134/images/pezashki.png) 404px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.parto {
+    background: url(/Themes/Temp134/images/pezashki.png) 206px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.amal {
+    background: url(/Themes/Temp134/images/pezashki.png) 338px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.rezhim {
+    background: url(/Themes/Temp134/images/pezashki.png) 305px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.giyah {
+    background: url(/Themes/Temp134/images/pezashki.png) 372px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.labratory {
+    background: url(/Themes/Temp134/images/pezashki.png) 174px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.tasvir {
+    background: url(/Themes/Temp134/images/pezashki.png) 140px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.sayer {
+    background: url(/Themes/Temp134/images/pezashki.png) 107px -179px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.img-head a:first-child {
+    background: url(/Themes/Temp134/images/social.png) 118px -185px;
+    width: 27px;
+    height: 26px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.img-head a:nth-child(2) {
+    background: url(/Themes/Temp134/images/social.png) 89px -185px;
+    width: 27px;
+    height: 26px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.img-head a:nth-child(3) {
+    background: url(/Themes/Temp134/images/social.png) 31px -185px;
+    width: 27px;
+    height: 26px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.img-head a:nth-child(4) {
+    background: url(/Themes/Temp134/images/social.png) 60px -185px;
+    width: 27px;
+    height: 26px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:first-child a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -206px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -174px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -141px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:nth-child(5) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:first-child .col-sm-4 ul li:nth-child(6) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -74px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(2) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -9px -213px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(2) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -109px -213px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(2) .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -76px -213px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(2) .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -42px -213px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(3) .col-sm-4 ul li:first-child a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(3) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -206px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(3) .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -141px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(3) .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -108px -43px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(3) .col-sm-4 ul li:nth-child(5) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -142px -9px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -173px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -306px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -273px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -240px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(5) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -338px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(4) .col-sm-4 ul li:nth-child(6) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -207px 174px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(5) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -174px 71px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -372px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -339px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -272px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -306px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(5) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -239px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(6) .col-sm-4 ul li:nth-child(6) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -206px 139px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(7) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -174px 106px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(7) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -140px 106px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(8) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -145px 35px;
+    width: 25px;
+    height: 25px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(8) .col-sm-4 ul li:nth-child(2) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -112px 35px;
+    width: 25px;
+    height: 25px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(8) .col-sm-4 ul li:nth-child(3) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -79px 35px;
+    width: 25px;
+    height: 25px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(8) .col-sm-4 ul li:nth-child(4) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -45px 35px;
+    width: 25px;
+    height: 25px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(8) .col-sm-4 ul li:nth-child(5) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -13px 35px;
+    width: 25px;
+    height: 25px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(9) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -142px 72px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+.js-navbar-collapse ul li:nth-child(10) .col-sm-4 ul li:nth-child(1) a::before {
+    content: " ";
+    position: relative;
+    left: 5px;
+    background: url(/Themes/Temp134/images/pezashki.png) -207px 72px;
+    width: 32px;
+    height: 32px;
+    vertical-align: bottom;
+    display: inline-block
+}
+
+@media(max-width:1300px) {
+    .bg-menu .navbar-default .navbar-nav > li > a {
+        font-size: 12px;
+        padding: 10px 5px
+    }
+}
+
+@media(max-width:1024px) {
+    .bg-menu .col-md-10 {
+        width: 100%
+    }
+
+    .col-md-offset-1 {
+        margin-right: 0
+    }
+}
+
+@media (min-width: 768px) {
+    .mega-dropdown-menu .col-sm-4 {
+        width: 25%;
+        padding-left: 0
+    }
+
+    .mega-dropdown-menu .col-sm-8 {
+        width: 75%;
+        padding-right: 0
+    }
+}
+
+@media (max-width: 768px) {
+    .pgwSlider .ps-current img {
+        max-height: 250px !important
+    }
+
+    .pgwSlider {
+        height: auto !important
+    }
+
+    .h-title {
+        font-size: 24px
+    }
+
+    .navbar-nav .open .dropdown-menu {
+        background-color: #edeef0 !important
+    }
+
+    .navbar-nav {
+        margin: 0
+    }
+}
+
+@media(max-width:425px) {
+    .slider-home #slider, .slider-home #slider img {
+        height: 250px !important
+    }
+
+    .pgwSlider .ps-current img {
+        max-height: 150px !important
+    }
+}

@@ -1,0 +1,160 @@
+﻿
+@font-face{
+    font-family:'BKoodakBold' ;
+    src: url('/Themes/Public/Fonts/BKoodakBold.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BKoodakBold.woff')format('woff'),
+        url('/Themes/Public/Fonts/BKoodakBold.ttf')format('truetype');
+}
+@font-face{
+    font-family:'BYekan' ;
+    src: url('/Themes/Public/Fonts/BYekan.eot?#')format('eot'),
+        url('/Themes/Public/Fonts/BYekan.woff')format('woff'),
+        url('/Themes/Public/Fonts/BYekan.ttf')format('truetype');
+}
+body {
+    height:100%;
+    width:100%;
+    font-family: BKoodakBold ;
+    font-size: 16px;
+}
+.noPad{
+    padding:0px;
+}
+.fix-h{
+    min-height:610px;
+}
+a{
+    cursor: pointer;
+}
+#slides a{
+    cursor:default !important;
+}
+.rmm.style ul{
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.15) !important;
+    margin-top: 12px;
+    background:#000 !important;
+}
+.rmm.style ul li:hover {
+    background: linear-gradient(to bottom, rgba(238,238,238,1) 0%,rgba(204,204,204,1) 100%) !important;
+    background: -moz-linear-gradient(top, rgba(238,238,238,1) 0%, rgba(204,204,204,1) 100%) !important; 
+    background: -webkit-linear-gradient(top, rgba(238,238,238,1) 0%,rgba(204,204,204,1) 100%) !important; 
+    border-radius:8px;
+  
+}
+.rmm.style ul li:hover a{
+     color:#222 !important;
+}
+.rmm.style ul li:hover ul li a{
+    color:#fff !important;
+}
+/*.slider-home #slider,.slider-home #slider img{
+    height:360px !important;
+}*/
+
+.zoominner img,.zoomContainer{
+    height:270px !important;
+    width:400px !important;
+}
+.zoomWindowContainer{
+    width:100%;
+}
+.sp2,.sp2:before, .sp2:after{
+    width: 30px !important;
+    height: 30px !important;
+}
+.spicial {
+    font-size: 17px !important;
+    top: 3px !important;
+}
+.rmm-toggled-button{
+    background:#7f7f7f;
+}
+.rmm.style .rmm-mobile li {
+    background: #bbd5de !important;
+}
+.my_header_links{
+    padding-right:0px;
+    margin-bottom: 0px
+}
+.slides-pagination{
+    display:none;
+}
+header{
+    background: #000;
+    padding: 0px;
+}
+.theme-default .nivoSlider{
+    margin-bottom:0px !important;
+}
+.nivo-controlNav{
+    display: none;
+}
+.main-block{
+    padding:25px 0;
+}
+.top-img{
+    background-image:url('/Themes/Temp114/images/banner.jpg');
+    background-size: 100% 100%;
+    padding:30px 15px;
+}
+.theme-default .nivoSlider{
+    border-radius: 20px;
+    border: 5px solid #fff;
+}
+.pd-55{
+    padding:55px 0;
+}
+.Middle-img{
+    background-image:url('/Themes/Temp114/images/ax safe asli.jpg');
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    min-height: 150px;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 50px 0;
+}
+.pd-30{
+    padding:30px 0 0 0;
+}
+.middle-title{
+    background:linear-gradient(to bottom, rgba(125,126,125,1) 0%,rgba(14,14,14,1) 100%) !important;
+    color:#fff !important;
+}
+.carousel-inner a:hover{
+    text-decoration:none;
+}
+footer{
+    width: 100%;
+    float: right;
+    min-height: 100px;
+    background: #666666;
+    padding: 20px 0;
+}
+footer .form-horizontal .form-group{
+    display: inline-block;
+    margin-bottom:0px;
+    margin-right: 0;
+    margin-left: 0;
+    width:49%;
+}
+footer .form-horizontal .form-group .col-sm-6{
+    width: 100% !important;
+}
+.contact-hr{
+    color: #fff;
+    border-bottom: 2px solid;
+    padding-bottom: 6px;
+}
+.info-footer{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:5px;
+}
+.top-log{
+    background:#fff;
+    padding:0px 5px;
+}
+#header_top ul li a{
+    font-size:14px;
+}
